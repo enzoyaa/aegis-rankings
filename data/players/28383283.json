@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/28383283/character.webp",
-   "scan_id": "2026-12-19_0038",
+   "scan_id": "2026-12-21_2327",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/28383283/equip.webp",
-   "scan_id": "2026-12-19_0038",
+   "scan_id": "2026-12-21_2327",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/28383283/equip_set2.webp",
-   "scan_id": "2026-12-19_0038",
+   "scan_id": "2026-12-21_2327",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/28383283/train.webp",
-   "scan_id": "2026-12-19_0038",
+   "scan_id": "2026-12-21_2327",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/28383283/items/armor_top-left.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "armor_top-right": {
     "path": "img/28383283/items/armor_top-right.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "armor_mid-left": {
     "path": "img/28383283/items/armor_mid-left.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "armor_mid-right": {
     "path": "img/28383283/items/armor_mid-right.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "armor_bottom-left": {
     "path": "img/28383283/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "armor_bottom-right": {
     "path": "img/28383283/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "accessories_top-left": {
     "path": "img/28383283/items/accessories_top-left.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "accessories_top-right": {
     "path": "img/28383283/items/accessories_top-right.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "accessories_mid-left": {
     "path": "img/28383283/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "accessories_mid-right": {
     "path": "img/28383283/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "accessories_bottom-left": {
     "path": "img/28383283/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    },
    "accessories_bottom-right": {
     "path": "img/28383283/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-19_0038"
+    "scan_id": "2026-12-21_2327"
    }
   }
  },
@@ -2138,667 +2138,6 @@
    "list_power": 445376,
    "profile_power": 421514,
    "power": 421514,
-   "items": [
-    {
-     "slot": "weapon",
-     "name": "Demonic Dragon Horn BOW",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 5454,
-     "power_base": 3085,
-     "power_bonus": 2369,
-     "item_type": "Arbalist Weapon",
-     "base_stats": {
-      "PHYS ATK": "1,198",
-      "Accuracy": "278",
-      "Skill ATK DMG Boost": "61.9%",
-      "Skill DMG Reduction": "61.9%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 1198,
-      "Accuracy": 278,
-      "Skill ATK DMG Boost": 61.9,
-      "Skill DMG Reduction": 61.9
-     },
-     "additional": {
-      "CRIT": "24",
-      "CRIT DMG Reduction": "1.2%",
-      "Debilitation Success Boost": "1.5%",
-      "Knockdown RES Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT": 24,
-      "CRIT DMG Reduction": 1.2,
-      "Debilitation Success Boost": 1.5,
-      "Knockdown RES Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT": "S",
-      "CRIT DMG Reduction": "C",
-      "Debilitation Success Boost": "C",
-      "Knockdown RES Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 250,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.19
-     },
-     "crop": "items/28383283_item_armor_top-left.png"
-    },
-    {
-     "slot": "bottoms",
-     "name": "Spirit Suppression Martial Uniform Bottom",
-     "enhance": 8,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 5751,
-     "power_base": 2774,
-     "power_bonus": 2977,
-     "item_type": "Arbalist Bottoms",
-     "base_stats": {
-      "PHYS DEF": "291",
-      "PvP ATK DMG Boost": "20.2%",
-      "EVA": "258",
-      "HP": "13,647"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 291,
-      "PvP ATK DMG Boost": 20.2,
-      "EVA": 258,
-      "HP": 13647
-     },
-     "additional": {
-      "Monster DMG Reduction": "0.7%",
-      "Stun Success Boost": "1.5%",
-      "Debilitation Success Boost": "2.2%",
-      "Knockdown Success Boost": "2.2%"
-     },
-     "additional_num": {
-      "Monster DMG Reduction": 0.7,
-      "Stun Success Boost": 1.5,
-      "Debilitation Success Boost": 2.2,
-      "Knockdown Success Boost": 2.2
-     },
-     "additional_rarity": {
-      "Monster DMG Reduction": "B",
-      "Stun Success Boost": "C",
-      "Debilitation Success Boost": "B",
-      "Knockdown Success Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "idx": 2,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 245,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.21
-     },
-     "crop": "items/28383283_item_armor_top-right.png"
-    },
-    {
-     "slot": "secondary_weapon",
-     "name": "Two Moons Quiver",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
-     "power": 2039,
-     "power_base": 1046,
-     "power_bonus": 993,
-     "item_type": "Arbalist Secondary Weapon",
-     "base_stats": {
-      "PHYS ATK": "427",
-      "Basic ATK DMG Boost": "34.6%",
-      "Monster ATK DMG Boost": "36.7%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 427,
-      "Basic ATK DMG Boost": 34.6,
-      "Monster ATK DMG Boost": 36.7
-     },
-     "additional": {
-      "CRIT DMG Reduction": "1.2%",
-      "PvP ATK DMG Boost": "2.4%",
-      "Monster DMG Reduction": "0.5%"
-     },
-     "additional_num": {
-      "CRIT DMG Reduction": 1.2,
-      "PvP ATK DMG Boost": 2.4,
-      "Monster DMG Reduction": 0.5
-     },
-     "additional_rarity": {
-      "CRIT DMG Reduction": "C",
-      "PvP ATK DMG Boost": "S",
-      "Monster DMG Reduction": "C"
-     },
-     "primal_force_header": true,
-     "more_below": false,
-     "power_conf": 0.82,
-     "idx": 3,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.21
-     },
-     "crop": "items/28383283_item_armor_mid-left.png"
-    },
-    {
-     "slot": "gloves",
-     "name": "Spirit Suppression Martial Uniform Gloves",
-     "enhance": 8,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 3649,
-     "power_base": 1715,
-     "power_bonus": 1934,
-     "item_type": "Arbalist Gloves",
-     "base_stats": {
-      "Accuracy": "258",
-      "Monster ATK DMG Boost": "75.3%",
-      "PvP ATK DMG Boost": "20.2%",
-      "HP": "6,820"
-     },
-     "base_stats_num": {
-      "Accuracy": 258,
-      "Monster ATK DMG Boost": 75.3,
-      "PvP ATK DMG Boost": 20.2,
-      "HP": 6820
-     },
-     "additional": {
-      "CRIT": "12",
-      "Stun Success Boost": "1.5%",
-      "Debilitation Success Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT": 12,
-      "Stun Success Boost": 1.5,
-      "Debilitation Success Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT": "A",
-      "Stun Success Boost": "C",
-      "Debilitation Success Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 4,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 249,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.19
-     },
-     "crop": "items/28383283_item_armor_mid-right.png"
-    },
-    {
-     "slot": "top",
-     "name": "Spirit Suppression Martial Uniform Top",
-     "enhance": 8,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 5261,
-     "power_base": 2539,
-     "power_bonus": 2722,
-     "item_type": "Arbalist Top",
-     "base_stats": {
-      "PHYS DEF": "585",
-      "Spell DEF": "585",
-      "Monster DMG Reduction": "75.3%",
-      "CRIT ATK DMG Boost": "92.9%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 585,
-      "Spell DEF": 585,
-      "Monster DMG Reduction": 75.3,
-      "CRIT ATK DMG Boost": 92.9
-     },
-     "additional": {
-      "PvP ATK DMG Boost": "0.4%",
-      "Monster ATK DMG Boost": "0.5%",
-      "Ebilitation Success Boost": "4.5%",
-      "Knockdown Success Boost": "1.5%"
-     },
-     "additional_num": {
-      "PvP ATK DMG Boost": 0.4,
-      "Monster ATK DMG Boost": 0.5,
-      "Ebilitation Success Boost": 4.5,
-      "Knockdown Success Boost": 1.5
-     },
-     "additional_rarity": {
-      "PvP ATK DMG Boost": "C",
-      "Monster ATK DMG Boost": "C",
-      "Ebilitation Success Boost": "A",
-      "Knockdown Success Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 248,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.2
-     },
-     "crop": "items/28383283_item_armor_bottom-left.png"
-    },
-    {
-     "slot": "boots",
-     "name": "Heavenly Connection Martial Uniform Shoes",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 4489,
-     "power_base": 2535,
-     "power_bonus": 1954,
-     "item_type": "Arbalist Boots",
-     "base_stats": {
-      "PHYS DEF": "319",
-      "EVA": "278",
-      "All ATK DMG Boost": "18.9%",
-      "All DMG Reduction": "18.9%",
-      "HP": "7,246"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 319,
-      "EVA": 278,
-      "All ATK DMG Boost": 18.9,
-      "All DMG Reduction": 18.9,
-      "HP": 7246
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.2%",
-      "Monster ATK DMG Boost": "0.5%",
-      "Skill ATK DMG Boost": "1.5%",
-      "Skill DMG Reduction": "1.5%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.2,
-      "Monster ATK DMG Boost": 0.5,
-      "Skill ATK DMG Boost": 1.5,
-      "Skill DMG Reduction": 1.5
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "C",
-      "Monster ATK DMG Boost": "C",
-      "Skill ATK DMG Boost": "A",
-      "Skill DMG Reduction": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 6,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 236,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.19
-     },
-     "crop": "items/28383283_item_armor_bottom-right.png"
-    },
-    {
-     "slot": "necklace",
-     "name": "Heavenly Connection Necklace",
-     "enhance": 7,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 6185,
-     "power_base": 3196,
-     "power_bonus": 2989,
-     "item_type": "Common Necklace",
-     "base_stats": {
-      "PHYS ATK": "650",
-      "CRIT": "559",
-      "Boss DMG Reduction": "88.8%",
-      "CRIT EVA": "559",
-      "MP": "2,333"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 650,
-      "CRIT": 559,
-      "Boss DMG Reduction": 88.8,
-      "CRIT EVA": 559,
-      "MP": 2333
-     },
-     "additional": {
-      "CRIT": "12",
-      "All ATK DMG Boost": "0.9%",
-      "Stun Success Boost": "1.5%",
-      "Debilitation Success Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT": 12,
-      "All ATK DMG Boost": 0.9,
-      "Stun Success Boost": 1.5,
-      "Debilitation Success Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT": "A",
-      "All ATK DMG Boost": "A",
-      "Stun Success Boost": "C",
-      "Debilitation Success Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 250,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.19
-     },
-     "crop": "items/28383283_item_accessories_top-left.png"
-    },
-    {
-     "slot": "earrings",
-     "name": "Spacetime Earrings",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 2070,
-     "power_base": 1058,
-     "power_bonus": 1012,
-     "item_type": "Common Earrings",
-     "base_stats": {
-      "PHYS DEF": "220",
-      "Spell DEF": "220",
-      "Basic DMG Reduction": "34.6%",
-      "Monster DMG Reduction": "36.7%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 220,
-      "Spell DEF": 220,
-      "Basic DMG Reduction": 34.6,
-      "Monster DMG Reduction": 36.7
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.2%",
-      "Monster ATK DMG Boost": "0.5%",
-      "Monster DMG Reduction": "0.5%",
-      "Silence RES Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.2,
-      "Monster ATK DMG Boost": 0.5,
-      "Monster DMG Reduction": 0.5,
-      "Silence RES Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "C",
-      "Monster ATK DMG Boost": "C",
-      "Monster DMG Reduction": "C",
-      "Silence RES Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 2,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.22
-     },
-     "crop": "items/28383283_item_accessories_top-right.png"
-    },
-    {
-     "slot": "bracelet",
-     "name": "Spacetime Bracelet",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 5800,
-     "power_base": 3026,
-     "power_bonus": 2774,
-     "item_type": "Common Bracelet",
-     "base_stats": {
-      "Spell ATK": "536",
-      "Spell DEF": "542",
-      "Bash ATK DMG Boost": "86.1%",
-      "MP": "1,840"
-     },
-     "base_stats_num": {
-      "Spell ATK": 536,
-      "Spell DEF": 542,
-      "Bash ATK DMG Boost": 86.1,
-      "MP": 1840
-     },
-     "additional": {
-      "Boss ATK DMG Boost": "0.6%",
-      "Skill ATK DMG Boost": "1.5%",
-      "Stun Success Boost": "2.2%"
-     },
-     "additional_num": {
-      "Boss ATK DMG Boost": 0.6,
-      "Skill ATK DMG Boost": 1.5,
-      "Stun Success Boost": 2.2
-     },
-     "additional_rarity": {
-      "Boss ATK DMG Boost": "C",
-      "Skill ATK DMG Boost": "A",
-      "Stun Success Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 3,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.23
-     },
-     "crop": "items/28383283_item_accessories_mid-left.png"
-    },
-    {
-     "slot": "medallion",
-     "name": "Flying Tiger Medallion",
-     "enhance": null,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 1259,
-     "power_base": 700,
-     "power_bonus": 559,
-     "item_type": "Common Medallion",
-     "base_stats": {
-      "Monster ATK DMG Boost": "37.5%",
-      "CRIT EVA": "245",
-      "Monster Accuracy Boost": "74",
-      "CRIT ATK DMG Boost": "45.6%"
-     },
-     "base_stats_num": {
-      "Monster ATK DMG Boost": 37.5,
-      "CRIT EVA": 245,
-      "Monster Accuracy Boost": 74,
-      "CRIT ATK DMG Boost": 45.6
-     },
-     "additional": {
-      "Bash DMG Reduction": "1.6%",
-      "Monster ATK DMG Boost": "0.7%",
-      "All DMG Reduction": "0.3%"
-     },
-     "additional_num": {
-      "Bash DMG Reduction": 1.6,
-      "Monster ATK DMG Boost": 0.7,
-      "All DMG Reduction": 0.3
-     },
-     "additional_rarity": {
-      "Bash DMG Reduction": "C",
-      "Monster ATK DMG Boost": "B",
-      "All DMG Reduction": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.82,
-     "idx": 4,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": true,
-      "waited_s": 0.19
-     },
-     "crop": "items/28383283_item_accessories_mid-right.png"
-    },
-    {
-     "slot": "ring",
-     "name": "Heavenly Connection Ring",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 5204,
-     "power_base": 2958,
-     "power_bonus": 2246,
-     "item_type": "Common Ring",
-     "base_stats": {
-      "PHYS ATK": "599",
-      "Spell ATK": "599",
-      "Boss ATK DMG Boost": "81.8%",
-      "All ATK DMG Boost": "18.9%",
-      "All DMG Reduction": "18.9%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 599,
-      "Spell ATK": 599,
-      "Boss ATK DMG Boost": 81.8,
-      "All ATK DMG Boost": 18.9,
-      "All DMG Reduction": 18.9
-     },
-     "additional": {
-      "CRIT DMG Reduction": "1.2%",
-      "PvP DMG Reduction": "0.4%",
-      "Monster ATK DMG Boost": "0.5%",
-      "Skill ATK DMG Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT DMG Reduction": 1.2,
-      "PvP DMG Reduction": 0.4,
-      "Monster ATK DMG Boost": 0.5,
-      "Skill ATK DMG Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT DMG Reduction": "C",
-      "PvP DMG Reduction": "C",
-      "Monster ATK DMG Boost": "C",
-      "Skill ATK DMG Boost": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 246,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.2
-     },
-     "crop": "items/28383283_item_accessories_bottom-left.png"
-    },
-    {
-     "slot": "charm",
-     "name": "Heavenly Thunder Charm",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 2791,
-     "power_base": 1578,
-     "power_bonus": 1213,
-     "item_type": "Common Charm",
-     "base_stats": {
-      "Monster DMG Reduction": "61.4%",
-      "CRIT": "394",
-      "Monster EVA Boost": "117",
-      "Bash ATK DMG Boost": "75.9%",
-      "Bash DMG Reduction": "75.9%"
-     },
-     "base_stats_num": {
-      "Monster DMG Reduction": 61.4,
-      "CRIT": 394,
-      "Monster EVA Boost": 117,
-      "Bash ATK DMG Boost": 75.9,
-      "Bash DMG Reduction": 75.9
-     },
-     "additional": {
-      "Monster DMG Reduction": "0.5%",
-      "All ATK DMG Boost": "0.9%"
-     },
-     "additional_num": {
-      "Monster DMG Reduction": 0.5,
-      "All ATK DMG Boost": 0.9
-     },
-     "additional_rarity": {
-      "Monster DMG Reduction": "C",
-      "All ATK DMG Boost": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 6,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 253,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.19
-     },
-     "crop": "items/28383283_item_accessories_bottom-right.png"
-    }
-   ],
    "items_deduped": 0,
    "gear": [
     {
@@ -2869,6 +2208,946 @@
      "slot": "Medallion",
      "name": "Flying Tiger Medallion",
      "enhance": null,
+     "power": 1259
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5204
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Heavenly Thunder Charm",
+     "enhance": 6,
+     "power": 2791
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "level": 144,
+   "class": "Arbalist",
+   "main_class": "Arbalist",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "2",
+    "Power Score": "2",
+    "Codex": "2",
+    "Clan": "1",
+    "Collection Catalog": "5"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 20",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 11",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 3",
+     "Northern Profound Art": "Tier 3",
+     "Toad Stance": "Tier 10"
+    },
+    "solitude": "Tier 326(God Realm Stage 10)",
+    "conquests": {
+     "Tower of Conquest": "Stage 19",
+     "Forge": "Stage 18",
+     "Mine": "Stage 18",
+     "Millennial Tree": "Stage 18",
+     "Training Sanctum": "Stage 18",
+     "Tower of Quintessence": "Stage 18",
+     "Tower of Victory": "Stage 18",
+     "Holy Shrine": "Stage 17",
+     "Portal": "Stage 18",
+     "Sanctuary of Hydra": "Stage 6"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 2",
+     "Vermilion Bird Mystique": "Stage 2",
+     "Black Tortoise Mystique": "Stage 2",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "232",
+     "secondary": "231",
+     "pvp": "227"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 4",
+     "Heavenly Worship": "Tier 3",
+     "One Earth": "Tier 3",
+     "United Protection": "Tier 3"
+    },
+    "divine_chart": {
+     "Hwayang": "32",
+     "Haryeon": "24",
+     "Yuwoon": "10",
+     "Gangrim": "11"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(43 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 20,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 11,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 3,
+     "Northern Profound Art": 3,
+     "Toad Stance": 10
+    },
+    "solitude": {
+     "tier": 326,
+     "realm": "God Realm",
+     "realm_stage": 10
+    },
+    "conquests": {
+     "Tower of Conquest": 19,
+     "Forge": 18,
+     "Mine": 18,
+     "Millennial Tree": 18,
+     "Training Sanctum": 18,
+     "Tower of Quintessence": 18,
+     "Tower of Victory": 18,
+     "Holy Shrine": 17,
+     "Portal": 18,
+     "Sanctuary of Hydra": 6
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 2,
+     "Vermilion Bird Mystique": 2,
+     "Black Tortoise Mystique": 2,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 232,
+     "secondary": 231,
+     "pvp": 227
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 4,
+     "Heavenly Worship": 3,
+     "One Earth": 3,
+     "United Protection": 3
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 43
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 32,
+     "Haryeon": 24,
+     "Yuwoon": 10,
+     "Gangrim": 11
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.14,
+     "Spirit": 0.42,
+     "Magical Soul Orb": 0.29,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.75
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 455222,
+   "best_power_at": "2026-12-15T08:24:46-08:00",
+   "last_seen_rank": 2,
+   "last_seen_rank_date": "2026-12-21",
+   "page_power": {
+    "armor": 26643,
+    "accessories": 25427
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-21 23:28",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-21_2327",
+   "scanned_at": "2026-12-21T23:37:50-08:00",
+   "read_at": "2026-12-21T23:28:36-08:00",
+   "list_power": 469911,
+   "profile_power": 429196,
+   "power": 429196,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Demonic Dragon Horn BOW",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5454,
+     "power_base": 3085,
+     "power_bonus": 2369,
+     "item_type": "Arbalist Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,198",
+      "Accuracy": "278",
+      "Skill ATK DMG Boost": "61.9%",
+      "Skill DMG Reduction": "61.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1198,
+      "Accuracy": 278,
+      "Skill ATK DMG Boost": 61.9,
+      "Skill DMG Reduction": 61.9
+     },
+     "additional": {
+      "CRIT": "24",
+      "CRIT DMG Reduction": "1.2%",
+      "Debilitation Success Boost": "1.5%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT": 24,
+      "CRIT DMG Reduction": 1.2,
+      "Debilitation Success Boost": 1.5,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT": "S",
+      "CRIT DMG Reduction": "C",
+      "Debilitation Success Boost": "C",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "Spirit Suppression Martial Uniform Bottom",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5751,
+     "power_base": 2774,
+     "power_bonus": 2977,
+     "item_type": "Arbalist Bottoms",
+     "base_stats": {
+      "PHYS DEF": "291",
+      "PvP ATK DMG Boost": "20.2%",
+      "EVA": "258",
+      "HP": "13,647"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 291,
+      "PvP ATK DMG Boost": 20.2,
+      "EVA": 258,
+      "HP": 13647
+     },
+     "additional": {
+      "Monster DMG Reduction": "0.7%",
+      "Stun Success Boost": "1.5%",
+      "Debilitation Success Boost": "2.2%",
+      "Knockdown Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Monster DMG Reduction": 0.7,
+      "Stun Success Boost": 1.5,
+      "Debilitation Success Boost": 2.2,
+      "Knockdown Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Monster DMG Reduction": "B",
+      "Stun Success Boost": "C",
+      "Debilitation Success Boost": "B",
+      "Knockdown Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 245,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2039,
+     "power_base": 1046,
+     "power_bonus": 993,
+     "item_type": "Arbalist Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Basic ATK DMG Boost": "34.6%",
+      "Monster ATK DMG Boost": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Basic ATK DMG Boost": 34.6,
+      "Monster ATK DMG Boost": 36.7
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "PvP ATK DMG Boost": "2.4%",
+      "Monster DMG Reduction": "0.5%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "PvP ATK DMG Boost": 2.4,
+      "Monster DMG Reduction": 0.5
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "PvP ATK DMG Boost": "S",
+      "Monster DMG Reduction": "C"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/28383283_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3649,
+     "power_base": 1715,
+     "power_bonus": 1934,
+     "item_type": "Arbalist Gloves",
+     "base_stats": {
+      "Accuracy": "258",
+      "Monster ATK DMG Boost": "75.3%",
+      "PvP ATK DMG Boost": "20.2%",
+      "HP": "6,820"
+     },
+     "base_stats_num": {
+      "Accuracy": 258,
+      "Monster ATK DMG Boost": 75.3,
+      "PvP ATK DMG Boost": 20.2,
+      "HP": 6820
+     },
+     "additional": {
+      "CRIT": "12",
+      "Stun Success Boost": "1.5%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Stun Success Boost": 1.5,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Stun Success Boost": "C",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "Spirit Suppression Martial Uniform Top",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5261,
+     "power_base": 2539,
+     "power_bonus": 2722,
+     "item_type": "Arbalist Top",
+     "base_stats": {
+      "PHYS DEF": "585",
+      "Spell DEF": "585",
+      "Monster DMG Reduction": "75.3%",
+      "CRIT ATK DMG Boost": "92.9%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 585,
+      "Spell DEF": 585,
+      "Monster DMG Reduction": 75.3,
+      "CRIT ATK DMG Boost": 92.9
+     },
+     "additional": {
+      "PvP ATK DMG Boost": "0.4%",
+      "Monster ATK DMG Boost": "0.5%",
+      "Ebilitation Success Boost": "4.5%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "PvP ATK DMG Boost": 0.4,
+      "Monster ATK DMG Boost": 0.5,
+      "Ebilitation Success Boost": 4.5,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "PvP ATK DMG Boost": "C",
+      "Monster ATK DMG Boost": "C",
+      "Ebilitation Success Boost": "A",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 248,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "Heavenly Connection Martial Uniform Shoes",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": "I",
+     "power": 4489,
+     "power_base": 2535,
+     "power_bonus": 1954,
+     "item_type": "Arbalist Boots",
+     "base_stats": {
+      "PHYS DEF": "319",
+      "EVA": "278",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%",
+      "HP": "7,246"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 319,
+      "EVA": 278,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9,
+      "HP": 7246
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.2%",
+      "Monster ATK DMG Boost": "0.5%",
+      "Skill ATK DMG Boost": "1.5%",
+      "Skill DMG Reduction": "1.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.2,
+      "Monster ATK DMG Boost": 0.5,
+      "Skill ATK DMG Boost": 1.5,
+      "Skill DMG Reduction": 1.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "C",
+      "Monster ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "A",
+      "Skill DMG Reduction": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 244,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.17
+     },
+     "crop": "items/28383283_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 6185,
+     "power_base": 3196,
+     "power_bonus": 2989,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "650",
+      "CRIT": "559",
+      "Boss DMG Reduction": "88.8%",
+      "CRIT EVA": "559",
+      "MP": "2,333"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 650,
+      "CRIT": 559,
+      "Boss DMG Reduction": 88.8,
+      "CRIT EVA": 559,
+      "MP": 2333
+     },
+     "additional": {
+      "CRIT": "12",
+      "All ATK DMG Boost": "0.9%",
+      "Stun Success Boost": "1.5%",
+      "Debilitation Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "All ATK DMG Boost": 0.9,
+      "Stun Success Boost": 1.5,
+      "Debilitation Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "All ATK DMG Boost": "A",
+      "Stun Success Boost": "C",
+      "Debilitation Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 247,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.17
+     },
+     "crop": "items/28383283_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2070,
+     "power_base": 1058,
+     "power_bonus": 1012,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.2%",
+      "Monster ATK DMG Boost": "0.5%",
+      "Monster DMG Reduction": "0.5%",
+      "Silence RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.2,
+      "Monster ATK DMG Boost": 0.5,
+      "Monster DMG Reduction": 0.5,
+      "Silence RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "C",
+      "Monster ATK DMG Boost": "C",
+      "Monster DMG Reduction": "C",
+      "Silence RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Heavenly Connection Bracelet",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 7918,
+     "power_base": 4379,
+     "power_bonus": 3539,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "599",
+      "Spell DEF": "630",
+      "Bash ATK DMG Boost": "101.1%",
+      "Bash DMG Reduction": "101.1%",
+      "MP": "2,149"
+     },
+     "base_stats_num": {
+      "Spell ATK": 599,
+      "Spell DEF": 630,
+      "Bash ATK DMG Boost": 101.1,
+      "Bash DMG Reduction": 101.1,
+      "MP": 2149
+     },
+     "additional": {
+      "Bash DMG Reduction": "4.8%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Boss DMG Reduction": "0.6%",
+      "Debilitation Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 4.8,
+      "Boss ATK DMG Boost": 0.6,
+      "Boss DMG Reduction": 0.6,
+      "Debilitation Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "A",
+      "Boss ATK DMG Boost": "C",
+      "Boss DMG Reduction": "C",
+      "Debilitation Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 226,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 6,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1259,
+     "power_base": 700,
+     "power_bonus": 559,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "37.5%",
+      "CRIT EVA": "245",
+      "Monster Accuracy Boost": "74",
+      "CRIT ATK DMG Boost": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 37.5,
+      "CRIT EVA": 245,
+      "Monster Accuracy Boost": 74,
+      "CRIT ATK DMG Boost": 45.6
+     },
+     "additional": {
+      "Bash DMG Reduction": "1.6%",
+      "Monster ATK DMG Boost": "0.7%",
+      "All DMG Reduction": "0.3%"
+     },
+     "additional_num": {
+      "Bash DMG Reduction": 1.6,
+      "Monster ATK DMG Boost": 0.7,
+      "All DMG Reduction": 0.3
+     },
+     "additional_rarity": {
+      "Bash DMG Reduction": "C",
+      "Monster ATK DMG Boost": "B",
+      "All DMG Reduction": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.17
+     },
+     "crop": "items/28383283_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5204,
+     "power_base": 2958,
+     "power_bonus": 2246,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "Spell ATK": "599",
+      "Boss ATK DMG Boost": "81.8%",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "Spell ATK": 599,
+      "Boss ATK DMG Boost": 81.8,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "PvP DMG Reduction": "0.4%",
+      "Monster ATK DMG Boost": "0.5%",
+      "Skill ATK DMG Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "PvP DMG Reduction": 0.4,
+      "Monster ATK DMG Boost": 0.5,
+      "Skill ATK DMG Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "PvP DMG Reduction": "C",
+      "Monster ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 247,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Heavenly Thunder Charm",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 2791,
+     "power_base": 1578,
+     "power_bonus": 1213,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "61.4%",
+      "CRIT": "394",
+      "Monster EVA Boost": "117",
+      "Bash ATK DMG Boost": "75.9%",
+      "Bash DMG Reduction": "75.9%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 61.4,
+      "CRIT": 394,
+      "Monster EVA Boost": 117,
+      "Bash ATK DMG Boost": 75.9,
+      "Bash DMG Reduction": 75.9
+     },
+     "additional": {
+      "Monster DMG Reduction": "0.5%",
+      "All ATK DMG Boost": "0.9%"
+     },
+     "additional_num": {
+      "Monster DMG Reduction": 0.5,
+      "All ATK DMG Boost": 0.9
+     },
+     "additional_rarity": {
+      "Monster DMG Reduction": "C",
+      "All ATK DMG Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 249,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/28383283_item_accessories_bottom-right.png"
+    }
+   ],
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Demonic Dragon Horn BOW",
+     "enhance": 6,
+     "power": 5454
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Spirit Suppression Martial Uniform Bottom",
+     "enhance": 8,
+     "power": 5751
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 7,
+     "power": 2039
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 8,
+     "power": 3649
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Spirit Suppression Martial Uniform Top",
+     "enhance": 8,
+     "power": 5261
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Heavenly Connection Martial Uniform Shoes",
+     "enhance": 6,
+     "power": 4489
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "power": 6185
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2070
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Heavenly Connection Bracelet",
+     "enhance": 6,
+     "power": 7918
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 6,
      "power": 1259
     },
     {
@@ -3375,6 +3654,139 @@
      "from": 5,
      "to": 6,
      "delta": 1,
+     "better": true
+    }
+   ]
+  },
+  {
+   "from_scan": "2026-12-19_0038",
+   "to_scan": "2026-12-21_2327",
+   "scanned_at": "2026-12-21T23:37:50-08:00",
+   "changes": [
+    {
+     "stat": "Level",
+     "from": 142,
+     "to": 144,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 445376,
+     "to": 469911,
+     "delta": 24535,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 421514,
+     "to": 429196,
+     "delta": 7682,
+     "better": true
+    },
+    {
+     "stat": "Clan Position",
+     "from": "Elder",
+     "to": "Clan Member",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Bracelet",
+     "from": "Spacetime Bracelet",
+     "to": "Heavenly Connection Bracelet",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Conquests: Forge",
+     "from": 17,
+     "to": 18,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Mine",
+     "from": 17,
+     "to": 18,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Portal",
+     "from": 17,
+     "to": 18,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Training Sanctum",
+     "from": 17,
+     "to": 18,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: Heaven and Earth",
+     "from": 3,
+     "to": 4,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 23,
+     "to": 24,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Yuwoon",
+     "from": 9,
+     "to": 10,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Mystique: Black Tortoise Mystique",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Mystique: Unicorn Lion Mystique",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Mystique: Vermilion Bird Mystique",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Constitution",
+     "from": 19,
+     "to": 20,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Muscle STR M.",
+     "from": 11,
+     "to": 12,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Toad Stance",
+     "from": 6,
+     "to": 10,
+     "delta": 4,
      "better": true
     }
    ]

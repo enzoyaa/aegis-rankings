@@ -1,15 +1,16 @@
 {
- "name": "kuys",
+ "name": "BDL RATBU",
  "slug": "kuys",
  "names_seen": [
-  "kuys"
+  "kuys",
+  "BDL RATBU"
  ],
  "is_me": false,
- "best_power": 368226,
- "best_power_at": "2026-12-21T23:31:17-08:00",
- "main_class": "Arbalist",
+ "best_power": 375223,
+ "best_power_at": "2026-12-25T09:10:41-08:00",
+ "main_class": null,
  "class_switch": null,
- "possible_leveling_alt": false,
+ "possible_leveling_alt": null,
  "gear_anomaly": {
   "flag": false,
   "reasons": []
@@ -2577,33 +2578,33 @@
    ]
   },
   {
-   "rank": 16,
-   "level": 141,
+   "rank": 12,
+   "level": 143,
    "class": "Arbalist",
-   "main_class": "Arbalist",
+   "main_class": null,
    "class_switch": null,
-   "possible_leveling_alt": false,
+   "possible_leveling_alt": null,
    "clan": "Vikings",
-   "clan_position": "Clan Member",
-   "alias": "Clan Member",
+   "clan_position": "New Clan Member",
+   "alias": "New Clan Member",
    "rankings": {
-    "Level": "6",
-    "Power Score": "7",
-    "Codex": "7",
+    "Level": "7",
+    "Power Score": "12",
+    "Codex": "5",
     "Clan": "1",
-    "Collection Catalog": "22"
+    "Collection Catalog": "25"
    },
    "train": {
     "training": {
      "Constitution": "Tier 17",
-     "Muscle STR M.": "Tier 12",
+     "Muscle STR M.": "Tier 14",
      "Nine Yin M.": "Tier 12",
      "Nine Yang M.": "Tier 12",
-     "Violet Mist Art": "Tier 4",
-     "Northern Profound Art": "Tier 4",
+     "Violet Mist Art": "Tier 5",
+     "Northern Profound Art": "Tier 5",
      "Toad Stance": "Tier 9"
     },
-    "solitude": "Tier 292(God Realm Stage 6)",
+    "solitude": "Tier 296(God Realm Stage 7)",
     "conquests": {
      "Tower of Conquest": "Stage 19",
      "Forge": "Stage 18",
@@ -2614,19 +2615,19 @@
      "Tower of Victory": "Stage 18",
      "Holy Shrine": "Stage 17",
      "Portal": "Stage 17",
-     "Sanctuary of Hydra": "Stage 2"
+     "Sanctuary of Hydra": "Stage 3"
     },
     "mystique": {
      "Unicorn Lion Mystique": "Stage 1",
      "Vermilion Bird Mystique": "Stage 1",
      "Black Tortoise Mystique": "Stage 1",
      "White Tiger Mystique": "Stage 1",
-     "Blue Dragon Mystique": "Stage 1"
+     "Blue Dragon Mystique": "Stage 2"
     },
     "potential": {
-     "hunt": "192",
-     "secondary": "176",
-     "pvp": "201"
+     "hunt": "193",
+     "secondary": "177",
+     "pvp": "203"
     },
     "cosmic_harmony": {
      "Heaven and Earth": "Tier 2",
@@ -2636,8 +2637,8 @@
     },
     "divine_chart": {
      "Hwayang": "30",
-     "Haryeon": "23",
-     "Yuwoon": "20",
+     "Haryeon": "25",
+     "Yuwoon": "22",
      "Gangrim": "20"
     },
     "divine_dragon_descent": {
@@ -2647,17 +2648,17 @@
    "train_numeric": {
     "training": {
      "Constitution": 17,
-     "Muscle STR M.": 12,
+     "Muscle STR M.": 14,
      "Nine Yin M.": 12,
      "Nine Yang M.": 12,
-     "Violet Mist Art": 4,
-     "Northern Profound Art": 4,
+     "Violet Mist Art": 5,
+     "Northern Profound Art": 5,
      "Toad Stance": 9
     },
     "solitude": {
-     "tier": 292,
+     "tier": 296,
      "realm": "God Realm",
-     "realm_stage": 6
+     "realm_stage": 7
     },
     "conquests": {
      "Tower of Conquest": 19,
@@ -2669,19 +2670,19 @@
      "Tower of Victory": 18,
      "Holy Shrine": 17,
      "Portal": 17,
-     "Sanctuary of Hydra": 2
+     "Sanctuary of Hydra": 3
     },
     "mystique": {
      "Unicorn Lion Mystique": 1,
      "Vermilion Bird Mystique": 1,
      "Black Tortoise Mystique": 1,
      "White Tiger Mystique": 1,
-     "Blue Dragon Mystique": 1
+     "Blue Dragon Mystique": 2
     },
     "potential": {
-     "hunt": 192,
-     "secondary": 176,
-     "pvp": 201
+     "hunt": 193,
+     "secondary": 177,
+     "pvp": 203
     },
     "cosmic_harmony": {
      "Heaven and Earth": 2,
@@ -2697,8 +2698,8 @@
     },
     "divine_chart": {
      "Hwayang": 30,
-     "Haryeon": 23,
-     "Yuwoon": 20,
+     "Haryeon": 25,
+     "Yuwoon": 22,
      "Gangrim": 20
     }
    },
@@ -2709,12 +2710,11 @@
     "power_by_set": null,
     "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
     "diff_scores": {
-     "Magic Stone": 0.22,
-     "Spirit": 0.26,
-     "Mystical Piece": 0.54,
+     "Magic Stone": 0.19,
+     "Spirit": 0.59,
      "Magical Soul Orb": 0.28,
      "Ancient Treasure": 0.0,
-     "gear ring (info only)": 4.54
+     "gear ring (info only)": 5.69
     }
    },
    "temp_items": null,
@@ -2724,10 +2724,10 @@
     "reasons": []
    },
    "is_me": false,
-   "best_power": 368226,
-   "best_power_at": "2026-12-21T23:31:17-08:00",
-   "last_seen_rank": 7,
-   "last_seen_rank_date": "2026-12-21",
+   "best_power": 375223,
+   "best_power_at": "2026-12-25T09:10:41-08:00",
+   "last_seen_rank": 12,
+   "last_seen_rank_date": "2026-12-25",
    "page_power": {
     "armor": 23205,
     "accessories": 23866
@@ -2755,14 +2755,14 @@
      2
     ]
    },
-   "items_source": "2026-12-21 23:31 (carried over)",
+   "items_source": "2026-12-25 09:10",
    "items_partial_scan": null,
    "scan_id": "2026-12-25_0902",
    "scanned_at": "2026-12-25T09:18:19-08:00",
-   "read_at": "2026-12-21T23:31:17-08:00",
-   "list_power": 396640,
-   "profile_power": 368226,
-   "power": 368226,
+   "read_at": "2026-12-25T09:10:41-08:00",
+   "list_power": 375223,
+   "profile_power": 375223,
+   "power": 375223,
    "items": [
     {
      "slot": "weapon",
@@ -2770,7 +2770,7 @@
      "enhance": 7,
      "grade": "Epic",
      "bound": true,
-     "tier": "IV",
+     "tier": null,
      "power": 4241,
      "power_base": 2213,
      "power_bonus": 2028,
@@ -2817,9 +2817,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
-     "crop": "items/kuys_item_armor_top-left.png"
+     "crop": "items/bdl-ratbu_item_armor_top-left.png"
     },
     {
      "slot": "bottoms",
@@ -2876,9 +2876,9 @@
       "bright": 245,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
-     "crop": "items/kuys_item_armor_top-right.png"
+     "crop": "items/bdl-ratbu_item_armor_top-right.png"
     },
     {
      "slot": "secondary_weapon",
@@ -2930,9 +2930,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
-     "crop": "items/kuys_item_armor_mid-left.png"
+     "crop": "items/bdl-ratbu_item_armor_mid-left.png"
     },
     {
      "slot": "gloves",
@@ -2991,7 +2991,7 @@
       "reread": false,
       "waited_s": 0.16
      },
-     "crop": "items/kuys_item_armor_mid-right.png"
+     "crop": "items/bdl-ratbu_item_armor_mid-right.png"
     },
     {
      "slot": "top",
@@ -3042,12 +3042,12 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 250,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
      },
-     "crop": "items/kuys_item_armor_bottom-left.png"
+     "crop": "items/bdl-ratbu_item_armor_bottom-left.png"
     },
     {
      "slot": "boots",
@@ -3098,12 +3098,12 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 245,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
-     "crop": "items/kuys_item_armor_bottom-right.png"
+     "crop": "items/bdl-ratbu_item_armor_bottom-right.png"
     },
     {
      "slot": "necklace",
@@ -3159,20 +3159,20 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 251,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
      },
-     "crop": "items/kuys_item_accessories_top-left.png"
+     "crop": "items/bdl-ratbu_item_accessories_top-left.png"
     },
     {
      "slot": "earrings",
      "name": "Spacetime Earrings",
      "enhance": 7,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 2261,
      "power_base": 1058,
      "power_bonus": 1203,
@@ -3222,7 +3222,7 @@
       "reread": false,
       "waited_s": 0.16
      },
-     "crop": "items/kuys_item_accessories_top-right.png"
+     "crop": "items/bdl-ratbu_item_accessories_top-right.png"
     },
     {
      "slot": "bracelet",
@@ -3271,7 +3271,6 @@
      "primal_force_header": false,
      "more_below": false,
      "power_conf": 0.8,
-     "grade_source": "title_color",
      "idx": 3,
      "page": 2,
      "page_name": "accessories",
@@ -3280,9 +3279,9 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
-     "crop": "items/kuys_item_accessories_mid-left.png"
+     "crop": "items/bdl-ratbu_item_accessories_mid-left.png"
     },
     {
      "slot": "medallion",
@@ -3338,7 +3337,7 @@
       "reread": true,
       "waited_s": 0.17
      },
-     "crop": "items/kuys_item_accessories_mid-right.png"
+     "crop": "items/bdl-ratbu_item_accessories_mid-right.png"
     },
     {
      "slot": "ring",
@@ -3391,12 +3390,12 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 253,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.17
      },
-     "crop": "items/kuys_item_accessories_bottom-left.png"
+     "crop": "items/bdl-ratbu_item_accessories_bottom-left.png"
     },
     {
      "slot": "charm",
@@ -3452,12 +3451,12 @@
      "page_name": "accessories",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 247,
+      "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
-     "crop": "items/kuys_item_accessories_bottom-right.png"
+     "crop": "items/bdl-ratbu_item_accessories_bottom-right.png"
     }
    ],
    "items_deduped": 0,
@@ -4287,6 +4286,139 @@
      "stat": "Training: Violet Mist Art",
      "from": 3,
      "to": 4,
+     "delta": 1,
+     "better": true
+    }
+   ]
+  },
+  {
+   "from_scan": "2026-12-21_2327",
+   "to_scan": "2026-12-25_0902",
+   "scanned_at": "2026-12-25T09:18:19-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 7,
+     "to": 12,
+     "delta": 5,
+     "better": false
+    },
+    {
+     "stat": "Best power",
+     "from": 368226,
+     "to": 375223,
+     "delta": 6997,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 141,
+     "to": 143,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 396640,
+     "to": 375223,
+     "delta": -21417,
+     "better": false
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 368226,
+     "to": 375223,
+     "delta": 6997,
+     "better": true
+    },
+    {
+     "stat": "Clan Position",
+     "from": "Clan Member",
+     "to": "New Clan Member",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Conquests: Sanctuary of Hydra",
+     "from": 2,
+     "to": 3,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 23,
+     "to": 25,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Yuwoon",
+     "from": 20,
+     "to": 22,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Mystique: Blue Dragon Mystique",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: hunt",
+     "from": 192,
+     "to": 193,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 201,
+     "to": 203,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 176,
+     "to": 177,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 6,
+     "to": 7,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 292,
+     "to": 296,
+     "delta": 4,
+     "better": true
+    },
+    {
+     "stat": "Training: Muscle STR M.",
+     "from": 12,
+     "to": 14,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Training: Northern Profound Art",
+     "from": 4,
+     "to": 5,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Violet Mist Art",
+     "from": 4,
+     "to": 5,
      "delta": 1,
      "better": true
     }

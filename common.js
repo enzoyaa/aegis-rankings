@@ -61,6 +61,9 @@ const A = (() => {
   const names = (arr, n = 3) => arr.length <= n ? arr.join(', ') : arr.slice(0, n).join(', ') + ' +' + (arr.length - n) + ' more';
   const nm = p => (p && p.name) ? esc(p.name) : '<i class="dash">Name not captured</i>';
   const nmText = p => (p && p.name) ? p.name : 'Name not captured';
+  // Old names of a renamed player, oldest first (names_seen minus the current name).
+  const prevNames = d => { const out = []; for (const n of ((d && d.names_seen) || [])) if (n && n !== d.name && !out.includes(n)) out.push(n); return out; };
+  const prevNamesHTML = d => { const p = prevNames(d); return p.length ? '<div class="prevnames">Previously: ' + p.map(n => '<span class="badge b-prev">' + esc(n) + '</span>').join(' ') + '</div>' : ''; };
   // The scanner's slot is "ring" for every item, so the real slot comes from item_type.
   const SLOT_RE = /(Secondary Weapon|Weapon|Top|Bottoms|Gloves|Boots)$/;
   function slotKey(it) {
@@ -91,7 +94,7 @@ const A = (() => {
   function getSavedMe() { try { return localStorage.getItem(ME_KEY) || ''; } catch (e) { return ''; } }
   function setSavedMe(slug) { try { localStorage.setItem(ME_KEY, slug); } catch (e) {} }
   // Renamed players (same map as SLUG_ALIAS in scripts/ingest.py). Add new renames here too.
-  const SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada', 'teuboga': 'bdl-megabada'};
+  const SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada', 'teuboga': 'bdl-megabada', 'name-bab790de': '28383283', 'bdl-creepy': 'meukuzinho', 'bdl-ratbu': 'kuys'};
   // Follow renames (e.g. teuboga -> bdl-megabada). Returns the slug on the board, or null. Never requests a missing file.
   async function resolveSlug(slug, players) {
     let s = lc(slug);
@@ -375,5 +378,5 @@ const A = (() => {
     return '';
   }
   return {getRivals, setRivals, loadRivals, isRival, toggleRival, starBtn, paintStars, wireStars, currentNames, growthChart, chooseMe, resolveSlug, getSavedMe, setSavedMe, isMine, myCharacter, carriedNote, carriedShort, partialNote, TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
-    names, nm, nmText, slotKey, dedupeItems, itemsOf, badges, classCell, tempGear, statDefs, leaders, chart, header, footer, lightbox, scanPicker, GLABEL, GROUPS, dig, rankNum};
+    names, nm, nmText, prevNames, prevNamesHTML, slotKey, dedupeItems, itemsOf, badges, classCell, tempGear, statDefs, leaders, chart, header, footer, lightbox, scanPicker, GLABEL, GROUPS, dig, rankNum};
 })();

@@ -45,7 +45,10 @@ def save(p, obj):
 
 # Renamed players: the scanner gives the new name its own slug. Keep the first slug so history,
 # images and old links stay on one player. alias slug -> canonical slug.
-SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada', 'teuboga': 'bdl-megabada'}   # BDL MegaBada renamed to BDL MeuPeru (Dec 16) and TEUBOGA (Dec 19)
+SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada', 'teuboga': 'bdl-megabada',   # BDL MegaBada renamed to BDL MeuPeru (Dec 16) and TEUBOGA (Dec 19)
+             'name-bab790de': '28383283',   # 28383283 renamed to 白莲教总会长 (Dec 25)
+             'bdl-creepy': 'meukuzinho',    # MeuKuzinho renamed to BDL CREEPY (Dec 25)
+             'bdl-ratbu': 'kuys'}           # kuys renamed to BDL RATBU (Dec 25)
 
 
 
@@ -73,6 +76,12 @@ def merge_renamed(players):
         keep = dict(keep)
         if names:
             keep['previous_names'] = names
+        # best power is the highest ever recorded, so a rename must not lose the old name's best
+        # (28383283 reached 455,222 before becoming 白莲教总会长, whose own best is 437,330)
+        kb, db = keep.get('best_power'), drop.get('best_power')
+        if isinstance(db, (int, float)) and (not isinstance(kb, (int, float)) or db > kb):
+            keep['best_power'] = db
+            keep['best_power_at'] = drop.get('best_power_at')
         out[at[s]] = keep
         print(f"merged renamed player: kept {keep.get('name')}, dropped {drop.get('name')}")
     if len(out) != len(players):

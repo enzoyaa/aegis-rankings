@@ -291,3 +291,7 @@ footer{border-top-color:var(--line)}
   body.upg main.wrap>#out>.ev{margin:0}
   body.upg main.wrap>#out>.card{grid-column:1/-1}
 }
+
+/* old names of a renamed player, shown under the profile name */
+.prevnames{margin:4px 0 2px;font-size:12px;color:var(--mut)}
+.badge.b-prev{font-weight:600;color:var(--mut);border-color:rgba(143,155,179,.45);background:rgba(143,155,179,.08)}

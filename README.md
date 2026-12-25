@@ -1,7 +1,7 @@
 # AEGIS Top 100
 
 Rankings for the AEGIS MIR4 private server, read from in-game screens.
-Live site (once Pages is on): https://itsme1tan.github.io/aegis-rankings/
+Live site (once Pages is on): https://enzoyaa.github.io/aegis-rankings/
 
 Pages: `index.html` (rankings), `leaders.html` (server leaders), `player.html?p=<slug>` (player), `me.html` (enzoya).
 Plain HTML, CSS and JS. No build step.

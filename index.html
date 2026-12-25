@@ -1,18 +1,24 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AEGIS Top 100 Rankings</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=8"><script src="common.js?v=10"></script></head>
+<title>AEGIS Top 100 Rankings</title><meta name="theme-color" content="#090b10"><link rel="icon" type="image/png" href="img/enzoya-favicon.png">
+<link rel="stylesheet" href="style.css?v=10"><script src="common.js?v=12"></script></head>
 <body>
 <script>document.write(A.header('rank'))</script>
 <main class="wrap">
+ <section class="ytbanner" aria-label="Enzoya YouTube channel">
+  <img src="img/enzoya-banner.jpg" width="1200" height="675" alt="Enzoya channel banner: frog Lancer, throne, Kaizen clan, ENZOYA AEGISMIR4 KAIZEN">
+  <div class="ytcap"><div class="ytxt"><b>AEGISMIR4 &middot; KAIZEN</b><span>Top 100 Power &amp; Upgrade Tracker</span></div>
+   <a class="subbtn" href="https://www.youtube.com/@enzoyaa?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yticon" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#fff"/><path d="M11 5.5v9l8-4.5z" fill="#ef4444"/></svg>Subscribe @enzoyaa</a></div>
+ </section>
  <h1>AEGIS Top 100</h1>
  <div class="sub" id="meta">Loading...</div>
  <div class="bar">
   <input type="search" id="q" placeholder="Search name or clan" aria-label="Search">
-  <select id="fclass" aria-label="Class"><option value="">All classes</option></select>
   <select id="fclan" aria-label="Clan"><option value="">All clans</option></select>
   <span id="pick"></span>
  </div>
+ <div id="movers"></div>
+ <div class="chips" id="chips" role="group" aria-label="Filter by class or rivals"></div>
  <p class="sub swipe">Swipe the table sideways for more columns.</p>
  <div class="tblwrap"><table id="t"><thead><tr>
   <th data-k="rank" class="num sticky" title="Position on this board, by best power">#</th><th data-k="name">Name</th>
@@ -23,6 +29,7 @@
   <th data-k="clan">Clan</th><th data-k="lsr" class="num lsr" title="Where the game ranking listed them, and when">Last seen rank</th>
   <th data-k="chg" class="num" title="Change in latest power vs the read before">+/- Power</th><th data-k="flags">Flags</th>
  </tr></thead><tbody></tbody></table></div>
+ <div id="clans"></div>
  <p class="note">The board is ordered by best power: each player's highest recorded power across every scan, matched by name. The game reshuffles its own ranking daily at 8 AM, so that rank is only shown as "last seen". Power (list) comes from the ranking list, which refreshes at 12:00 server time. Tap a name for details.</p>
 </main>
 <script>document.write(A.footer())</script>
@@ -40,20 +47,22 @@
   const order = scan.players.slice().sort((a, b) => ((b.bestPower ?? -1) - (a.bestPower ?? -1)) || String(a.name || '').localeCompare(String(b.name || '')));
   const rows = order.map((p, i) => { const c = A.powerChange(p, prev ? (pmap[p.slug] || {}) : null); return Object.assign(p, {pos: i + 1, chg: c ? c.d : null, chgKind: c && c.kind, isNew: !!prev && !pmap[p.slug], lsr: A.isNum(p.last_seen_rank) ? p.last_seen_rank : null}); });
   rows.forEach(p => { p.rank = p.pos; });
+  await A.chooseMe(rows, false);   // ME badge follows the visitor's saved character
   meta.innerHTML = 'Scan: <b>' + A.esc(A.fmtPT(scan.scanned_at)) + '</b> &middot; ' + rows.length + ' players &middot; ordered by best power';
   document.getElementById('pick').innerHTML = idx.scans.length > 1 ? A.scanPicker(idx, scan.scan_id, v => { location.search = '?scan=' + encodeURIComponent(v); }) : '';
   const uniq = f => [...new Set(rows.map(f).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   const cls = p => p.main_class || p.class;
-  const fc = document.getElementById('fclass'), fl = document.getElementById('fclan');
-  uniq(cls).forEach(c => fc.add(new Option(c, c)));
+  const fl = document.getElementById('fclan');
+  let classF = '', rivalsOnly = false;
+  const rivals = await A.loadRivals(rows);
   uniq(p => p.clan).forEach(c => fl.add(new Option(c, c)));
-  if (!fc.options[1]) { fc.options[0].text = 'Class (not captured)'; fc.disabled = true; }
+  
   let key = 'rank', asc = true;
   const val = (p, k) => k === 'name' ? (p.name || null) : k === 'flags' ? (A.badges(p) ? 1 : 0) : k === 'class' ? (cls(p) || null) : p[k];
   function draw() {
     const q = document.getElementById('q').value.trim().toLowerCase();
     const list = rows.filter(p => (!q || (p.name || '').toLowerCase().includes(q) || (!p.name && 'name not captured'.includes(q)) || (p.clan || '').toLowerCase().includes(q)) &&
-      (!fc.value || cls(p) === fc.value) && (!fl.value || p.clan === fl.value));
+      (!classF || cls(p) === classF) && (!rivalsOnly || rivals.includes(p.slug)) && (!fl.value || p.clan === fl.value));
     list.sort((a, b) => {
       const x = val(a, key), y = val(b, key);
       if (x === null || x === undefined) return (y === null || y === undefined) ? a.rank - b.rank : 1;
@@ -64,7 +73,7 @@
     document.querySelectorAll('#t th').forEach(th => { th.classList.toggle('s', th.dataset.k === key); th.classList.toggle('asc', th.dataset.k === key && asc); });
     document.querySelector('#t tbody').innerHTML = list.length ? list.map(p => '<tr>' +
       '<td class="num rk sticky r' + p.rank + '">' + A.fmt(p.rank) + '</td>' +
-      '<td class="nm"><a href="player.html?p=' + encodeURIComponent(p.slug) + '">' + A.nm(p) + '</a>' + (p.isNew ? ' <span class="badge b-mut">New</span>' : '') + (A.carriedShort(p, scan.scanned_at) ? '<span class="lastseen carried">Gear from earlier scan</span>' : '') + (A.partialNote(p) ? '<span class="lastseen carried">Some gear not read</span>' : '') + (p.lsr !== null ? '<span class="lastseen mob">Last seen rank #' + p.lsr + ' (' + A.esc(p.last_seen_rank_date || '') + ')</span>' : '') + '</td>' +
+      '<td class="nm">' + (A.isMine(p) ? '' : A.starBtn(p.slug, rivals.includes(p.slug))) + '<a href="player.html?p=' + encodeURIComponent(p.slug) + '">' + A.nm(p) + '</a>' + (p.isNew ? ' <span class="badge b-mut">New</span>' : '') + (A.carriedShort(p, scan.scanned_at) ? '<span class="lastseen carried">Gear from earlier scan</span>' : '') + (A.partialNote(p) ? '<span class="lastseen carried">Some gear not read</span>' : '') + (p.lsr !== null ? '<span class="lastseen mob">Last seen rank #' + p.lsr + ' (' + A.esc(p.last_seen_rank_date || '') + ')</span>' : '') + '</td>' +
       '<td class="num"><b>' + A.fmt(p.bestPower) + '</b></td><td class="num">' + A.fmt(p.profilePower) + '</td><td class="num">' + A.fmt(p.listPower) + '</td>' +
       '<td>' + A.classCell(p) + '</td><td class="num">' + A.fmt(p.level) + '</td><td>' + A.show(p.clan) + '</td>' +
       '<td class="num lsr">' + (p.lsr !== null ? '#' + p.lsr + '<span class="lastseen">' + A.esc(p.last_seen_rank_date || '') + '</span>' : A.dash) + '</td>' +
@@ -73,7 +82,73 @@
   }
   document.querySelectorAll('#t th').forEach(th => th.onclick = () => {
     const k = th.dataset.k; if (k === key) asc = !asc; else { key = k; asc = ['rank', 'name', 'clan', 'class', 'lsr'].includes(k); } draw(); });
-  ['q', 'fclass', 'fclan'].forEach(id => document.getElementById(id).addEventListener('input', draw));
+  ['q', 'fclan'].forEach(id => document.getElementById(id).addEventListener('input', draw));
+
+  // ---- class chips + rivals chip ----
+  const chips = document.getElementById('chips');
+  function drawChips() {
+    const classes = uniq(cls);
+    chips.innerHTML = '<button type="button" class="chip riv' + (rivalsOnly ? ' on' : '') + '" data-riv="1">\u2605 Rivals' + (rivals.length ? ' (' + rivals.length + ')' : '') + '</button>' +
+      (classes.length ? '<button type="button" class="chip' + (!classF ? ' on' : '') + '" data-cls="">All classes</button>' +
+      classes.map(c => '<button type="button" class="chip' + (classF === c ? ' on' : '') + '" data-cls="' + A.esc(c) + '">' + A.esc(c) + ' <span class="sub">' + rows.filter(p => cls(p) === c).length + '</span></button>').join('') : '');
+  }
+  chips.addEventListener('click', e => {
+    const b = e.target.closest('button.chip'); if (!b) return;
+    if (b.dataset.riv) rivalsOnly = !rivalsOnly; else classF = b.dataset.cls;
+    drawChips(); draw();
+  });
+
+  // ---- biggest movers since the previous scan, and since the first scan ----
+  (async () => {
+    const box = document.getElementById('movers');
+    const pw = p => A.isNum(p.profilePower) ? p.profilePower : p.listPower;
+    const mv = (from, label) => {
+      const fm = Object.fromEntries(from.players.map(p => [p.slug, p]));
+      return rows.map(p => { const o = fm[p.slug]; const a = o ? pw(o) : null, b = pw(p); return (A.isNum(a) && A.isNum(b)) ? {p, d: b - a, a} : null; })
+        .filter(x => x && x.d > 0).sort((x, y) => y.d - x.d).slice(0, 5)
+        .map(x => ({x, label}));
+    };
+    const sets = [];
+    if (prev) sets.push({label: 'Since last scan (' + A.fmtDay(prev.scanned_at) + ')', list: mv(prev)});
+    const firstId = idx.scans.length ? idx.scans[0].id : null;
+    if (firstId && prevId && firstId !== prevId && firstId !== scan.scan_id) {
+      const first = await A.loadScan(idx, firstId);
+      if (first) sets.push({label: 'Since first scan (' + A.fmtDay(first.scanned_at) + ')', list: mv(first)});
+    }
+    const card = st => st.list.length ? '<div class="sub" style="margin-top:6px"><b>' + A.esc(st.label) + '</b>, profile power</div><div class="movers">' +
+      st.list.map(({x}, i) => '<div class="mv"><a href="player.html?p=' + encodeURIComponent(x.p.slug) + '">' + (i + 1) + '. ' + A.nm(x.p) + '</a><span class="g up">+' + A.fmt(x.d) + '</span>' +
+        '<div class="sub">' + A.fmt(x.a) + ' &rarr; ' + A.fmt(pw(x.p)) + (A.isNum(x.p.level) ? ' &middot; Lv ' + x.p.level : '') + '</div></div>').join('') + '</div>' : '';
+    const html = sets.map(card).join('');
+    box.innerHTML = html ? '<div class="card"><h2>Biggest movers</h2>' + html + '</div>' : '';
+  })();
+
+  // ---- clan breakdown ----
+  const clansBox = document.getElementById('clans');
+  function drawClans() {
+    const by = {};
+    rows.forEach(p => { const c = p.clan || 'No clan read'; (by[c] = by[c] || []).push(p); });
+    const list = Object.entries(by).map(([c, ps]) => {
+      const bp = ps.map(p => p.bestPower).filter(A.isNum);
+      const total = bp.reduce((a, b) => a + b, 0);
+      const top = ps.slice().sort((a, b) => (b.bestPower ?? -1) - (a.bestPower ?? -1))[0];
+      return {c, n: ps.length, total, avg: bp.length ? total / bp.length : null, top};
+    }).sort((a, b) => (b.avg ?? -1) - (a.avg ?? -1));
+    clansBox.innerHTML = '<div class="card"><h2>Clans <span class="sub">tap a clan to filter the board</span></h2><div class="clans">' + list.map(x =>
+      '<button type="button" class="clan' + (fl.value === x.c ? ' on' : '') + '" data-clan="' + A.esc(x.c) + '"><b class="cn">' + A.esc(x.c) + '</b> <span class="sub">' + x.n + ' player' + (x.n === 1 ? '' : 's') + '</span>' +
+      '<div class="cl"><span>Avg best power</span><i>' + (A.isNum(x.avg) ? A.fmt(Math.round(x.avg)) : A.dash) + '</i><span>Total best power</span><i>' + A.fmt(x.total) + '</i>' +
+      '<span>Top player</span><i>' + A.nm(x.top) + ' (#' + x.top.rank + ')</i></div></button>').join('') + '</div></div>';
+  }
+  clansBox.addEventListener('click', e => {
+    const b = e.target.closest('button.clan'); if (!b) return;
+    const c = b.dataset.clan;
+    if (c === 'No clan read') return;
+    fl.value = fl.value === c ? '' : c;
+    drawClans(); draw();
+    document.getElementById('t').scrollIntoView({behavior: 'smooth', block: 'start'});
+  });
+  fl.addEventListener('input', drawClans);
+  A.wireStars(rivals, () => { drawChips(); if (rivalsOnly) draw(); });
+  drawChips(); drawClans();
   draw();
 })().catch(e => { document.getElementById('meta').textContent = 'Could not load data: ' + e.message; console.error(e); });
 </script>

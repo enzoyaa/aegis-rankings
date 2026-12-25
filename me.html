@@ -1,13 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>My Character | AEGIS</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=8"><script src="common.js?v=10"></script></head>
+<title>My Character | AEGIS</title><meta name="theme-color" content="#090b10"><link rel="icon" type="image/png" href="img/enzoya-favicon.png">
+<link rel="stylesheet" href="style.css?v=10"><script src="common.js?v=12"></script></head>
 <body>
 <script>document.write(A.header('me'))</script>
 <main class="wrap" id="out"><p class="sub">Loading...</p></main>
 <script>document.write(A.footer())</script>
 <script>
-const ME = 'enzoya';
 function gapCell(gap, best) {
   if (!A.isNum(gap)) return A.dash;
   if (gap <= 0) return '<span class="up">Top</span><div class="gapbar"><i style="width:100%"></i></div>';
@@ -20,13 +19,19 @@ function gapCell(gap, best) {
   const scan = await A.loadScan(idx, A.qs('scan') || idx.latest);
   if (!scan) { out.innerHTML = '<div class="card empty"><b>No scans yet</b></div>'; return; }
   const P = scan.players;
-  const me = P.find(p => p.is_me) || P.find(p => (p.slug || '').toLowerCase() === ME);
+  const board = P.slice().sort((a, b) => ((b.bestPower ?? -1) - (a.bestPower ?? -1)) || String(a.name || '').localeCompare(String(b.name || '')));
+  board.forEach((p, i) => { p.boardPos = i + 1; });
+  const meSlug = await A.chooseMe(P);
+  const me = P.find(p => p.slug === meSlug);
+  const scanQ = A.qs('scan') ? '&scan=' + encodeURIComponent(A.qs('scan')) : '';
+  const picker = '<div class="mepick"><label for="mechar">Your character</label><select id="mechar" aria-label="Your character">' +
+    board.map(p => '<option value="' + A.esc(p.slug) + '"' + (p === me ? ' selected' : '') + '>#' + p.boardPos + ' ' + A.esc(A.nmText(p)) + ' (' + (A.isNum(p.bestPower) ? A.fmt(p.bestPower) : '&ndash;') + ')</option>').join('') +
+    '</select><span class="sub">Saved in this browser, so this tab opens on your character next time.</span></div>';
+  const wirePicker = () => { const sel = document.getElementById('mechar'); if (sel) sel.onchange = () => { A.setSavedMe(sel.value); location.href = 'me.html' + (scanQ ? '?' + scanQ.slice(1) : ''); }; };
   const when = A.esc(A.fmtPT(scan.scanned_at));
   if (!me) {
-    out.innerHTML = '<h1>My Character</h1><div class="card empty"><b>enzoya not in this scan yet</b>The scan from ' + when + ' has ' + P.length +
-      ' player' + (P.length === 1 ? '' : 's') + ' and does not include enzoya. Full scans always include enzoya, so this page fills in after the next full scan.<br><br>' +
-      '<a href="index.html">See the rankings</a> &middot; <a href="leaders.html">See server leaders</a></div>';
-    return;
+    out.innerHTML = '<h1>My Character</h1>' + picker + '<div class="card empty"><b>No character to compare</b>This scan has no players. Pick another scan or check back later.</div>';
+    wirePicker(); return;
   }
   const top10 = P.filter(p => A.isNum(p.rank) && p.rank <= 10 && p !== me);
   const avgOf = vals => { const v = vals.filter(A.isNum); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
@@ -73,18 +78,105 @@ function gapCell(gap, best) {
   const H = hist ? hist.history : [];
   const pts = f => H.map(x => ({x: A.fmtDay(x.scanned_at), y: f(x)}));
   const charts = H.length >= 2 ? [A.chart(pts(x => x.profile_power), {title: 'Power (profile)'}), A.chart(pts(x => x.rank), {title: 'Rank', lowBetter: true}), A.chart(pts(x => x.level), {title: 'Level'})].filter(Boolean).join('') : '';
+
+  // ---- 1v1 compare, my rivals, power growth ----
+  const rivals = await A.loadRivals(P);
+  const feed = await A.loadFeed();
+  const othersB = board.filter(p => p !== me);
+  let vsSlug = A.qs('vs') ? await A.resolveSlug(A.qs('vs'), P) : null;
+  if (!vsSlug || vsSlug === me.slug) vsSlug = (rivals.find(x => x !== me.slug)) || (othersB.find(p => p.boardPos === me.boardPos - 1) || othersB[0] || {}).slug;
+  const VS_KEY = 'aegis_compare_vs';
+  if (!A.qs('vs')) { try { const v = localStorage.getItem(VS_KEY); if (v && v !== me.slug && P.some(p => p.slug === v)) vsSlug = v; } catch (e) {} }
+  const SLOT_ORDER = ['Weapon', 'Secondary Weapon', 'Top', 'Bottoms', 'Gloves', 'Boots', 'Necklace', 'Earrings', 'Bracelet', 'Ring', 'Medallion', 'Charm'];
+  const sgn = d => (d > 0 ? '+' : '') + A.fmt(d);
+  function cmpRow(label, a, b, sub) {
+    const both = A.isNum(a) && A.isNum(b), d = both ? a - b : null;
+    const ca = both && d > 0 ? ' win' : both && d < 0 ? ' lose' : '', cb = both && d < 0 ? ' win' : both && d > 0 ? ' lose' : '';
+    if (both) { if (d > 0) score.w++; else if (d < 0) score.l++; else score.t++; }
+    return '<tr><td>' + label + (sub ? '<div class="sub">' + sub + '</div>' : '') + '</td><td class="num' + ca + '">' + (A.isNum(a) ? A.fmt(a) : A.dash) + '</td><td class="num' + cb + '">' + (A.isNum(b) ? A.fmt(b) : A.dash) + '</td>' +
+      '<td class="num">' + (both ? (d === 0 ? '<span class="dash">0</span>' : '<span class="' + (d > 0 ? 'up' : 'down') + '">' + sgn(d) + '</span>') : A.dash) + '</td></tr>';
+  }
+  const score = {w: 0, l: 0, t: 0};
+  function compareHTML(vs) {
+    score.w = score.l = score.t = 0;
+    if (!vs) return '<p class="sub">No other player to compare.</p>';
+    const sec = t => '<tr class="sec"><td colspan="4">' + t + '</td></tr>';
+    const mi = itemsBy(me), vi = itemsBy(vs);
+    const slots = SLOT_ORDER.filter(k => mi[k] || vi[k]).concat([...new Set(Object.keys(mi).concat(Object.keys(vi)))].filter(k => !SLOT_ORDER.includes(k)));
+    const gearSub = (a, b) => '<span class="' + (a && b && a.name !== b.name ? '' : '') + '">' + A.esc(a ? (a.name || '') : 'No item read') + '</span>' + (b && (!a || a.name !== b.name) ? ' vs ' + A.esc(b.name || '') : '');
+    const grp = (g, title) => {
+      const keys = [...new Set(Object.keys((me.train_numeric || {})[g] || {}).concat(Object.keys((vs.train_numeric || {})[g] || {})))];
+      if (!keys.length) return '';
+      const lab = k => ({hunt: 'Hunt', secondary: 'Secondary', pvp: 'PvP'}[k] || k);
+      return sec(title) + keys.map(k => cmpRow(A.esc(lab(k)), A.dig(me.train_numeric, [g, k]), A.dig(vs.train_numeric, [g, k]))).join('');
+    };
+    const body = sec('Overview') +
+      cmpRow('Best power', me.bestPower, vs.bestPower) + cmpRow('Power (profile)', me.profilePower, vs.profilePower) + cmpRow('Level', me.level, vs.level) +
+      sec('Gear enhance by slot') +
+      slots.map(k => cmpRow(A.esc(k), mi[k] ? mi[k].enhance : null, vi[k] ? vi[k].enhance : null, gearSub(mi[k], vi[k]))).join('') +
+      grp('conquests', 'Conquests') + grp('divine_chart', 'Divine Chart') + grp('potential', 'Potential');
+    return '<div class="score"><span class="up">Ahead in ' + score.w + '</span><span class="down">Behind in ' + score.l + '</span><span class="sub">Tied in ' + score.t + '</span></div>' +
+      '<div class="tblwrap"><table class="cmp"><thead><tr><th>Stat</th><th class="num">' + A.esc(A.nmText(me)) + '</th><th class="num">' + A.esc(A.nmText(vs)) + '</th><th class="num">Diff</th></tr></thead><tbody>' + body + '</tbody></table></div>' +
+      '<p class="sub" style="margin-top:6px">Green means ahead, red means behind. Gear shows +N; the small line shows the item, and the rival\'s item when it differs. <a href="player.html?p=' + encodeURIComponent(vs.slug) + '">See ' + A.esc(A.nmText(vs)) + '</a></p>';
+  }
+  const vsCard = '<div class="card" id="vscard"><h2>1v1 compare</h2><div class="vs"><label for="vssel">Compare with</label><select id="vssel" aria-label="Compare with">' +
+    othersB.map(p => '<option value="' + A.esc(p.slug) + '"' + (p.slug === vsSlug ? ' selected' : '') + '>#' + p.boardPos + ' ' + A.esc(A.nmText(p)) + ' (' + (A.isNum(p.bestPower) ? A.fmt(p.bestPower) : '&ndash;') + ')</option>').join('') +
+    '</select>' + (vsSlug ? A.starBtn(vsSlug, rivals.includes(vsSlug), true).replace('class="star', 'class="star lbl') : '') + '</div><div id="vsout"></div></div>';
+
+  const GEAR_TYPES = ['item_swap', 'item_new', 'enhance', 'grade', 'tier', 'stats'];
+  const evs = (feed.events || []).slice().sort((a, b) => String(b.ts).localeCompare(String(a.ts)));
+  function latestGear(slug) {
+    const e = evs.find(x => x.slug === slug && GEAR_TYPES.includes(x.type));
+    if (!e) return 'No gear change recorded yet.';
+    const slot = e.slot ? String(e.slot).replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()) : '';
+    const v = x => x === null || x === undefined ? '?' : (typeof x === 'object' ? '' : A.esc(x));
+    let t;
+    if (e.type === 'item_swap') t = slot + ' swapped: ' + v(e.old) + ' &rarr; ' + v(e.new);
+    else if (e.type === 'item_new') t = slot + ': new ' + v(e.new);
+    else if (e.type === 'enhance') t = slot + ' ' + v(e.item) + ': +' + v(e.old) + ' &rarr; +' + v(e.new);
+    else if (e.type === 'stats') t = slot + ' ' + v(e.item) + ': stats rerolled';
+    else t = slot + ' ' + v(e.item) + ': ' + e.type + ' ' + v(e.old) + ' &rarr; ' + v(e.new);
+    return t + ' <span class="sub">(' + A.esc(A.fmtPT(e.ts)) + (e.confidence === 'low' ? ', low confidence' : '') + ')</span>';
+  }
+  function rivalsHTML() {
+    const list = rivals.filter(x => x !== me.slug).map(x => P.find(p => p.slug === x)).filter(Boolean);
+    if (!list.length) return '<p class="sub">No rivals saved yet. Tap the \u2606 star next to a player on the <a href="index.html">Rankings</a>, on a player page, or next to the 1v1 picker above.</p>';
+    return '<div class="rivals">' + list.map(p => {
+      const d = A.isNum(p.bestPower) && A.isNum(me.bestPower) ? p.bestPower - me.bestPower : null;
+      const gap = d === null ? A.dash : d === 0 ? '<span class="dash">Even</span>' : '<span class="' + (d > 0 ? 'down' : 'up') + '">' + sgn(d) + '</span><div class="sub">' + (d > 0 ? 'ahead of you' : 'behind you') + '</div>';
+      return '<div class="rv">' + A.starBtn(p.slug, true) + '<div class="rvm"><a href="player.html?p=' + encodeURIComponent(p.slug) + '">' + A.nm(p) + '</a> <span class="sub">#' + p.boardPos + ' &middot; Best power ' + A.fmt(p.bestPower) + (A.isNum(p.level) ? ' &middot; Lv ' + p.level : '') + '</span>' +
+        '<div class="sub">Latest gear: ' + latestGear(p.slug) + '</div><div style="margin-top:2px"><a class="sub" href="me.html?vs=' + encodeURIComponent(p.slug) + '">Compare 1v1</a></div></div><div class="gap num">' + gap + '</div></div>';
+    }).join('') + '</div>';
+  }
+  const rivalsCard = '<div class="card"><h2>My rivals</h2><div id="rivout">' + rivalsHTML() + '</div></div>';
+  const growth = A.growthChart(H.map(x => ({x: A.fmtDay(x.scanned_at), y: A.isNum(x.profile_power) ? x.profile_power : x.power, lv: x.level})), {title: 'Power (profile) over time'});
   const img = (hist && hist.images) || {};
-  out.innerHTML = '<h1>' + A.esc(me.name) + ' <span class="badge b-me">ME</span></h1><div class="sub">Board #' + A.fmt(me.rank) + ' by best power &middot; Best power ' + A.fmt(me.bestPower) + ' &middot; Last seen rank ' + (A.isNum(me.last_seen_rank) ? '#' + me.last_seen_rank + ' (' + A.esc(me.last_seen_rank_date || '') + ')' : '&ndash;') + ' &middot; Power (profile) ' + A.fmt(me.profilePower) + ' &middot; Power (list) ' + A.fmt(me.listPower) + ' &middot; Scan ' + when + '</div>' +
+  out.innerHTML = picker + '<h1>' + A.esc(me.name) + ' <span class="badge b-me">ME</span></h1><div class="sub">Board #' + A.fmt(me.rank) + ' by best power &middot; Best power ' + A.fmt(me.bestPower) + ' &middot; Last seen rank ' + (A.isNum(me.last_seen_rank) ? '#' + me.last_seen_rank + ' (' + A.esc(me.last_seen_rank_date || '') + ')' : '&ndash;') + ' &middot; Power (profile) ' + A.fmt(me.profilePower) + ' &middot; Power (list) ' + A.fmt(me.listPower) + ' &middot; Scan ' + when + '</div>' +
+    '<div class="duo">' + vsCard + rivalsCard + '</div>' +
     '<div class="card"><h2>Where to improve</h2><p class="sub">Biggest gaps to the server high first. Locked means not unlocked yet. Top 10 avg uses the other players in the top 10 of the best power board that have the stat.</p><div class="tblwrap"><table class="cmp"><thead><tr><th>Stat</th><th class="num">Mine</th><th class="num">Server high</th><th class="num">Top 10 avg</th><th class="num">Gap</th></tr></thead><tbody>' +
     rows.map(r => '<tr><td>' + A.esc(r.d.label) + '<div class="sub">' + A.esc(A.GLABEL[r.d.group] || '') + '</div></td><td class="num">' + (r.locked ? '<span class="down">Locked</span>' : A.fmt(r.mine)) + '</td><td class="num" title="' + A.esc(r.who) + '">' + A.fmt(r.best) + '<div class="sub">' + A.esc(r.who) + '</div></td><td class="num">' + r1(r.avg) + '</td><td class="num">' + gapCell(r.gap, r.best) + '</td></tr>').join('') +
     '</tbody></table></div></div>' +
     '<p class="sub">Gear is compared by slot across all classes, so weapons and armor from other classes count too.</p>' +
-    gearTable('Gear power by slot', gearRows('power')) + gearTable('Gear enhance by slot', gearRows('enhance')) +
+    '<div class="duo">' + gearTable('Gear power by slot', gearRows('power')) + gearTable('Gear enhance by slot', gearRows('enhance')) + '</div>' +
     '<div class="card"><h2>My gear sets</h2><div class="pics two">' +
       (img.equip ? '<figure><img src="' + img.equip.path + '" data-zoom="' + img.equip.path + '" alt="My gear set 1"><figcaption><b>My set 1</b></figcaption></figure>' : '') +
       (img.equip_set2 ? '<figure><img src="' + img.equip_set2.path + '" data-zoom="' + img.equip_set2.path + '" alt="My gear set 2"><figcaption><b>My set 2</b></figcaption></figure>' : '') + '</div>' +
       '<p><a href="player.html?p=' + encodeURIComponent(me.slug) + '">See my item details</a></p></div>' +
-    '<div class="card"><h2>Progress</h2>' + (charts ? '<div class="charts">' + charts + '</div>' : '<p class="sub">Charts show up after 2 or more scans. This is the first scan.</p>') + '</div>';
+    '<div class="card"><h2>Progress</h2>' + growth + (charts ? '<div style="height:10px"></div>' : '') + (charts ? '<div class="charts">' + charts + '</div>' : '<p class="sub">Charts show up after 2 or more scans. This is the first scan.</p>') + '</div>';
+  wirePicker();
+  const vsSel = document.getElementById('vssel'), vsOut = document.getElementById('vsout');
+  const drawVs = () => {
+    const vs = P.find(p => p.slug === vsSel.value);
+    vsOut.innerHTML = compareHTML(vs);
+    const btn = document.querySelector('#vscard [data-rival]');
+    if (btn && vs) { btn.dataset.rival = vs.slug; }
+    A.paintStars(rivals);
+  };
+  if (vsSel) {
+    vsSel.onchange = () => { try { localStorage.setItem(VS_KEY, vsSel.value); } catch (e) {} drawVs(); };
+    drawVs();
+  }
+  A.wireStars(rivals, () => { document.getElementById('rivout').innerHTML = rivalsHTML(); A.paintStars(rivals); });
   A.lightbox();
 })().catch(e => { document.getElementById('out').textContent = 'Could not load data: ' + e.message; console.error(e); });
 </script>

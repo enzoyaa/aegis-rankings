@@ -5,8 +5,8 @@
   "Mizeravao"
  ],
  "is_me": false,
- "best_power": 345480,
- "best_power_at": "2026-12-21T23:34:31-08:00",
+ "best_power": 350236,
+ "best_power_at": "2026-12-25T09:13:24-08:00",
  "main_class": "Taoist",
  "class_switch": [
   {
@@ -14,9 +14,15 @@
    "scanned_at": "2026-12-15T08:20:03-08:00",
    "from": "Arbalist",
    "to": "Taoist"
+  },
+  {
+   "scan": "2026-12-25",
+   "scanned_at": "2026-12-25T09:02:32-08:00",
+   "from": "Taoist",
+   "to": "Arbalist"
   }
  ],
- "possible_leveling_alt": false,
+ "possible_leveling_alt": true,
  "gear_anomaly": {
   "flag": false,
   "reasons": []
@@ -37,81 +43,85 @@
   {
    "class": "Taoist",
    "scan_id": "2026-12-15_0820"
+  },
+  {
+   "class": "Arbalist",
+   "scan_id": "2026-12-25_0902"
   }
  ],
  "images": {
   "character": {
    "path": "img/mizeravao/character.webp",
-   "scan_id": "2026-12-21_2327",
+   "scan_id": "2026-12-25_0902",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/mizeravao/equip.webp",
-   "scan_id": "2026-12-21_2327",
+   "scan_id": "2026-12-25_0902",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/mizeravao/equip_set2.webp",
-   "scan_id": "2026-12-21_2327",
+   "scan_id": "2026-12-25_0902",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/mizeravao/train.webp",
-   "scan_id": "2026-12-21_2327",
+   "scan_id": "2026-12-25_0902",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/mizeravao/items/armor_top-left.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "armor_top-right": {
     "path": "img/mizeravao/items/armor_top-right.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "armor_mid-left": {
     "path": "img/mizeravao/items/armor_mid-left.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "armor_mid-right": {
     "path": "img/mizeravao/items/armor_mid-right.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "armor_bottom-left": {
     "path": "img/mizeravao/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "armor_bottom-right": {
     "path": "img/mizeravao/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "accessories_top-left": {
     "path": "img/mizeravao/items/accessories_top-left.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "accessories_top-right": {
     "path": "img/mizeravao/items/accessories_top-right.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "accessories_mid-left": {
     "path": "img/mizeravao/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "accessories_mid-right": {
     "path": "img/mizeravao/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "accessories_bottom-left": {
     "path": "img/mizeravao/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    },
    "accessories_bottom-right": {
     "path": "img/mizeravao/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-21_2327"
+    "scan_id": "2026-12-25_0902"
    }
   }
  },
@@ -2527,704 +2537,6 @@
    "list_power": 343226,
    "profile_power": 345480,
    "power": 345480,
-   "items": [
-    {
-     "slot": "weapon",
-     "name": "Harmony Dragon Sword",
-     "enhance": 8,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 10792,
-     "power_base": 5140,
-     "power_bonus": 5652,
-     "item_type": "Taoist Weapon",
-     "base_stats": {
-      "PHYS ATK": "1,404",
-      "Spell ATK": "1,404",
-      "Accuracy": "326",
-      "Skill ATK DMG Boost": "72.5%",
-      "Skill DMG Reduction": "72.5%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 1404,
-      "Spell ATK": 1404,
-      "Accuracy": 326,
-      "Skill ATK DMG Boost": 72.5,
-      "Skill DMG Reduction": 72.5
-     },
-     "additional": {
-      "All DMG Reduction": "0.4%",
-      "Stun RES Boost": "1.5%",
-      "Silence Success Boost": "13.5%",
-      "Knockdown RES Boost": "10.4%"
-     },
-     "additional_num": {
-      "All DMG Reduction": 0.4,
-      "Stun RES Boost": 1.5,
-      "Silence Success Boost": 13.5,
-      "Knockdown RES Boost": 10.4
-     },
-     "additional_rarity": {
-      "All DMG Reduction": "B",
-      "Stun RES Boost": "C",
-      "Silence Success Boost": "S",
-      "Knockdown RES Boost": "S"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 254,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.17
-     },
-     "crop": "items/mizeravao_item_armor_top-left.png"
-    },
-    {
-     "slot": "bottoms",
-     "name": "Transcender's Outfit",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 6368,
-     "power_base": 3589,
-     "power_bonus": 2779,
-     "item_type": "Taoist Bottoms",
-     "base_stats": {
-      "PHYS DEF": "319",
-      "PvP ATK DMG Boost": "21.6%",
-      "EVA": "278",
-      "PvP DMG Reduction": "21.6%",
-      "HP": "14,493"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 319,
-      "PvP ATK DMG Boost": 21.6,
-      "EVA": 278,
-      "PvP DMG Reduction": 21.6,
-      "HP": 14493
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.2%",
-      "CRIT DMG Reduction": "3.6%",
-      "Boss DMG Reduction": "0.9%",
-      "Stun Success Boost": "1.5%",
-      "Basic ATK DMG Boost": "0.4%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.2,
-      "CRIT DMG Reduction": 3.6,
-      "Boss DMG Reduction": 0.9,
-      "Stun Success Boost": 1.5,
-      "Basic ATK DMG Boost": 0.4
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "C",
-      "CRIT DMG Reduction": "A",
-      "Boss DMG Reduction": "B",
-      "Stun Success Boost": "C",
-      "Basic ATK DMG Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 2,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 234,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.17
-     },
-     "crop": "items/mizeravao_item_armor_top-right.png"
-    },
-    {
-     "slot": "secondary_weapon",
-     "name": "Tathagata's Fly-Whisk",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 3398,
-     "power_base": 1718,
-     "power_bonus": 1680,
-     "item_type": "Taoist Secondary Weapon",
-     "base_stats": {
-      "PHYS ATK": "427",
-      "Spell ATK": "427",
-      "Basic ATK DMG Boost": "34.6%",
-      "Monster ATK DMG Boost": "36.7%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 427,
-      "Spell ATK": 427,
-      "Basic ATK DMG Boost": 34.6,
-      "Monster ATK DMG Boost": 36.7
-     },
-     "additional": {
-      "BOSS ATK DMG Boost": "0.9%",
-      "Silence RES Boost": "10.4%",
-      "Drop Chance Boost": "0.5%",
-      "Basic ATK DMG Boost": "0.4%"
-     },
-     "additional_num": {
-      "BOSS ATK DMG Boost": 0.9,
-      "Silence RES Boost": 10.4,
-      "Drop Chance Boost": 0.5,
-      "Basic ATK DMG Boost": 0.4
-     },
-     "additional_rarity": {
-      "BOSS ATK DMG Boost": "B",
-      "Silence RES Boost": "S",
-      "Drop Chance Boost": "C",
-      "Basic ATK DMG Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "grade_source": "title_color",
-     "idx": 3,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/mizeravao_item_armor_mid-left.png"
-    },
-    {
-     "slot": "gloves",
-     "name": "Heavenly Horse Gloves",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 3380,
-     "power_base": 1715,
-     "power_bonus": 1665,
-     "item_type": "Taoist Gloves",
-     "base_stats": {
-      "Accuracy": "239",
-      "Monster ATK DMG Boost": "69.8%",
-      "PvP DMG Reduction": "18.7%",
-      "HP": "6,321"
-     },
-     "base_stats_num": {
-      "Accuracy": 239,
-      "Monster ATK DMG Boost": 69.8,
-      "PvP DMG Reduction": 18.7,
-      "HP": 6321
-     },
-     "additional": {
-      "CRIT EVA": "12",
-      "GJ CRIT DMG Reduction": "8.3%",
-      "Skill DMG Reduction": "0.7%",
-      "Knockdown Success Boost": "1.5%",
-      "Basic ATK DMG Boost": "0.4%"
-     },
-     "additional_num": {
-      "CRIT EVA": 12,
-      "GJ CRIT DMG Reduction": 8.3,
-      "Skill DMG Reduction": 0.7,
-      "Knockdown Success Boost": 1.5,
-      "Basic ATK DMG Boost": 0.4
-     },
-     "additional_rarity": {
-      "CRIT EVA": "A",
-      "GJ CRIT DMG Reduction": "S",
-      "Skill DMG Reduction": "B",
-      "Knockdown Success Boost": "C",
-      "Basic ATK DMG Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.84,
-     "idx": 4,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/mizeravao_item_armor_mid-right.png"
-    },
-    {
-     "slot": "top",
-     "name": "Heavenly Horse Robe",
-     "enhance": 8,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 5273,
-     "power_base": 2539,
-     "power_bonus": 2734,
-     "item_type": "Taoist Top",
-     "base_stats": {
-      "PHYS DEF": "585",
-      "Spell DEF": "585",
-      "Monster DMG Reduction": "75.3%",
-      "CRIT DMG Reduction": "92.9%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 585,
-      "Spell DEF": 585,
-      "Monster DMG Reduction": 75.3,
-      "CRIT DMG Reduction": 92.9
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.8%",
-      "Skill DMG Reduction": "0.5%",
-      "All DMG Reduction": "1.8%",
-      "Debilitation Success Boost": "2.2%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.8,
-      "Skill DMG Reduction": 0.5,
-      "All DMG Reduction": 1.8,
-      "Debilitation Success Boost": 2.2
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "B",
-      "Skill DMG Reduction": "C",
-      "All DMG Reduction": "S",
-      "Debilitation Success Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/mizeravao_item_armor_bottom-left.png"
-    },
-    {
-     "slot": "boots",
-     "name": "Transcender's Boots",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 4619,
-     "power_base": 2535,
-     "power_bonus": 2084,
-     "item_type": "Taoist Boots",
-     "base_stats": {
-      "PHYS DEF": "319",
-      "EVA": "278",
-      "All ATK DMG Boost": "18.9%",
-      "All DMG Reduction": "18.9%",
-      "HP": "7,246"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 319,
-      "EVA": 278,
-      "All ATK DMG Boost": 18.9,
-      "All DMG Reduction": 18.9,
-      "HP": 7246
-     },
-     "additional": {
-      "Monster ATK DMG Boost": "0.7%",
-      "Stun Success Boost": "10.4%",
-      "Debilitation RES Boost": "1.5%",
-      "Silence RES Boost": "4.5%"
-     },
-     "additional_num": {
-      "Monster ATK DMG Boost": 0.7,
-      "Stun Success Boost": 10.4,
-      "Debilitation RES Boost": 1.5,
-      "Silence RES Boost": 4.5
-     },
-     "additional_rarity": {
-      "Monster ATK DMG Boost": "B",
-      "Stun Success Boost": "S",
-      "Debilitation RES Boost": "C",
-      "Silence RES Boost": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 6,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 238,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/mizeravao_item_armor_bottom-right.png"
-    },
-    {
-     "slot": "necklace",
-     "name": "Heavenly Connection Necklace",
-     "enhance": 7,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 6123,
-     "power_base": 3196,
-     "power_bonus": 2927,
-     "item_type": "Common Necklace",
-     "base_stats": {
-      "PHYS ATK": "650",
-      "CRIT": "559",
-      "Boss DMG Reduction": "88.8%",
-      "CRIT EVA": "559",
-      "MP": "2,333"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 650,
-      "CRIT": 559,
-      "Boss DMG Reduction": 88.8,
-      "CRIT EVA": 559,
-      "MP": 2333
-     },
-     "additional": {
-      "All DMG Reduction": "0.4%",
-      "Stun RES Boost": "1.5%",
-      "Debilitation RES Boost": "4.5%",
-      "Hunting EXP Boost": "0.75%",
-      "Drop Chance Boost": "0.5%"
-     },
-     "additional_num": {
-      "All DMG Reduction": 0.4,
-      "Stun RES Boost": 1.5,
-      "Debilitation RES Boost": 4.5,
-      "Hunting EXP Boost": 0.75,
-      "Drop Chance Boost": 0.5
-     },
-     "additional_rarity": {
-      "All DMG Reduction": "B",
-      "Stun RES Boost": "C",
-      "Debilitation RES Boost": "A",
-      "Hunting EXP Boost": "B",
-      "Drop Chance Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 241,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/mizeravao_item_accessories_top-left.png"
-    },
-    {
-     "slot": "earrings",
-     "name": "Chakravarti Earrings",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
-     "power": 2024,
-     "power_base": 961,
-     "power_bonus": 1063,
-     "item_type": "Common Earrings",
-     "base_stats": {
-      "PHYS DEF": "220",
-      "Spell DEF": "220",
-      "Basic DMG Reduction": "34.6%",
-      "Debilitation Success Boost": "18.7%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 220,
-      "Spell DEF": 220,
-      "Basic DMG Reduction": 34.6,
-      "Debilitation Success Boost": 18.7
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "2.4%",
-      "Monster ATK DMG Boost": "1.5%",
-      "Silence RES Boost": "2.2%",
-      "Lucky Drop Chance Boost": "0.5%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 2.4,
-      "Monster ATK DMG Boost": 1.5,
-      "Silence RES Boost": 2.2,
-      "Lucky Drop Chance Boost": 0.5
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "B",
-      "Monster ATK DMG Boost": "A",
-      "Silence RES Boost": "B",
-      "Lucky Drop Chance Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 2,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.17
-     },
-     "crop": "items/mizeravao_item_accessories_top-right.png"
-    },
-    {
-     "slot": "bracelet",
-     "name": "Spacetime Bracelet",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 5853,
-     "power_base": 3026,
-     "power_bonus": 2827,
-     "item_type": "Common Bracelet",
-     "base_stats": {
-      "Spell ATK": "536",
-      "Spell DEF": "542",
-      "Bash ATK DMG Boost": "86.1%",
-      "MP": "1,840"
-     },
-     "base_stats_num": {
-      "Spell ATK": 536,
-      "Spell DEF": 542,
-      "Bash ATK DMG Boost": 86.1,
-      "MP": 1840
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "2.4%",
-      "Monster DMG Reduction": "0.5%",
-      "Stun RES Boost": "2.2%",
-      "Debilitation RES Boost": "4.5%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 2.4,
-      "Monster DMG Reduction": 0.5,
-      "Stun RES Boost": 2.2,
-      "Debilitation RES Boost": 4.5
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "B",
-      "Monster DMG Reduction": "C",
-      "Stun RES Boost": "B",
-      "Debilitation RES Boost": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "grade_source": "title_color",
-     "idx": 3,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.17
-     },
-     "crop": "items/mizeravao_item_accessories_mid-left.png"
-    },
-    {
-     "slot": "medallion",
-     "name": "Crimson Bloom Medallion",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 1493,
-     "power_base": 700,
-     "power_bonus": 793,
-     "item_type": "Common Medallion",
-     "base_stats": {
-      "Monster ATK DMG Boost": "40.7%",
-      "CRIT EVA": "266",
-      "CRIT DMG Reduction": "49.5%"
-     },
-     "base_stats_num": {
-      "Monster ATK DMG Boost": 40.7,
-      "CRIT EVA": 266,
-      "CRIT DMG Reduction": 49.5
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.2%",
-      "PvP ATK DMG Boost": "1.2%",
-      "Monster ATK DMG Boost": "1.5%",
-      "Debilitation Success Boost": "2.2%",
-      "Silence RES Boost": "10.4%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.2,
-      "PvP ATK DMG Boost": 1.2,
-      "Monster ATK DMG Boost": 1.5,
-      "Debilitation Success Boost": 2.2,
-      "Silence RES Boost": 10.4
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "C",
-      "PvP ATK DMG Boost": "A",
-      "Monster ATK DMG Boost": "A",
-      "Debilitation Success Boost": "B",
-      "Silence RES Boost": "S"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.82,
-     "idx": 4,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": true,
-      "waited_s": 0.16
-     },
-     "crop": "items/mizeravao_item_accessories_mid-right.png"
-    },
-    {
-     "slot": "ring",
-     "name": "Spacetime Ring",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 4465,
-     "power_base": 2224,
-     "power_bonus": 2241,
-     "item_type": "Common Ring",
-     "base_stats": {
-      "PHYS ATK": "536",
-      "Spell ATK": "536",
-      "Boss ATK DMG Boost": "69.8%",
-      "All ATK DMG Boost": "17.1%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 536,
-      "Spell ATK": 536,
-      "Boss ATK DMG Boost": 69.8,
-      "All ATK DMG Boost": 17.1
-     },
-     "additional": {
-      "Monster ATK DMG Boost": "0.5%",
-      "Boss DMG Reduction": "0.9%",
-      "Stun RES Boost": "4.5%",
-      "Silence Success Boost": "1.5%",
-      "Silence RES Boost": "13.5%"
-     },
-     "additional_num": {
-      "Monster ATK DMG Boost": 0.5,
-      "Boss DMG Reduction": 0.9,
-      "Stun RES Boost": 4.5,
-      "Silence Success Boost": 1.5,
-      "Silence RES Boost": 13.5
-     },
-     "additional_rarity": {
-      "Monster ATK DMG Boost": "C",
-      "Boss DMG Reduction": "B",
-      "Stun RES Boost": "A",
-      "Silence Success Boost": "C",
-      "Silence RES Boost": "S"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.15
-     },
-     "crop": "items/mizeravao_item_accessories_bottom-left.png"
-    },
-    {
-     "slot": "charm",
-     "name": "Roar Charm",
-     "enhance": 9,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 1632,
-     "power_base": 700,
-     "power_bonus": 932,
-     "item_type": "Common Charm",
-     "base_stats": {
-      "Monster DMG Reduction": "47.1%",
-      "CRIT": "308",
-      "Monster EVA Boost": "92",
-      "Bash DMG Reduction": "57.3%"
-     },
-     "base_stats_num": {
-      "Monster DMG Reduction": 47.1,
-      "CRIT": 308,
-      "Monster EVA Boost": 92,
-      "Bash DMG Reduction": 57.3
-     },
-     "additional": {
-      "BOSS ATK DMG Boost": "0.9%",
-      "Monster DMG Reduction": "0.5%",
-      "Boss DMG Reduction": "4.1%",
-      "Skill DMG Reduction": "3.5%"
-     },
-     "additional_num": {
-      "BOSS ATK DMG Boost": 0.9,
-      "Monster DMG Reduction": 0.5,
-      "Boss DMG Reduction": 4.1,
-      "Skill DMG Reduction": 3.5
-     },
-     "additional_rarity": {
-      "BOSS ATK DMG Boost": "B",
-      "Monster DMG Reduction": "C",
-      "Boss DMG Reduction": "S",
-      "Skill DMG Reduction": "S"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "grade_source": "title_color",
-     "idx": 6,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": true,
-      "waited_s": 0.16
-     },
-     "crop": "items/mizeravao_item_accessories_bottom-right.png"
-    }
-   ],
    "items_deduped": 0,
    "gear": [
     {
@@ -3303,6 +2615,925 @@
      "name": "Spacetime Ring",
      "enhance": 7,
      "power": 4465
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Roar Charm",
+     "enhance": 9,
+     "power": 1632
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "level": 130,
+   "class": "Arbalist",
+   "main_class": "Taoist",
+   "class_switch": [
+    {
+     "scan": "2026-12-15",
+     "scanned_at": "2026-12-15T08:20:03-08:00",
+     "from": "Arbalist",
+     "to": "Taoist"
+    },
+    {
+     "scan": "2026-12-25",
+     "scanned_at": "2026-12-25T09:02:32-08:00",
+     "from": "Taoist",
+     "to": "Arbalist"
+    }
+   ],
+   "possible_leveling_alt": true,
+   "clan": "Vikings",
+   "clan_position": "New Clan Member",
+   "alias": "New Clan Member",
+   "rankings": {
+    "Level": "34",
+    "Power Score": "17",
+    "Codex": "20",
+    "Clan": "1",
+    "Collection Catalog": "18"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 16",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 13",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 7",
+     "Northern Profound Art": "Tier 5",
+     "Toad Stance": "Tier 8"
+    },
+    "solitude": "Tier 261(God Realm Stage 2)",
+    "conquests": {
+     "Tower of Conquest": "Stage 16",
+     "Forge": "Stage 15",
+     "Mine": "Stage 15",
+     "Millennial Tree": "Stage 15",
+     "Training Sanctum": "Stage 16",
+     "Tower of Quintessence": "Stage 16",
+     "Tower of Victory": "Stage 16",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 13",
+     "Sanctuary of Hydra": "Stage 4"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 2",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "163",
+     "secondary": "147",
+     "pvp": "161"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 2",
+     "Heavenly Worship": "Tier 3",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 2"
+    },
+    "divine_chart": {
+     "Hwayang": "30",
+     "Haryeon": "21",
+     "Yuwoon": "13",
+     "Gangrim": "20"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(21 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 16,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 13,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 7,
+     "Northern Profound Art": 5,
+     "Toad Stance": 8
+    },
+    "solitude": {
+     "tier": 261,
+     "realm": "God Realm",
+     "realm_stage": 2
+    },
+    "conquests": {
+     "Tower of Conquest": 16,
+     "Forge": 15,
+     "Mine": 15,
+     "Millennial Tree": 15,
+     "Training Sanctum": 16,
+     "Tower of Quintessence": 16,
+     "Tower of Victory": 16,
+     "Holy Shrine": 11,
+     "Portal": 13,
+     "Sanctuary of Hydra": 4
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 2,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 163,
+     "secondary": 147,
+     "pvp": 161
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 2,
+     "Heavenly Worship": 3,
+     "One Earth": 2,
+     "United Protection": 2
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 21
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 30,
+     "Haryeon": 21,
+     "Yuwoon": 13,
+     "Gangrim": 20
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.05,
+     "Spirit": 0.24,
+     "Mystical Piece": 0.82,
+     "Magical Soul Orb": 0.15,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 4.57
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 350236,
+   "best_power_at": "2026-12-25T09:13:24-08:00",
+   "last_seen_rank": 17,
+   "last_seen_rank_date": "2026-12-25",
+   "page_power": {
+    "armor": 22838,
+    "accessories": 22581
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-25 09:13",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-25_0902",
+   "scanned_at": "2026-12-25T09:18:19-08:00",
+   "read_at": "2026-12-25T09:13:24-08:00",
+   "list_power": 350236,
+   "profile_power": 350236,
+   "power": 350236,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Beyond Spacetime Bow",
+     "enhance": 6,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3904,
+     "power_base": 2213,
+     "power_bonus": 1691,
+     "item_type": "Arbalist Weapon",
+     "base_stats": {
+      "PHYS ATK": "979",
+      "Accuracy": "220",
+      "Skill ATK DMG Boost": "48.7%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 979,
+      "Accuracy": 220,
+      "Skill ATK DMG Boost": 48.7
+     },
+     "additional": {
+      "Monster ATK DMG Boost": "0.5%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "Skill ATK DMG Boost": "0.5%",
+      "All ATK DMG Boost": "0.3%",
+      "Silence RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Monster ATK DMG Boost": 0.5,
+      "BOSS ATK DMG Boost": 0.9,
+      "Skill ATK DMG Boost": 0.5,
+      "All ATK DMG Boost": 0.3,
+      "Silence RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Monster ATK DMG Boost": "C",
+      "BOSS ATK DMG Boost": "B",
+      "Skill ATK DMG Boost": "C",
+      "All ATK DMG Boost": "C",
+      "Silence RES Boost": "C"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.17
+     },
+     "crop": "items/mizeravao_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "Spirit Suppression Martial Uniform Bottom",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5269,
+     "power_base": 2774,
+     "power_bonus": 2495,
+     "item_type": "Arbalist Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "PvP ATK DMG Boost": "18.7%",
+      "EVA": "239",
+      "HP": "12,648"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "PvP ATK DMG Boost": 18.7,
+      "EVA": 239,
+      "HP": 12648
+     },
+     "additional": {},
+     "additional_num": {},
+     "additional_rarity": {},
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/mizeravao_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": "IV",
+     "power": 2069,
+     "power_base": 1046,
+     "power_bonus": 1023,
+     "item_type": "Arbalist Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Basic ATK DMG Boost": "34.6%",
+      "Monster ATK DMG Boost": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Basic ATK DMG Boost": 34.6,
+      "Monster ATK DMG Boost": 36.7
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "Bash DMG Reduction": "2.4%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Skill ATK DMG Boost": "0.7%",
+      "Knockdown RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "Bash DMG Reduction": 2.4,
+      "Boss ATK DMG Boost": 0.6,
+      "Skill ATK DMG Boost": 0.7,
+      "Knockdown RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "Bash DMG Reduction": "B",
+      "Boss ATK DMG Boost": "C",
+      "Skill ATK DMG Boost": "B",
+      "Knockdown RES Boost": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/mizeravao_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3259,
+     "power_base": 1715,
+     "power_bonus": 1544,
+     "item_type": "Arbalist Gloves",
+     "base_stats": {
+      "Accuracy": "239",
+      "Monster ATK DMG Boost": "69.8%",
+      "PvP ATK DMG Boost": "18.7%",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "Accuracy": 239,
+      "Monster ATK DMG Boost": 69.8,
+      "PvP ATK DMG Boost": 18.7,
+      "HP": 6321
+     },
+     "additional": {},
+     "additional_num": {},
+     "additional_rarity": {},
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/mizeravao_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "Spirit Suppression Martial Uniform Top",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 4811,
+     "power_base": 2539,
+     "power_bonus": 2272,
+     "item_type": "Arbalist Top",
+     "base_stats": {
+      "PHYS DEF": "542",
+      "Spell DEF": "542",
+      "Monster DMG Reduction": "69.8%",
+      "CRIT ATK DMG Boost": "86.1%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 542,
+      "Spell DEF": 542,
+      "Monster DMG Reduction": 69.8,
+      "CRIT ATK DMG Boost": 86.1
+     },
+     "additional": {},
+     "additional_num": {},
+     "additional_rarity": {},
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 247,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/mizeravao_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "Spirit Suppression Martial Uniform Shoes",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3526,
+     "power_base": 1855,
+     "power_bonus": 1671,
+     "item_type": "Arbalist Boots",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "EVA": "239",
+      "All ATK DMG Boost": "17.1%",
+      "HP": "6,321"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "EVA": 239,
+      "All ATK DMG Boost": 17.1,
+      "HP": 6321
+     },
+     "additional": {},
+     "additional_num": {},
+     "additional_rarity": {},
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.84,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 243,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/mizeravao_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 6123,
+     "power_base": 3196,
+     "power_bonus": 2927,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "650",
+      "CRIT": "559",
+      "Boss DMG Reduction": "88.8%",
+      "CRIT EVA": "559",
+      "MP": "2,333"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 650,
+      "CRIT": 559,
+      "Boss DMG Reduction": 88.8,
+      "CRIT EVA": 559,
+      "MP": 2333
+     },
+     "additional": {
+      "All DMG Reduction": "0.4%",
+      "Stun RES Boost": "1.5%",
+      "Debilitation RES Boost": "4.5%",
+      "Hunting EXP Boost": "0.75%",
+      "Drop Chance Boost": "0.5%"
+     },
+     "additional_num": {
+      "All DMG Reduction": 0.4,
+      "Stun RES Boost": 1.5,
+      "Debilitation RES Boost": 4.5,
+      "Hunting EXP Boost": 0.75,
+      "Drop Chance Boost": 0.5
+     },
+     "additional_rarity": {
+      "All DMG Reduction": "B",
+      "Stun RES Boost": "C",
+      "Debilitation RES Boost": "A",
+      "Hunting EXP Boost": "B",
+      "Drop Chance Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 252,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/mizeravao_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 2086,
+     "power_base": 1058,
+     "power_bonus": 1028,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Monster ATK DMG Boost": "0.5%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "Skill DMG Reduction": "1.5%",
+      "All ATK DMG Boost": "0.3%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Monster ATK DMG Boost": 0.5,
+      "BOSS ATK DMG Boost": 0.9,
+      "Skill DMG Reduction": 1.5,
+      "All ATK DMG Boost": 0.3
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Monster ATK DMG Boost": "C",
+      "BOSS ATK DMG Boost": "B",
+      "Skill DMG Reduction": "A",
+      "All ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/mizeravao_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Chakravarti Bracelet",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 6007,
+     "power_base": 3026,
+     "power_bonus": 2981,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542",
+      "Bash DMG Reduction": "86.1%",
+      "MP": "1,840"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542,
+      "Bash DMG Reduction": 86.1,
+      "MP": 1840
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "8.3%",
+      "Bash ATK DMG Boost": "4.8%",
+      "Bash DMG Reduction": "1.6%",
+      "Monster ATK DMG Boost": "0.5%",
+      "Debilitation Success Boost": "10.4%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 8.3,
+      "Bash ATK DMG Boost": 4.8,
+      "Bash DMG Reduction": 1.6,
+      "Monster ATK DMG Boost": 0.5,
+      "Debilitation Success Boost": 10.4
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "S",
+      "Bash ATK DMG Boost": "A",
+      "Bash DMG Reduction": "C",
+      "Monster ATK DMG Boost": "C",
+      "Debilitation Success Boost": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/mizeravao_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Crimson Bloom Medallion",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1493,
+     "power_base": 700,
+     "power_bonus": 793,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "40.7%",
+      "CRIT EVA": "266",
+      "CRIT DMG Reduction": "49.5%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 40.7,
+      "CRIT EVA": 266,
+      "CRIT DMG Reduction": 49.5
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.2%",
+      "PvP ATK DMG Boost": "1.2%",
+      "Monster ATK DMG Boost": "1.5%",
+      "Debilitation Success Boost": "2.2%",
+      "Silence RES Boost": "10.4%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.2,
+      "PvP ATK DMG Boost": 1.2,
+      "Monster ATK DMG Boost": 1.5,
+      "Debilitation Success Boost": 2.2,
+      "Silence RES Boost": 10.4
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "C",
+      "PvP ATK DMG Boost": "A",
+      "Monster ATK DMG Boost": "A",
+      "Debilitation Success Boost": "B",
+      "Silence RES Boost": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.16
+     },
+     "crop": "items/mizeravao_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5240,
+     "power_base": 2958,
+     "power_bonus": 2282,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "Spell ATK": "599",
+      "Boss ATK DMG Boost": "81.8%",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "Spell ATK": 599,
+      "Boss ATK DMG Boost": 81.8,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Bash DMG Reduction": "2.4%",
+      "All ATK DMG Boost": "0.4%",
+      "Debilitation RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Bash DMG Reduction": 2.4,
+      "All ATK DMG Boost": 0.4,
+      "Debilitation RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Bash DMG Reduction": "B",
+      "All ATK DMG Boost": "B",
+      "Debilitation RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/mizeravao_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Roar Charm",
+     "enhance": 9,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 1632,
+     "power_base": 700,
+     "power_bonus": 932,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "47.1%",
+      "CRIT": "308",
+      "Monster EVA Boost": "92",
+      "Bash DMG Reduction": "57.3%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 47.1,
+      "CRIT": 308,
+      "Monster EVA Boost": 92,
+      "Bash DMG Reduction": 57.3
+     },
+     "additional": {
+      "BOSS ATK DMG Boost": "0.9%",
+      "Monster DMG Reduction": "0.5%",
+      "Boss DMG Reduction": "4.1%",
+      "Skill DMG Reduction": "3.5%"
+     },
+     "additional_num": {
+      "BOSS ATK DMG Boost": 0.9,
+      "Monster DMG Reduction": 0.5,
+      "Boss DMG Reduction": 4.1,
+      "Skill DMG Reduction": 3.5
+     },
+     "additional_rarity": {
+      "BOSS ATK DMG Boost": "B",
+      "Monster DMG Reduction": "C",
+      "Boss DMG Reduction": "S",
+      "Skill DMG Reduction": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "grade_source": "title_color",
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.16
+     },
+     "crop": "items/mizeravao_item_accessories_bottom-right.png"
+    }
+   ],
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Beyond Spacetime Bow",
+     "enhance": 6,
+     "power": 3904
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Spirit Suppression Martial Uniform Bottom",
+     "enhance": 7,
+     "power": 5269
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 7,
+     "power": 2069
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 7,
+     "power": 3259
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Spirit Suppression Martial Uniform Top",
+     "enhance": 7,
+     "power": 4811
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Spirit Suppression Martial Uniform Shoes",
+     "enhance": 7,
+     "power": 3526
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "power": 6123
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2086
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Chakravarti Bracelet",
+     "enhance": 7,
+     "power": 6007
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Crimson Bloom Medallion",
+     "enhance": 7,
+     "power": 1493
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5240
     },
     {
      "set": "accessories",
@@ -4217,6 +4448,258 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-21_2327",
+   "to_scan": "2026-12-25_0902",
+   "scanned_at": "2026-12-25T09:18:19-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 13,
+     "to": 17,
+     "delta": 4,
+     "better": false
+    },
+    {
+     "stat": "Best power",
+     "from": 345480,
+     "to": 350236,
+     "delta": 4756,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 123,
+     "to": 130,
+     "delta": 7,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 343226,
+     "to": 350236,
+     "delta": 7010,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 345480,
+     "to": 350236,
+     "delta": 4756,
+     "better": true
+    },
+    {
+     "stat": "Class",
+     "from": "Taoist",
+     "to": "Arbalist",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Clan Position",
+     "from": "Clan Member",
+     "to": "New Clan Member",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Weapon",
+     "from": "Harmony Dragon Sword",
+     "to": "Beyond Spacetime Bow",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Bottoms",
+     "from": "Transcender's Outfit",
+     "to": "Spirit Suppression Martial Uniform Bottom",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Secondary Weapon",
+     "from": "Tathagata's Fly-Whisk",
+     "to": "Two Moons Quiver",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Gloves",
+     "from": "Heavenly Horse Gloves",
+     "to": "Spirit Suppression Martial Uniform Gloves",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Top",
+     "from": "Heavenly Horse Robe",
+     "to": "Spirit Suppression Martial Uniform Top",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Boots",
+     "from": "Transcender's Boots",
+     "to": "Spirit Suppression Martial Uniform Shoes",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Earrings",
+     "from": "Chakravarti Earrings",
+     "to": "Spacetime Earrings",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Bracelet",
+     "from": "Spacetime Bracelet",
+     "to": "Chakravarti Bracelet",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Ring",
+     "from": "Spacetime Ring",
+     "to": "Heavenly Connection Ring",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Conquests: Forge",
+     "from": 14,
+     "to": 15,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Mine",
+     "from": 14,
+     "to": 15,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Conquest",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Quintessence",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Victory",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Training Sanctum",
+     "from": 15,
+     "to": 16,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: Heaven and Earth",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: Heavenly Worship",
+     "from": 1,
+     "to": 3,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: One Earth",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: United Protection",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 17,
+     "to": 21,
+     "delta": 4,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Hwayang",
+     "from": 29,
+     "to": 30,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Mystique: Black Tortoise Mystique",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: hunt",
+     "from": 160,
+     "to": 163,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 160,
+     "to": 161,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 145,
+     "to": 147,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 10,
+     "to": 2,
+     "delta": -8,
+     "better": false
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 240,
+     "to": 261,
+     "delta": 21,
+     "better": true
+    },
+    {
+     "stat": "Training: Nine Yin M.",
+     "from": 12,
+     "to": 13,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -4314,6 +4797,38 @@
     "training: Toad Stance 7 -> 8 (+1)",
     "training: Violet Mist Art 4 -> 5 (+1)",
     "Equip changed: Spirit"
+   ]
+  },
+  {
+   "scan": "2026-12-25",
+   "scanned_at": "2026-12-25T09:02:32-08:00",
+   "changes": [
+    "Rank 13 -> 17",
+    "Level 123 -> 130 (+7)",
+    "Power 345,480 -> 350,236 (+4,756)",
+    "Class Taoist -> Arbalist",
+    "conquests: Forge 14 -> 15 (+1)",
+    "conquests: Mine 14 -> 15 (+1)",
+    "conquests: Tower of Conquest 15 -> 16 (+1)",
+    "conquests: Tower of Quintessence 15 -> 16 (+1)",
+    "conquests: Tower of Victory 15 -> 16 (+1)",
+    "conquests: Training Sanctum 15 -> 16 (+1)",
+    "cosmic_harmony: Heaven and Earth 1 -> 2 (+1)",
+    "cosmic_harmony: Heavenly Worship 1 -> 3 (+2)",
+    "cosmic_harmony: One Earth 1 -> 2 (+1)",
+    "cosmic_harmony: United Protection 1 -> 2 (+1)",
+    "divine_chart: Haryeon 17 -> 21 (+4)",
+    "divine_chart: Hwayang 29 -> 30 (+1)",
+    "mystique: Black Tortoise Mystique 1 -> 2 (+1)",
+    "potential: hunt 160 -> 163 (+3)",
+    "potential: pvp 160 -> 161 (+1)",
+    "potential: secondary 145 -> 147 (+2)",
+    "solitude: realm Limbo Realm -> God Realm",
+    "solitude: realm_stage 10 -> 2 (-8)",
+    "solitude: tier 240 -> 261 (+21)",
+    "training: Nine Yin M. 12 -> 13 (+1)",
+    "Equip changed: Ancient Treasure",
+    "Equip changed: Mystical Piece"
    ]
   }
  ]

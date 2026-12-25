@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AEGIS Upgrades</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=8"><script src="common.js?v=10"></script></head>
-<body>
+<title>AEGIS Upgrades</title><meta name="theme-color" content="#090b10"><link rel="icon" type="image/png" href="img/enzoya-favicon.png">
+<link rel="stylesheet" href="style.css?v=10"><script src="common.js?v=12"></script></head>
+<body class="upg">
 <script>document.write(A.header('upg'))</script>
 <main class="wrap">
  <h1>Upgrades</h1>
@@ -12,6 +12,7 @@
   <input type="search" id="q" placeholder="Search player" aria-label="Search player">
   <select id="ft" aria-label="Type"><option value="">All types</option></select>
   <label class="chk"><input type="checkbox" id="hl"> Hide low confidence</label>
+  <div class="upbtns"><button type="button" class="chip" id="onlyme">Only my character</button><button type="button" class="chip riv" id="onlyriv" hidden>★ My rivals</button></div>
  </div>
  <div id="out"></div>
 </main>
@@ -22,23 +23,51 @@
   const ev = (feed.events || []).slice().sort((a, b) => String(b.ts).localeCompare(String(a.ts)));
   const meta = document.getElementById('meta'), out = document.getElementById('out');
   const fp = document.getElementById('fp'), ft = document.getElementById('ft'), q = document.getElementById('q'), hl = document.getElementById('hl');
-  const players = {};
-  ev.forEach(e => { players[e.slug] = e.player || e.slug; });
-  Object.entries(players).sort((a, b) => a[1].localeCompare(b[1])).forEach(([s, n]) => fp.add(new Option(n, s)));
+  const idx = await A.loadIndex();
+  const latest = await A.loadScan(idx, idx.latest);
+  const board = latest ? latest.players : [];
+  await A.chooseMe(board, false);
+  const rivals = await A.loadRivals(board);
+  const cur = await A.currentNames(idx);
+  const players = {}, oldNames = {};
+  ev.forEach(e => { players[e.slug] = e.player || e.slug; (oldNames[e.slug] = oldNames[e.slug] || new Set()).add(String(e.player || '').toLowerCase()); });
+  // Show each player's current name (renamed players keep all their old events under the same slug).
+  const label = sl => cur[sl] || players[sl] || sl;
+  Object.keys(players).sort((a, b) => label(a).localeCompare(label(b))).forEach(sl => fp.add(new Option(label(sl), sl)));
+  let rivalsOnly = false;
+  const onlyme = document.getElementById('onlyme'), onlyriv = document.getElementById('onlyriv');
+  if (rivals.length) { onlyriv.hidden = false; onlyriv.textContent = '★ My rivals (' + rivals.length + ')'; }
   [...new Set(ev.map(e => e.type))].forEach(t => ft.add(new Option(A.TYPES[t] || t, t)));
-  const want = A.qs('p');
-  if (want) { if (!players[want]) fp.add(new Option(want, want)); fp.value = want; }
+  let want = A.qs('p');
+  if (want) {
+    const c = await A.resolveSlug(want, board);
+    if (c) want = c;
+    if (!players[want]) fp.add(new Option(label(want), want));
+    fp.value = want;
+  }
   const low = ev.filter(e => e.confidence === 'low').length;
   const when = feed.generated_at ? ' Feed updated ' + A.esc(A.fmtPT(feed.generated_at)) + '.' : '';
   meta.innerHTML = ev.length ? ev.length + ' event' + (ev.length === 1 ? '' : 's') + ', newest first. ' + low + ' low confidence (muted).' + when : 'No upgrades yet.';
   function draw() {
     const s = q.value.trim().toLowerCase();
     const list = ev.filter(e => (!fp.value || e.slug === fp.value) && (!ft.value || e.type === ft.value) &&
-      (!hl.checked || e.confidence !== 'low') && (!s || String(e.player || e.slug).toLowerCase().includes(s)));
+      (!hl.checked || e.confidence !== 'low') && (!rivalsOnly || rivals.includes(e.slug)) &&
+      (!s || String(e.player || e.slug).toLowerCase().includes(s) || String(label(e.slug)).toLowerCase().includes(s)));
     out.innerHTML = list.length ? list.map(e => A.eventHTML(e)).join('') :
       '<div class="card empty"><b>' + (ev.length ? 'Nothing matches' : 'No upgrades yet') + '</b>' + (ev.length ? 'Try another player or type.' : 'Upgrades show up here when the scanner sees a player change power, level, class or gear between reads.') + '</div>';
   }
+  const paintBtns = () => { onlyme.classList.toggle('on', !!fp.value && fp.value === A.myCharacter() && !rivalsOnly); onlyriv.classList.toggle('on', rivalsOnly); };
+  onlyme.onclick = () => {
+    const on = fp.value === A.myCharacter() && !rivalsOnly;
+    rivalsOnly = false;
+    fp.value = on ? '' : A.myCharacter();
+    if (!on && fp.value !== A.myCharacter()) { fp.add(new Option(label(A.myCharacter()), A.myCharacter())); fp.value = A.myCharacter(); }
+    paintBtns(); draw();
+  };
+  onlyriv.onclick = () => { rivalsOnly = !rivalsOnly; if (rivalsOnly) fp.value = ''; paintBtns(); draw(); };
+  fp.addEventListener('input', () => { rivalsOnly = false; paintBtns(); });
   [fp, ft, q].forEach(x => x.addEventListener('input', draw)); hl.addEventListener('change', draw);
+  paintBtns();
   draw(); A.lightbox();
 })().catch(e => { document.getElementById('meta').textContent = 'Could not load data: ' + e.message; console.error(e); });
 </script>

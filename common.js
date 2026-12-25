@@ -82,9 +82,123 @@ const A = (() => {
   }
   const itemsOf = p => dedupeItems(p.items).items;
   function tempGear(p) { return p.suspect_temp_gear === true || (Array.isArray(p.temp_items) && p.temp_items.length > 0); }
+
+  // ---- visitor's saved character ("My Character" tab) ----
+  // Saved in this browser as localStorage aegis_my_character. ?p=<slug> on me.html overrides it for that visit.
+  const ME_KEY = 'aegis_my_character', ME_DEFAULT = 'enzoya';
+  let myChar = ME_DEFAULT;
+  const lc = s => String(s || '').trim().toLowerCase();
+  function getSavedMe() { try { return localStorage.getItem(ME_KEY) || ''; } catch (e) { return ''; } }
+  function setSavedMe(slug) { try { localStorage.setItem(ME_KEY, slug); } catch (e) {} }
+  // Renamed players (same map as SLUG_ALIAS in scripts/ingest.py). Add new renames here too.
+  const SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada', 'teuboga': 'bdl-megabada'};
+  // Follow renames (e.g. teuboga -> bdl-megabada). Returns the slug on the board, or null. Never requests a missing file.
+  async function resolveSlug(slug, players) {
+    let s = lc(slug);
+    for (let i = 0; s && i < 4; i++) {
+      const hit = players.find(p => lc(p.slug) === s);
+      if (hit) return hit.slug;
+      s = SLUG_ALIAS[s] || '';
+    }
+    return null;
+  }
+  // Pick the visitor's character: ?p= (if allowed), then saved, then enzoya, then the scanner's is_me, then the first player.
+  async function chooseMe(players, allowUrl = true) {
+    const tries = [];
+    if (allowUrl && qs('p')) tries.push(qs('p'));
+    const saved = getSavedMe();
+    if (saved) tries.push(saved);
+    tries.push(ME_DEFAULT);
+    for (const t of tries) { const s = await resolveSlug(t, players); if (s) { myChar = s; return s; } }
+    const m = players.find(p => p.is_me) || players[0];
+    myChar = m ? m.slug : ME_DEFAULT;
+    return myChar;
+  }
+  const isMine = p => !!p && lc(p.slug) === lc(myChar);
+  const myCharacter = () => myChar;
+
+  // ---- saved rivals (starred players), localStorage aegis_rivals = JSON array of slugs ----
+  const RIV_KEY = 'aegis_rivals';
+  function getRivals() {
+    try { const a = JSON.parse(localStorage.getItem(RIV_KEY) || '[]'); return Array.isArray(a) ? a.filter(x => typeof x === 'string') : []; } catch (e) { return []; }
+  }
+  function setRivals(a) { try { localStorage.setItem(RIV_KEY, JSON.stringify([...new Set(a)])); } catch (e) {} }
+  // Map saved rivals (possibly old names) to slugs on the board.
+  async function loadRivals(players) {
+    const out = [];
+    for (const s of getRivals()) { const c = await resolveSlug(s, players); if (c && !out.includes(c)) out.push(c); }
+    return out;
+  }
+  const isRival = (slug, list) => list.includes(slug);
+  function toggleRival(slug, list) {
+    const i = list.indexOf(slug);
+    if (i >= 0) list.splice(i, 1); else list.push(slug);
+    setRivals(list);
+    return i < 0;
+  }
+  const starBtn = (slug, on, label) => '<button type="button" class="star' + (on ? ' on' : '') + '" data-rival="' + esc(slug) + '" aria-pressed="' + !!on + '" title="' +
+    (on ? 'Remove from my rivals' : 'Save as rival') + '" aria-label="' + (on ? 'Remove from my rivals' : 'Save as rival') + (label ? ': ' + esc(label) : '') + '">' + (on ? '\u2605' : '\u2606') + (label ? ' <span>' + (on ? 'Rival' : 'Add rival') + '</span>' : '') + '</button>';
+  function paintStars(list) {
+    document.querySelectorAll('[data-rival]').forEach(b => {
+      const on = list.includes(b.dataset.rival);
+      b.classList.toggle('on', on); b.setAttribute('aria-pressed', on);
+      const t = b.querySelector('span');
+      b.firstChild.nodeValue = on ? '\u2605' : '\u2606';
+      if (t) t.textContent = on ? 'Rival' : 'Add rival';
+      b.title = on ? 'Remove from my rivals' : 'Save as rival';
+    });
+  }
+  // One delegated click handler per page.
+  function wireStars(list, onChange) {
+    document.addEventListener('click', e => {
+      const b = e.target.closest('[data-rival]');
+      if (!b) return;
+      e.preventDefault();
+      toggleRival(b.dataset.rival, list);
+      paintStars(list);
+      if (onChange) onChange(b.dataset.rival);
+    });
+  }
+  // Current names by slug, from the latest scan (falls back to player files for players off the board).
+  async function currentNames(index) {
+    const names = {};
+    try {
+      const s = await loadScan(index || await loadIndex(), (index || await loadIndex()).latest);
+      (s ? s.players : []).forEach(p => { names[p.slug] = p.name; });
+    } catch (e) {}
+    return names;
+  }
+  // Power over time, inline SVG. points: [{x: label, y: power, lv: level}]
+  function growthChart(points, {title = 'Power over time'} = {}) {
+    const pts = points.filter(p => isNum(p.y));
+    if (!pts.length) return '<p class="sub">No power history yet.</p>';
+    if (pts.length === 1) return '<p class="sub">Seen in 1 scan: power ' + fmt(pts[0].y) + (isNum(pts[0].lv) ? ', level ' + pts[0].lv : '') + ' on ' + esc(pts[0].x) + '. The chart shows up after 2 or more scans.</p>';
+    const w = 440, h = 190, pad = {l: 52, r: 14, t: 26, b: 40};
+    const ys = pts.map(p => p.y), lo0 = Math.min(...ys), hi0 = Math.max(...ys), span0 = hi0 - lo0 || Math.max(1, hi0 * 0.02);
+    const lo = lo0 - span0 * 0.15, hi = hi0 + span0 * 0.15, span = hi - lo;
+    const X = i => pad.l + (w - pad.l - pad.r) * i / (pts.length - 1);
+    const Y = v => pad.t + (h - pad.t - pad.b) * (1 - (v - lo) / span);
+    const d = pts.map((p, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(p.y).toFixed(1)).join(' ');
+    const area = d + ' L' + X(pts.length - 1).toFixed(1) + ' ' + (h - pad.b) + ' L' + X(0).toFixed(1) + ' ' + (h - pad.b) + ' Z';
+    const ticks = [lo0, (lo0 + hi0) / 2, hi0].filter((v, i, a) => a.indexOf(v) === i);
+    const step = Math.max(1, Math.ceil(pts.length / 5));
+    const showX = i => i === 0 || i === pts.length - 1 || (i % step === 0 && pts.length - 1 - i >= step);
+    const gain = pts[pts.length - 1].y - pts[0].y;
+    return '<svg class="gc" viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + esc(title) + '">' +
+      '<text x="8" y="16" fill="#a1a8b8" font-size="11">' + esc(title) + '</text>' +
+      '<text x="' + (w - 8) + '" y="16" font-size="11" text-anchor="end" fill="' + (gain > 0 ? '#4ade80' : gain < 0 ? '#f87171' : '#a1a8b8') + '">' + (gain > 0 ? '+' : '') + gain.toLocaleString('en-US') + ' since ' + esc(pts[0].x) + '</text>' +
+      ticks.map(v => '<line x1="' + pad.l + '" x2="' + (w - pad.r) + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '" stroke="#2c2a26" stroke-dasharray="3 3"/>' +
+        '<text x="' + (pad.l - 5) + '" y="' + (Y(v) + 3.5).toFixed(1) + '" fill="#7c8496" font-size="10" text-anchor="end">' + Math.round(v).toLocaleString('en-US') + '</text>').join('') +
+      '<path d="' + area + '" fill="rgba(245,178,43,.12)"/>' +
+      '<path d="' + d + '" fill="none" stroke="#f5b22b" stroke-width="2"/>' +
+      pts.map((p, i) => '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(p.y).toFixed(1) + '" r="3" fill="#f5b22b"><title>' + esc(p.x) + ': ' + p.y.toLocaleString('en-US') + (isNum(p.lv) ? ', Lv ' + p.lv : '') + '</title></circle>' +
+        (showX(i) ? '<text x="' + X(i).toFixed(1) + '" y="' + (h - 24) + '" fill="#a1a8b8" font-size="10" text-anchor="' + (i === 0 ? 'start' : i === pts.length - 1 ? 'end' : 'middle') + '">' + esc(p.x) + '</text>' +
+          (isNum(p.lv) ? '<text x="' + X(i).toFixed(1) + '" y="' + (h - 11) + '" fill="#7c8496" font-size="10" text-anchor="' + (i === 0 ? 'start' : i === pts.length - 1 ? 'end' : 'middle') + '">Lv ' + p.lv + '</text>' : '') : '')).join('') +
+      '</svg>';
+  }
   function badges(p) {
     const b = [];
-    if (p.is_me) b.push('<span class="badge b-me" title="Your character">ME</span>');
+    if (isMine(p)) b.push('<span class="badge b-me" title="Your character">ME</span>');
     if (tempGear(p)) b.push('<span class="badge b-temp" title="Possible temporary gear">Temp gear</span>');
     if (p.gear_anomaly && p.gear_anomaly.flag) b.push('<span class="badge b-anom" title="' + esc((p.gear_anomaly.reasons || []).join('; ')) + '">Gear anomaly</span>');
     if (p.equip_sets && p.equip_sets.differs === true) b.push('<span class="badge b-sets" title="Gear set 1 and set 2 differ">Sets differ</span>');
@@ -158,21 +272,26 @@ const A = (() => {
     const d = pts.map((p, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(p.y).toFixed(1)).join(' ');
     const last = pts[pts.length - 1], first = pts[0];
     return '<svg class="ch" viewBox="0 0 ' + w + ' ' + h + '" role="img" aria-label="' + esc(title) + '">' +
-      '<rect x="0" y="0" width="' + w + '" height="' + h + '" rx="8" fill="#0f1524" stroke="#243049"/>' +
-      '<text x="8" y="15" fill="#8f9bb3" font-size="11">' + esc(title) + '</text>' +
-      '<text x="' + (w - 8) + '" y="15" fill="#f2c14e" font-size="11" text-anchor="end">' + last.y.toLocaleString('en-US') + '</text>' +
-      '<path d="' + d + '" fill="none" stroke="#f2c14e" stroke-width="2"/>' +
-      pts.map((p, i) => '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(p.y).toFixed(1) + '" r="2.5" fill="#f2c14e"/>').join('') +
-      '<text x="8" y="' + (h - 5) + '" fill="#5d6882" font-size="10">' + esc(first.x) + '</text>' +
-      '<text x="' + (w - 8) + '" y="' + (h - 5) + '" fill="#5d6882" font-size="10" text-anchor="end">' + esc(last.x) + '</text></svg>';
+      '<rect x="0" y="0" width="' + w + '" height="' + h + '" rx="8" fill="#0d1017" stroke="#3a3122"/>' +
+      '<text x="8" y="15" fill="#a1a8b8" font-size="11">' + esc(title) + '</text>' +
+      '<text x="' + (w - 8) + '" y="15" fill="#f5b22b" font-size="11" text-anchor="end">' + last.y.toLocaleString('en-US') + '</text>' +
+      '<path d="' + d + '" fill="none" stroke="#f5b22b" stroke-width="2"/>' +
+      pts.map((p, i) => '<circle cx="' + X(i).toFixed(1) + '" cy="' + Y(p.y).toFixed(1) + '" r="2.5" fill="#f5b22b"/>').join('') +
+      '<text x="8" y="' + (h - 5) + '" fill="#7c8496" font-size="10">' + esc(first.x) + '</text>' +
+      '<text x="' + (w - 8) + '" y="' + (h - 5) + '" fill="#7c8496" font-size="10" text-anchor="end">' + esc(last.x) + '</text></svg>';
   }
 
+  const YT_URL = 'https://www.youtube.com/@enzoyaa';
+  const YT_ICON = '<svg class="yticon" viewBox="0 0 28 20" aria-hidden="true"><rect x="0" y="0" width="28" height="20" rx="5" fill="#ef4444"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>';
   function header(active) {
     const t = [['index.html', 'Rankings', 'rank'], ['leaders.html', 'Leaders', 'lead'], ['upgrades.html', 'Upgrades', 'upg'], ['me.html', 'My Character', 'me']];
-    return '<header class="top"><div class="wrap"><a class="brand" href="index.html">AEGIS Top 100<small>MIR4</small></a><nav class="tabs">' +
+    return '<header class="top"><div class="wrap"><a class="brand" href="index.html"><img class="avatar" src="img/enzoya-avatar.jpg" width="34" height="34" alt="Enzoya frog Lancer"><span class="bname">ENZOYA</span><small>AEGISMIR4</small></a>' +
+      '<a class="ytbtn" href="' + YT_URL + '" target="_blank" rel="noopener" aria-label="Enzoya on YouTube">' + YT_ICON + '<span>YouTube</span></a>' +
+      '<nav class="tabs">' +
       t.map(x => '<a href="' + x[0] + '"' + (x[2] === active ? ' class="on"' : '') + '>' + x[1] + '</a>').join('') + '</nav></div></header>';
   }
-  const footer = () => '<footer>Data is read from in-game screens on the AEGIS private server, so it may lag or contain reading errors. ' +
+  const footer = () => '<footer><div class="chfoot">Part of the Enzoya YouTube channel &middot; <a href="' + YT_URL + '" target="_blank" rel="noopener">' + YT_ICON + '@enzoyaa</a> &middot; Kaizen Clan</div>' +
+    'Data is read from in-game screens on the AEGIS private server, so it may lag or contain reading errors. ' +
     'Ranking list power refreshes at 12:00 server time and can differ from profile power. Fan made, not affiliated with Wemade.</footer>';
   function lightbox() {
     const el = document.createElement('div');
@@ -255,6 +374,6 @@ const A = (() => {
     if (/armor only/i.test(src)) return 'Some gear was not read this scan (armor page only; accessories kept from the earlier scan).';
     return '';
   }
-  return {carriedNote, carriedShort, partialNote, TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
+  return {getRivals, setRivals, loadRivals, isRival, toggleRival, starBtn, paintStars, wireStars, currentNames, growthChart, chooseMe, resolveSlug, getSavedMe, setSavedMe, isMine, myCharacter, carriedNote, carriedShort, partialNote, TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
     names, nm, nmText, slotKey, dedupeItems, itemsOf, badges, classCell, tempGear, statDefs, leaders, chart, header, footer, lightbox, scanPicker, GLABEL, GROUPS, dig, rankNum};
 })();

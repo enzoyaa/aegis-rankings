@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AEGIS Player</title><meta name="theme-color" content="#0a0d14"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css?v=8"><script src="common.js?v=10"></script></head>
+<title>AEGIS Player</title><meta name="theme-color" content="#090b10"><link rel="icon" type="image/png" href="img/enzoya-favicon.png">
+<link rel="stylesheet" href="style.css?v=10"><script src="common.js?v=12"></script></head>
 <body>
 <script>document.write(A.header(''))</script>
 <main class="wrap" id="out"><p class="sub">Loading...</p></main>
@@ -71,8 +71,13 @@ function regions(r) {
   catch (e) { out.innerHTML = '<div class="card empty"><b>Player not found</b>No data for "' + A.esc(slug) + '". <a href="index.html">Back to rankings</a></div>'; return; }
   if (d && d.redirect) { location.replace('player.html?p=' + encodeURIComponent(d.redirect)); return; }
   document.title = A.nmText(d) + ' | AEGIS';
+  let boardP = [];
+  try { const idx = await A.loadIndex(); const ls = await A.loadScan(idx, idx.latest); boardP = ls ? ls.players : []; } catch (e) {}
+  await A.chooseMe(boardP.length ? boardP : [{slug: d.slug}], false);
+  const rivals = await A.loadRivals(boardP.length ? boardP : [{slug: d.slug}]);
+  A.wireStars(rivals);
   const H = d.history || [], h = H[H.length - 1] || {};
-  const cur = Object.assign({}, h, {main_class: d.main_class, class_switch: d.class_switch, possible_leveling_alt: d.possible_leveling_alt, gear_anomaly: d.gear_anomaly, is_me: d.is_me});
+  const cur = Object.assign({}, h, {main_class: d.main_class, class_switch: d.class_switch, possible_leveling_alt: d.possible_leveling_alt, gear_anomaly: d.gear_anomaly, is_me: d.is_me, slug: d.slug});
   const img = d.images || {};
   const es = h.equip_sets;
   let setNote;
@@ -92,9 +97,11 @@ function regions(r) {
       A.chart(pts(x => x.profile_power), {title: 'Power (profile)'}), A.chart(pts(x => x.list_power), {title: 'Power (ranking list)'}),
       A.chart(pts(x => x.rank), {title: 'Rank', lowBetter: true}), A.chart(pts(x => x.level), {title: 'Level'})].filter(Boolean).join('') : '';
   const changes = (d.changes || []).slice().reverse();
-  out.innerHTML =
+  out.innerHTML = '<div class="pcols"><div class="pcol">' +
     '<div class="card"><div class="hero"><div class="rkbig" title="Position on the board, by best power">#' + (A.isNum(h.rank) ? h.rank : '&ndash;') + '</div><div><div class="big">' + A.nm(d) + '</div>' +
       '<div>' + A.classCell(cur) + ' ' + A.badges(cur) + '</div><div class="sub">Scan started ' + A.esc(A.fmtPT(h.scanned_at)) + '</div>' + (h.read_at ? '<div class="sub">Profile read ' + A.esc(A.fmtPT(h.read_at)) + '</div>' : '') + (A.carriedNote(h, h.scanned_at) ? '<div class="sub carried">' + A.esc(A.carriedNote(h, h.scanned_at)) + '</div>' : '') + (A.partialNote(h) ? '<div class="sub carried">' + A.esc(A.partialNote(h)) + '</div>' : '') + '</div></div></div>' +
+    '<p class="pacts">' + (A.isMine({slug: d.slug}) ? '<span class="badge b-me">ME</span> <a href="me.html">Open My Character</a>' : A.starBtn(d.slug, rivals.includes(d.slug), true).replace('class="star', 'class="star lbl') + ' <a href="me.html?vs=' + encodeURIComponent(d.slug) + '">Compare 1v1 with my character</a>') + '</p>' +
+    '<div class="card"><h2>Power growth</h2>' + A.growthChart(H.map(x => ({x: A.fmtDay(x.scanned_at), y: A.isNum(x.profile_power) ? x.profile_power : x.power, lv: x.level})), {title: 'Power (profile) over time'}) + '</div>' +
     '<div class="card"><h2>Profile</h2><dl class="kv">' +
       '<dt>Best power</dt><dd><b>' + A.fmt(d.best_power) + '</b>' + (d.best_power_at ? '<br><span class="sub">' + A.esc(A.fmtPT(d.best_power_at)) + '</span>' : '') + '</dd>' +
       '<dt>Power (profile, now)</dt><dd>' + A.fmt(h.profile_power) + '</dd>' +
@@ -106,6 +113,7 @@ function regions(r) {
       (h.profile_power == null ? '<p class="note">Profile not captured for this player in this scan, so only ranking list data is shown.</p>' : '') + '</div>' +
     '<div class="card"><h2>In-game Ranking</h2>' + (rk.length ? '<div class="ranks">' + rk.map(([k, v]) => '<div class="r"><b>' + A.show(v) + '</b><span>' + A.esc(k) + '</span></div>').join('') + '</div>' : '<p class="sub">Not captured.</p>') + '</div>' +
     '<div class="card"><h2>Train</h2>' + trainHTML(h) + '</div>' +
+    '</div><div class="pcol">' +
     '<div class="card"><h2>Gear sets</h2>' + setNote + ((img.equip || img.equip_set2) ? '<div class="pics two">' + fig(img.equip, 'Set 1', setCap(1)) + fig(img.equip_set2, 'Set 2', setCap(2)) + '</div>' : '') +
       (gearFlags.length ? '<ul class="chg">' + gearFlags.join('') + '</ul>' : '<p class="sub">No gear flags.</p>') + '</div>' +
     '<div class="card"><h2>Upgrades</h2><div id="upg"><p class="sub">Loading...</p></div></div>' +
@@ -116,6 +124,7 @@ function regions(r) {
     '<div class="card"><h2>Progress</h2>' + (H.length >= 2 ? '<div class="charts">' + charts + '</div>' : '<p class="sub">Seen in ' + H.length + ' scan' + (H.length === 1 ? '' : 's') + '. Charts show up after 2 or more scans.</p>') +
       (changes.length ? changes.map(c => '<h3 style="font-size:13px;margin:12px 0 4px">' + A.esc(A.fmtPT(c.scanned_at)) + '</h3><ul class="chg">' + c.changes.map(x =>
         '<li>' + A.esc(x.stat) + ': ' + A.esc(x.from) + ' to ' + A.esc(x.to) + (A.isNum(x.delta) ? ' (' + A.delta(x.delta, x.stat === 'Rank') + ')' : '') + '</li>').join('') + '</ul>').join('') : (H.length >= 2 ? '<p class="sub">No changes between scans.</p>' : '')) + '</div>' +
+    '</div></div>' +
     '<p><a href="index.html">&#8592; Back to rankings</a></p>';
   A.lightbox();
   A.loadFeed().then(f => {

@@ -1,0 +1,793 @@
+{
+ "name": "Eragon",
+ "key": "eragon",
+ "slug": "eragon",
+ "history": [
+  {
+   "scanned_at": "2026-12-26T10:05:07-08:00",
+   "scan_id": "2026-12-26",
+   "rank": 16,
+   "level": 133,
+   "power": 351349,
+   "class": "Warrior",
+   "clan": "BADALHOKAS",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "28",
+    "Power Score": "16",
+    "Codex": "53",
+    "Clan": "2",
+    "Collection Catalog": "33"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 19",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 12",
+     "Violet Mist Art": "Tier 7",
+     "Northern Profound Art": "Tier 7",
+     "Toad Stance": "Tier 10"
+    },
+    "solitude": "Tier 256(God Realm Stage 2)",
+    "conquests": {
+     "Tower of Conquest": "Stage 18",
+     "Forge": "Stage 16",
+     "Mine": "Stage 16",
+     "Millennial Tree": "Stage 17",
+     "Training Sanctum": "Stage 18",
+     "Tower of Quintessence": "Stage 17",
+     "Tower of Victory": "Stage 17",
+     "Holy Shrine": "Stage 11",
+     "Portal": "Stage 13",
+     "Sanctuary of Hydra": "Stage 4"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "81",
+     "secondary": "10",
+     "pvp": "71"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 3",
+     "Heavenly Worship": "Tier 3",
+     "One Earth": "Tier 2",
+     "United Protection": "Tier 3"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "4 unlocked(10 stat(s))"
+    },
+    "divine_chart": {
+     "Hwayang": "32",
+     "Haryeon": "7",
+     "Yuwoon": "o",
+     "Gangrim": null
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 19,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 12,
+     "Violet Mist Art": 7,
+     "Northern Profound Art": 7,
+     "Toad Stance": 10
+    },
+    "solitude": {
+     "tier": 256,
+     "realm": "God Realm",
+     "realm_stage": 2
+    },
+    "conquests": {
+     "Tower of Conquest": 18,
+     "Forge": 16,
+     "Mine": 16,
+     "Millennial Tree": 17,
+     "Training Sanctum": 18,
+     "Tower of Quintessence": 17,
+     "Tower of Victory": 17,
+     "Holy Shrine": 11,
+     "Portal": 13,
+     "Sanctuary of Hydra": 4
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 81,
+     "secondary": 10,
+     "pvp": 71
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 3,
+     "Heavenly Worship": 3,
+     "One Earth": 2,
+     "United Protection": 3
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 4,
+      "stats": 10
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 32,
+     "Haryeon": 7,
+     "Yuwoon": null,
+     "Gangrim": null
+    }
+   },
+   "equip_fp": {
+    "Magic Stone": "000000003d5a3d7e3ffe3ffe3d7a000052b07eb47ffc7efc5ab4000000000000",
+    "Spirit": "70007db61dee1ffc7fe47ff87ffe60006c003c001fb673fe7ffe7fb600000000",
+    "Mystical Piece": "49047ffe7ffefffefffe40006c244dbe49bc7fa000006c007c007c007c000000",
+    "Magical Soul Orb": "000035a000004a004a5600000000000069a47ffe7ffe7ffe7ffe7fde7ffe0000",
+    "Ancient Treasure": "ff809000ec20edb4edb6edb6e9248000f800fc00fc00f000f000f000f000f000"
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "diff_scores": {
+     "Magic Stone": 0.13,
+     "Spirit": 0.3,
+     "Mystical Piece": 0.42,
+     "Magical Soul Orb": 0.28,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.45
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Dark Moon Axe",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": null,
+     "tier": null,
+     "power": 5459,
+     "power_base": 3085,
+     "power_bonus": 2374,
+     "item_type": "Warrior Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,198",
+      "Accuracy": "278",
+      "Skill ATK DMG Boost": "61.9%",
+      "Skill DMG Reduction": "61.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1198,
+      "Accuracy": 278,
+      "Skill ATK DMG Boost": 61.9,
+      "Skill DMG Reduction": 61.9
+     },
+     "additional": {
+      "Stun RES Boost": "4.5%",
+      "Knockdown Success Boost": "2.2%",
+      "Hunting EXP Boost": "0.5%",
+      "Drop Chance Boost": "0.75%",
+      "Basic ATK DMG Boost": "0.4%"
+     },
+     "additional_num": {
+      "Stun RES Boost": 4.5,
+      "Knockdown Success Boost": 2.2,
+      "Hunting EXP Boost": 0.5,
+      "Drop Chance Boost": 0.75,
+      "Basic ATK DMG Boost": 0.4
+     },
+     "additional_rarity": {
+      "Stun RES Boost": "A",
+      "Knockdown Success Boost": "B",
+      "Hunting EXP Boost": "C",
+      "Drop Chance Boost": "B",
+      "Basic ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/eragon_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "Heavenly Connection Armor",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5820,
+     "power_base": 3589,
+     "power_bonus": 2231,
+     "item_type": "Warrior Bottoms",
+     "base_stats": {
+      "PHYS DEF": "291",
+      "PvP ATK DMG Boost": "19.7%",
+      "EVA": "254",
+      "PvP DMG Reduction": "19.7%",
+      "HP": "13,250"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 291,
+      "PvP ATK DMG Boost": 19.7,
+      "EVA": 254,
+      "PvP DMG Reduction": 19.7,
+      "HP": 13250
+     },
+     "additional": {
+      "CRIT DMG Reduction": "3.6%",
+      "Monster ATK DMG Boost": "0.7%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Knockdown RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 3.6,
+      "Monster ATK DMG Boost": 0.7,
+      "Boss ATK DMG Boost": 0.6,
+      "Knockdown RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "A",
+      "Monster ATK DMG Boost": "B",
+      "Boss ATK DMG Boost": "C",
+      "Knockdown RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 233,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/eragon_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Dragon Blood Knife",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 1995,
+     "power_base": 986,
+     "power_bonus": 1009,
+     "item_type": "Warrior Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Basic ATK DMG Boost": "34.6%",
+      "Accuracy": "127"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Basic ATK DMG Boost": 34.6,
+      "Accuracy": 127
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.8%",
+      "Bash ATK DMG Boost": "4.8%",
+      "Debilitation Success Boost": "2.2%",
+      "Silence Success Boost": "2.2%",
+      "Basic ATK DMG Boost": "0.4%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.8,
+      "Bash ATK DMG Boost": 4.8,
+      "Debilitation Success Boost": 2.2,
+      "Silence Success Boost": 2.2,
+      "Basic ATK DMG Boost": 0.4
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "B",
+      "Bash ATK DMG Boost": "A",
+      "Debilitation Success Boost": "B",
+      "Silence Success Boost": "B",
+      "Basic ATK DMG Boost": "B"
+     },
+     "primal_force_header": true,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.17
+     },
+     "crop": "items/eragon_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "Heavenly Connection Gloves",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 3732,
+     "power_base": 2272,
+     "power_bonus": 1460,
+     "item_type": "Warrior Gloves",
+     "base_stats": {
+      "Accuracy": "254",
+      "Monster ATK DMG Boost": "74.8%",
+      "PvP ATK DMG Boost": "19.7%",
+      "PvP DMG Reduction": "19.7%",
+      "HP": "6,625"
+     },
+     "base_stats_num": {
+      "Accuracy": 254,
+      "Monster ATK DMG Boost": 74.8,
+      "PvP ATK DMG Boost": 19.7,
+      "PvP DMG Reduction": 19.7,
+      "HP": 6625
+     },
+     "additional": {
+      "PvP ATK DMG Boost": "1.2%",
+      "Debilitation RES Boost": "1.5%",
+      "Silence Success Boost": "2.2%",
+      "Silence RES Boost": "2.2%",
+      "Bash DMG Reduction": "2.4%"
+     },
+     "additional_num": {
+      "PvP ATK DMG Boost": 1.2,
+      "Debilitation RES Boost": 1.5,
+      "Silence Success Boost": 2.2,
+      "Silence RES Boost": 2.2,
+      "Bash DMG Reduction": 2.4
+     },
+     "additional_rarity": {
+      "PvP ATK DMG Boost": "A",
+      "Debilitation RES Boost": "C",
+      "Silence Success Boost": "B",
+      "Silence RES Boost": "B",
+      "Bash DMG Reduction": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 251,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/eragon_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "Heavenly Connection Armor",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 6696,
+     "power_base": 3794,
+     "power_bonus": 2902,
+     "item_type": "Warrior Top",
+     "base_stats": {
+      "PHYS DEF": "630",
+      "Spell DEF": "630",
+      "Monster DMG Reduction": "81.8%",
+      "CRIT ATK DMG Boost": "101.1%",
+      "CRIT DMG Reduction": "101.1%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 630,
+      "Spell DEF": 630,
+      "Monster DMG Reduction": 81.8,
+      "CRIT ATK DMG Boost": 101.1,
+      "CRIT DMG Reduction": 101.1
+     },
+     "additional": {
+      "CRIT": "28",
+      "Bash DMG Reduction": "2.4%",
+      "Monster DMG Reduction": "1.5%",
+      "Boss DMG Reduction": "0.6%",
+      "Basic ATK DMG Boost": "0.3%"
+     },
+     "additional_num": {
+      "CRIT": 28,
+      "Bash DMG Reduction": 2.4,
+      "Monster DMG Reduction": 1.5,
+      "Boss DMG Reduction": 0.6,
+      "Basic ATK DMG Boost": 0.3
+     },
+     "additional_rarity": {
+      "CRIT": "S",
+      "Bash DMG Reduction": "B",
+      "Monster DMG Reduction": "A",
+      "Boss DMG Reduction": "C",
+      "Basic ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/eragon_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "Heavenly Connection Boots",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4516,
+     "power_base": 2535,
+     "power_bonus": 1981,
+     "item_type": "Warrior Boots",
+     "base_stats": {
+      "PHYS DEF": "319",
+      "EVA": "278",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%",
+      "HP": "7,246"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 319,
+      "EVA": 278,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9,
+      "HP": 7246
+     },
+     "additional": {
+      "All ATK DMG Boost": "0.4%",
+      "Debilitation Success Boost": "4.5%",
+      "Basic ATK DMG Boost": "0.9%"
+     },
+     "additional_num": {
+      "All ATK DMG Boost": 0.4,
+      "Debilitation Success Boost": 4.5,
+      "Basic ATK DMG Boost": 0.9
+     },
+     "additional_rarity": {
+      "All ATK DMG Boost": "B",
+      "Debilitation Success Boost": "A",
+      "Basic ATK DMG Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 241,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/eragon_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5183,
+     "power_base": 3196,
+     "power_bonus": 1987,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "548",
+      "CRIT": "471",
+      "Boss DMG Reduction": "74.8%",
+      "CRIT EVA": "471",
+      "MP": "1,965"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 548,
+      "CRIT": 471,
+      "Boss DMG Reduction": 74.8,
+      "CRIT EVA": 471,
+      "MP": 1965
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "1.6%",
+      "PvP DMG Reduction": "0.6%",
+      "Stun Success Boost": "1.5%",
+      "Debilitation Success Boost": "2.2%",
+      "Silence Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 1.6,
+      "PvP DMG Reduction": 0.6,
+      "Stun Success Boost": 1.5,
+      "Debilitation Success Boost": 2.2,
+      "Silence Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "C",
+      "PvP DMG Reduction": "B",
+      "Stun Success Boost": "C",
+      "Debilitation Success Boost": "B",
+      "Silence Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 249,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/eragon_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 2116,
+     "power_base": 1058,
+     "power_bonus": 1058,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "CRIT": "12",
+      "Bash ATK DMG Boost": "1.6%",
+      "Silence RES Boost": "4.5%",
+      "Basic ATK DMG Boost": "0.4%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Bash ATK DMG Boost": 1.6,
+      "Silence RES Boost": 4.5,
+      "Basic ATK DMG Boost": 0.4
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Bash ATK DMG Boost": "C",
+      "Silence RES Boost": "A",
+      "Basic ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/eragon_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 6358,
+     "power_base": 3026,
+     "power_bonus": 3332,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "579",
+      "Spell DEF": "585",
+      "Bash ATK DMG Boost": "92.9%",
+      "MP": "1,985"
+     },
+     "base_stats_num": {
+      "Spell ATK": 579,
+      "Spell DEF": 585,
+      "Bash ATK DMG Boost": 92.9,
+      "MP": 1985
+     },
+     "additional": {
+      "Boss DMG Reduction": "0.6%",
+      "Debilitation Success Boost": "1.5%",
+      "Debilitation RES Boost": "10.4%",
+      "Silence RES Boost": "2.2%",
+      "Basic ATK DMG Boost": "0.4%"
+     },
+     "additional_num": {
+      "Boss DMG Reduction": 0.6,
+      "Debilitation Success Boost": 1.5,
+      "Debilitation RES Boost": 10.4,
+      "Silence RES Boost": 2.2,
+      "Basic ATK DMG Boost": 0.4
+     },
+     "additional_rarity": {
+      "Boss DMG Reduction": "C",
+      "Debilitation Success Boost": "C",
+      "Debilitation RES Boost": "S",
+      "Silence RES Boost": "B",
+      "Basic ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/eragon_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "idx": 4,
+     "empty": true,
+     "name": null,
+     "reason": "no gear circle at this slot and no tooltip after retries (circle evidence 2)"
+    },
+    {
+     "slot": "ring",
+     "name": "Spacetime Ring",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 4399,
+     "power_base": 2224,
+     "power_bonus": 2175,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "536",
+      "Spell ATK": "536",
+      "Boss ATK DMG Boost": "69.8%",
+      "All ATK DMG Boost": "17.1%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 536,
+      "Spell ATK": 536,
+      "Boss ATK DMG Boost": 69.8,
+      "All ATK DMG Boost": 17.1
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "8.3%",
+      "Bash ATK DMG Boost": "4.8%",
+      "Monster ATK DMG Boost": "0.5%",
+      "Skill DMG Reduction": "0.7%",
+      "Drop Chance Boost": "0.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 8.3,
+      "Bash ATK DMG Boost": 4.8,
+      "Monster ATK DMG Boost": 0.5,
+      "Skill DMG Reduction": 0.7,
+      "Drop Chance Boost": 0.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "S",
+      "Bash ATK DMG Boost": "A",
+      "Monster ATK DMG Boost": "C",
+      "Skill DMG Reduction": "B",
+      "Drop Chance Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/eragon_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "idx": 6,
+     "empty": true,
+     "name": null,
+     "reason": "no gear circle at this slot and no tooltip after retries (circle evidence 29)"
+    }
+   ],
+   "list_power": null,
+   "profile_power": 351349,
+   "started_at": "2026-12-26T10:05:07-08:00",
+   "resumed_at": "2026-12-26T10:14:59-08:00",
+   "images": {
+    "character": "images/2026-12-26/eragon_character.png",
+    "equip": "images/2026-12-26/eragon_equip.png",
+    "equip_set2": "images/2026-12-26/eragon_equip_set2.png",
+    "train": "images/2026-12-26/eragon_train.png"
+   },
+   "name": "Eragon",
+   "read_at": "2026-12-26T10:16:18-08:00"
+  }
+ ],
+ "main_class": null,
+ "class_switch": null,
+ "possible_leveling_alt": null,
+ "gear_anomaly": {
+  "flag": false,
+  "reasons": []
+ },
+ "changes": [],
+ "latest": {
+  "rank": 16,
+  "level": 133,
+  "power": 351349,
+  "class": "Warrior",
+  "clan": "BADALHOKAS",
+  "scanned_at": "2026-12-26T10:05:07-08:00"
+ }
+}

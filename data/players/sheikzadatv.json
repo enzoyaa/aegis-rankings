@@ -13,7 +13,7 @@
  "gear_anomaly": {
   "flag": true,
   "reasons": [
-   "equipment changed then reverted: Magic Stone, Spirit"
+   "equipment changed then reverted: Magic Stone, Mystical Piece, Spirit"
   ]
  },
  "class_history": [
@@ -25,76 +25,76 @@
  "images": {
   "character": {
    "path": "img/sheikzadatv/character.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/sheikzadatv/equip.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/sheikzadatv/equip_set2.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/sheikzadatv/train.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/sheikzadatv/items/armor_top-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_top-right": {
     "path": "img/sheikzadatv/items/armor_top-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_mid-left": {
     "path": "img/sheikzadatv/items/armor_mid-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_mid-right": {
     "path": "img/sheikzadatv/items/armor_mid-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_bottom-left": {
     "path": "img/sheikzadatv/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_bottom-right": {
     "path": "img/sheikzadatv/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_top-left": {
     "path": "img/sheikzadatv/items/accessories_top-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_top-right": {
     "path": "img/sheikzadatv/items/accessories_top-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_mid-left": {
     "path": "img/sheikzadatv/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_mid-right": {
     "path": "img/sheikzadatv/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_bottom-left": {
     "path": "img/sheikzadatv/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_bottom-right": {
     "path": "img/sheikzadatv/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    }
   }
  },
@@ -2758,6 +2758,283 @@
    "list_power": 504542,
    "profile_power": 486899,
    "power": 486899,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Mirage Butterfly Staff",
+     "enhance": 8,
+     "power": 6376
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Awakened Azure Spirit Bottoms",
+     "enhance": 6,
+     "power": 6382
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Heavenly Scale Doll",
+     "enhance": 8,
+     "power": 3029
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Divine Soul Gloves",
+     "enhance": 8,
+     "power": 3555
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Divine Soul Top",
+     "enhance": 8,
+     "power": 5231
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Awakened Azure Spirit Boots",
+     "enhance": 7,
+     "power": 5147
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5718
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 8,
+     "power": 2251
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Heavenly Connection Bracelet",
+     "enhance": 6,
+     "power": 7791
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": null,
+     "power": 753
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Chakravarti Ring",
+     "enhance": 8,
+     "power": 4597
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Heavenly Thunder Charm",
+     "enhance": 6,
+     "power": 2851
+    }
+   ]
+  },
+  {
+   "rank": 1,
+   "level": 147,
+   "class": "Spirit Summoner",
+   "main_class": "Spirit Summoner",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "Vikings",
+   "clan_position": "Leader",
+   "alias": "Leader",
+   "rankings": {
+    "Level": "1",
+    "Power Score": "1",
+    "Codex": "4",
+    "Clan": "1",
+    "Collection Catalog": "2"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 21",
+     "Muscle STR M.": "Tier 14",
+     "Nine Yin M.": "Tier 15",
+     "Nine Yang M.": "Tier 14",
+     "Violet Mist Art": "Tier 11",
+     "Northern Profound Art": "Tier 11",
+     "Toad Stance": "Tier 12"
+    },
+    "solitude": "Tier 338(God Realm Stage 10)",
+    "conquests": {
+     "Tower of Conquest": "Stage 19",
+     "Forge": "Stage 19",
+     "Mine": "Stage 19",
+     "Millennial Tree": "Stage 19",
+     "Training Sanctum": "Stage 19",
+     "Tower of Quintessence": "Stage 19",
+     "Tower of Victory": "Stage 18",
+     "Holy Shrine": "Stage 17",
+     "Portal": "Stage 19",
+     "Sanctuary of Hydra": "Stage 1"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 3",
+     "Vermilion Bird Mystique": "Stage 3",
+     "Black Tortoise Mystique": "Stage 3",
+     "White Tiger Mystique": "Stage 3",
+     "Blue Dragon Mystique": "Stage 3"
+    },
+    "potential": {
+     "hunt": "244",
+     "secondary": "208",
+     "pvp": "229"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 4",
+     "Heavenly Worship": "Tier 4",
+     "One Earth": "Tier 4",
+     "United Protection": "Tier 3"
+    },
+    "divine_chart": {
+     "Hwayang": "36",
+     "Haryeon": "32",
+     "Yuwoon": "30",
+     "Gangrim": "34"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(41 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 21,
+     "Muscle STR M.": 14,
+     "Nine Yin M.": 15,
+     "Nine Yang M.": 14,
+     "Violet Mist Art": 11,
+     "Northern Profound Art": 11,
+     "Toad Stance": 12
+    },
+    "solitude": {
+     "tier": 338,
+     "realm": "God Realm",
+     "realm_stage": 10
+    },
+    "conquests": {
+     "Tower of Conquest": 19,
+     "Forge": 19,
+     "Mine": 19,
+     "Millennial Tree": 19,
+     "Training Sanctum": 19,
+     "Tower of Quintessence": 19,
+     "Tower of Victory": 18,
+     "Holy Shrine": 17,
+     "Portal": 19,
+     "Sanctuary of Hydra": 1
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 3,
+     "Vermilion Bird Mystique": 3,
+     "Black Tortoise Mystique": 3,
+     "White Tiger Mystique": 3,
+     "Blue Dragon Mystique": 3
+    },
+    "potential": {
+     "hunt": 244,
+     "secondary": 208,
+     "pvp": 229
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 4,
+     "Heavenly Worship": 4,
+     "One Earth": 4,
+     "United Protection": 3
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 41
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 36,
+     "Haryeon": 32,
+     "Yuwoon": 30,
+     "Gangrim": 34
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.1,
+     "Spirit": 0.45,
+     "Mystical Piece": 0.59,
+     "Magical Soul Orb": 0.14,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 9.19
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": true,
+    "reasons": [
+     "equipment changed then reverted: Magic Stone, Mystical Piece, Spirit"
+    ]
+   },
+   "is_me": false,
+   "best_power": 486899,
+   "best_power_at": "2026-12-25T09:03:10-08:00",
+   "last_seen_rank": 1,
+   "last_seen_rank_date": "2026-12-26",
+   "page_power": {
+    "armor": 30334,
+    "accessories": 23961
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-26 10:06",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-26_1005",
+   "scanned_at": "2026-12-26T10:21:12-08:00",
+   "read_at": "2026-12-26T10:06:01-08:00",
+   "list_power": 507519,
+   "profile_power": 473952,
+   "power": 473952,
    "items": [
     {
      "slot": "weapon",
@@ -2808,10 +3085,10 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 254,
+      "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/sheikzadatv_item_armor_top-left.png"
     },
@@ -2866,7 +3143,7 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 232,
+      "bright": 231,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -2928,38 +3205,46 @@
     },
     {
      "slot": "gloves",
-     "name": "Divine Soul Gloves",
-     "enhance": 8,
-     "grade": "Divine",
-     "bound": null,
+     "name": "Awakened Azure Spirit Gloves",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
      "tier": null,
-     "power": 3555,
-     "power_base": 1715,
-     "power_bonus": 1840,
+     "power": 4064,
+     "power_base": 2272,
+     "power_bonus": 1792,
      "item_type": "Spirit Summoner Gloves",
      "base_stats": {
-      "Accuracy": "258",
-      "Monster ATK DMG Boost": "75.3%",
-      "PvP ATK DMG Boost": "20.2%",
-      "HP": "6,820"
+      "Accuracy": "278",
+      "Monster ATK DMG Boost": "81.8%",
+      "PvP ATK DMG Boost": "21.6%",
+      "PvP DMG Reduction": "21.6%",
+      "HP": "7,246"
      },
      "base_stats_num": {
-      "Accuracy": 258,
-      "Monster ATK DMG Boost": 75.3,
-      "PvP ATK DMG Boost": 20.2,
-      "HP": 6820
+      "Accuracy": 278,
+      "Monster ATK DMG Boost": 81.8,
+      "PvP ATK DMG Boost": 21.6,
+      "PvP DMG Reduction": 21.6,
+      "HP": 7246
      },
      "additional": {
-      "Boss ATK DMG Boost": "0.6%",
-      "Stun RES Boost": "2.2%"
+      "Bash ATK DMG Boost": "4.8%",
+      "PvP ATK DMG Boost": "0.4%",
+      "All ATK DMG Boost": "0.9%",
+      "Knockdown RES Boost": "1.5%"
      },
      "additional_num": {
-      "Boss ATK DMG Boost": 0.6,
-      "Stun RES Boost": 2.2
+      "Bash ATK DMG Boost": 4.8,
+      "PvP ATK DMG Boost": 0.4,
+      "All ATK DMG Boost": 0.9,
+      "Knockdown RES Boost": 1.5
      },
      "additional_rarity": {
-      "Boss ATK DMG Boost": "C",
-      "Stun RES Boost": "B"
+      "Bash ATK DMG Boost": "A",
+      "PvP ATK DMG Boost": "C",
+      "All ATK DMG Boost": "A",
+      "Knockdown RES Boost": "C"
      },
      "primal_force_header": false,
      "more_below": false,
@@ -2969,7 +3254,7 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 255,
+      "bright": 244,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -3025,7 +3310,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/sheikzadatv_item_armor_bottom-left.png"
     },
@@ -3036,9 +3321,9 @@
      "grade": "Legendary",
      "bound": true,
      "tier": null,
-     "power": 5147,
+     "power": 5252,
      "power_base": 2535,
-     "power_bonus": 2612,
+     "power_bonus": 2717,
      "item_type": "Spirit Summoner Boots",
      "base_stats": {
       "PHYS DEF": "347",
@@ -3077,10 +3362,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 236,
+      "bright": 233,
       "settled": true,
       "reread": false,
-      "waited_s": 0.18
+      "waited_s": 0.15
      },
      "crop": "items/sheikzadatv_item_armor_bottom-right.png"
     },
@@ -3135,10 +3420,10 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 247,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/sheikzadatv_item_accessories_top-left.png"
     },
@@ -3194,7 +3479,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/sheikzadatv_item_accessories_top-right.png"
     },
@@ -3248,7 +3533,7 @@
      "page_name": "accessories",
      "pos": "mid-left",
      "read_quality": {
-      "bright": 244,
+      "bright": 236,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -3434,9 +3719,9 @@
     {
      "set": "armor",
      "slot": "Gloves",
-     "name": "Divine Soul Gloves",
-     "enhance": 8,
-     "power": 3555
+     "name": "Awakened Azure Spirit Gloves",
+     "enhance": 6,
+     "power": 4064
     },
     {
      "set": "armor",
@@ -3450,7 +3735,7 @@
      "slot": "Boots",
      "name": "Awakened Azure Spirit Boots",
      "enhance": 7,
-     "power": 5147
+     "power": 5252
     },
     {
      "set": "accessories",
@@ -4358,6 +4643,48 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-25_0902",
+   "to_scan": "2026-12-26_1005",
+   "scanned_at": "2026-12-26T10:21:12-08:00",
+   "changes": [
+    {
+     "stat": "Level",
+     "from": 146,
+     "to": 147,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 504542,
+     "to": 507519,
+     "delta": 2977,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 486899,
+     "to": 473952,
+     "delta": -12947,
+     "better": false
+    },
+    {
+     "stat": "Gear Gloves",
+     "from": "Divine Soul Gloves",
+     "to": "Awakened Azure Spirit Gloves",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Boots power (Awakened Azure Spirit Boots)",
+     "from": 5147,
+     "to": 5252,
+     "delta": 105,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -4459,6 +4786,17 @@
     "training: Northern Profound Art 10 -> 11 (+1)",
     "training: Toad Stance 10 -> 12 (+2)",
     "training: Violet Mist Art 10 -> 11 (+1)",
+    "Equip changed: Magic Stone",
+    "Equip changed: Mystical Piece",
+    "Equip changed: Spirit"
+   ]
+  },
+  {
+   "scan": "2026-12-26",
+   "scanned_at": "2026-12-26T10:05:07-08:00",
+   "changes": [
+    "Level 146 -> 147 (+1)",
+    "Power 486,899 -> 473,952 (-12,947)",
     "Equip changed: Magic Stone",
     "Equip changed: Mystical Piece",
     "Equip changed: Spirit"

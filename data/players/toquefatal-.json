@@ -5,8 +5,8 @@
   "ToqueFatalヅ"
  ],
  "is_me": false,
- "best_power": 345412,
- "best_power_at": "2026-12-16T07:11:02-08:00",
+ "best_power": 349053,
+ "best_power_at": "2026-12-26T10:12:31-08:00",
  "main_class": "Lionheart",
  "class_switch": null,
  "possible_leveling_alt": false,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/toquefatal-/character.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/toquefatal-/equip.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/toquefatal-/equip_set2.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/toquefatal-/train.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/toquefatal-/items/armor_top-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_top-right": {
     "path": "img/toquefatal-/items/armor_top-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_mid-left": {
     "path": "img/toquefatal-/items/armor_mid-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_mid-right": {
     "path": "img/toquefatal-/items/armor_mid-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_bottom-left": {
     "path": "img/toquefatal-/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_bottom-right": {
     "path": "img/toquefatal-/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_top-left": {
     "path": "img/toquefatal-/items/accessories_top-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_top-right": {
     "path": "img/toquefatal-/items/accessories_top-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_mid-left": {
     "path": "img/toquefatal-/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_mid-right": {
     "path": "img/toquefatal-/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_bottom-left": {
     "path": "img/toquefatal-/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_bottom-right": {
     "path": "img/toquefatal-/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    }
   }
  },
@@ -2764,6 +2764,281 @@
    "list_power": 363907,
    "profile_power": 333238,
    "power": 333238,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Purple Lightning Ghastly Claws",
+     "enhance": 6,
+     "power": 9106
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Flashy Lighting Armor Bottoms",
+     "enhance": 6,
+     "power": 6439
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Fatal Tearer Knuckles",
+     "enhance": 8,
+     "power": 3511
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Thousand Souls Armor Gloves",
+     "enhance": 8,
+     "power": 3551
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Thousand Souls Armor Top",
+     "enhance": 8,
+     "power": 5233
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Flashy Lighting Armor Boots",
+     "enhance": 6,
+     "power": 4554
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5682
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2091
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "power": 6234
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Crimson Bloom Medallion",
+     "enhance": 6,
+     "power": 1311
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5239
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 6,
+     "power": 1531
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "level": 139,
+   "class": "Lionheart",
+   "main_class": "Lionheart",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "BADALHOKAS",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "11",
+    "Power Score": "14",
+    "Codex": "10",
+    "Clan": "2",
+    "Collection Catalog": "7"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 17",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 12",
+     "Violet Mist Art": "Tier 6",
+     "Northern Profound Art": "Tier 6",
+     "Toad Stance": "Tier 10"
+    },
+    "solitude": "Tier 256(God Realm Stage 2)",
+    "conquests": {
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 16",
+     "Mine": "Stage 16",
+     "Millennial Tree": "Stage 16",
+     "Training Sanctum": "Stage 17",
+     "Tower of Quintessence": "Stage 16",
+     "Tower of Victory": "Stage 17",
+     "Holy Shrine": "Stage 8",
+     "Portal": "Stage 10",
+     "Sanctuary of Hydra": "Locked"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 2",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 2",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "183",
+     "secondary": "173",
+     "pvp": "177"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 1",
+     "Heavenly Worship": "Tier 1",
+     "One Earth": "Tier 1",
+     "United Protection": "Tier 1"
+    },
+    "divine_chart": {
+     "Hwayang": "32",
+     "Haryeon": "30",
+     "Yuwoon": "28",
+     "Gangrim": "20"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(30 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 17,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 12,
+     "Violet Mist Art": 6,
+     "Northern Profound Art": 6,
+     "Toad Stance": 10
+    },
+    "solitude": {
+     "tier": 256,
+     "realm": "God Realm",
+     "realm_stage": 2
+    },
+    "conquests": {
+     "Tower of Conquest": 17,
+     "Forge": 16,
+     "Mine": 16,
+     "Millennial Tree": 16,
+     "Training Sanctum": 17,
+     "Tower of Quintessence": 16,
+     "Tower of Victory": 17,
+     "Holy Shrine": 8,
+     "Portal": 10,
+     "Sanctuary of Hydra": null
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 2,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 2,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 183,
+     "secondary": 173,
+     "pvp": 177
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 1,
+     "Heavenly Worship": 1,
+     "One Earth": 1,
+     "United Protection": 1
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 30
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 32,
+     "Haryeon": 30,
+     "Yuwoon": 28,
+     "Gangrim": 20
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.05,
+     "Spirit": 0.08,
+     "Mystical Piece": 0.54,
+     "Magical Soul Orb": 0.13,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.97
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 349053,
+   "best_power_at": "2026-12-26T10:12:31-08:00",
+   "last_seen_rank": 14,
+   "last_seen_rank_date": "2026-12-26",
+   "page_power": {
+    "armor": 32394,
+    "accessories": 21088
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 2
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 3
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-26 10:12",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-26_1005",
+   "scanned_at": "2026-12-26T10:21:12-08:00",
+   "read_at": "2026-12-26T10:12:31-08:00",
+   "list_power": 364958,
+   "profile_power": 349053,
+   "power": 349053,
    "items": [
     {
      "slot": "weapon",
@@ -2819,7 +3094,7 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 250,
+      "bright": 244,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -2939,7 +3214,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/toquefatal-_item_armor_mid-left.png"
     },
@@ -3106,10 +3381,10 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 242,
+      "bright": 241,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.17
      },
      "crop": "items/toquefatal-_item_armor_bottom-right.png"
     },
@@ -3167,7 +3442,7 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 251,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -3389,7 +3664,7 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/toquefatal-_item_accessories_bottom-left.png"
     },
@@ -4270,6 +4545,76 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-25_0902",
+   "to_scan": "2026-12-26_1005",
+   "scanned_at": "2026-12-26T10:21:12-08:00",
+   "changes": [
+    {
+     "stat": "Best power",
+     "from": 345412,
+     "to": 349053,
+     "delta": 3641,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 138,
+     "to": 139,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 363907,
+     "to": 364958,
+     "delta": 1051,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 333238,
+     "to": 349053,
+     "delta": 15815,
+     "better": true
+    },
+    {
+     "stat": "Clan",
+     "from": "INVICTUS ツ",
+     "to": "BADALHOKAS",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Clan Position",
+     "from": "Elder",
+     "to": "Clan Member",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Mystique: Vermilion Bird Mystique",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Mystique: White Tiger Mystique",
+     "from": 1,
+     "to": 2,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Constitution",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -4370,6 +4715,20 @@
     "potential: pvp 176 -> 177 (+1)",
     "potential: secondary 172 -> 173 (+1)",
     "training: Toad Stance 9 -> 10 (+1)"
+   ]
+  },
+  {
+   "scan": "2026-12-26",
+   "scanned_at": "2026-12-26T10:05:07-08:00",
+   "changes": [
+    "Level 138 -> 139 (+1)",
+    "Power 333,238 -> 349,053 (+15,815)",
+    "Clan INVICTUS ツ -> BADALHOKAS",
+    "mystique: Vermilion Bird Mystique 1 -> 2 (+1)",
+    "mystique: White Tiger Mystique 1 -> 2 (+1)",
+    "training: Constitution 16 -> 17 (+1)",
+    "Equip changed: Mystical Piece",
+    "Equip changed: Spirit"
    ]
   }
  ]

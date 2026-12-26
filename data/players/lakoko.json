@@ -5,15 +5,15 @@
   "Lakoko"
  ],
  "is_me": false,
- "best_power": 355862,
- "best_power_at": "2026-12-16T07:15:20-08:00",
+ "best_power": 395988,
+ "best_power_at": "2026-12-26T10:15:42-08:00",
  "main_class": "Arbalist",
  "class_switch": null,
  "possible_leveling_alt": false,
  "gear_anomaly": {
   "flag": true,
   "reasons": [
-   "power jumped +13.8% (309,041 -> 351,745) since 2026-12-21T23:27:27-08:00"
+   "power jumped +12.6% (351,745 -> 395,988) since 2026-12-25T09:02:32-08:00"
   ]
  },
  "class_history": [
@@ -25,76 +25,76 @@
  "images": {
   "character": {
    "path": "img/lakoko/character.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/lakoko/equip.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/lakoko/equip_set2.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/lakoko/train.webp",
-   "scan_id": "2026-12-25_0902",
+   "scan_id": "2026-12-26_1005",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/lakoko/items/armor_top-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_top-right": {
     "path": "img/lakoko/items/armor_top-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_mid-left": {
     "path": "img/lakoko/items/armor_mid-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_mid-right": {
     "path": "img/lakoko/items/armor_mid-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_bottom-left": {
     "path": "img/lakoko/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "armor_bottom-right": {
     "path": "img/lakoko/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_top-left": {
     "path": "img/lakoko/items/accessories_top-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_top-right": {
     "path": "img/lakoko/items/accessories_top-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_mid-left": {
     "path": "img/lakoko/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_mid-right": {
     "path": "img/lakoko/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_bottom-left": {
     "path": "img/lakoko/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    },
    "accessories_bottom-right": {
     "path": "img/lakoko/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-25_0902"
+    "scan_id": "2026-12-26_1005"
    }
   }
  },
@@ -1931,6 +1931,282 @@
    "list_power": 351745,
    "profile_power": 351745,
    "power": 351745,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Demonic Dragon Horn BOW",
+     "enhance": 6,
+     "power": 5763
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Countless Evil Martial Uniform Bottom",
+     "enhance": 7,
+     "power": 5315
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Two Moons Quiver",
+     "enhance": 7,
+     "power": 2143
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Countless Evil Martial Uniform Gloves",
+     "enhance": 7,
+     "power": 3363
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Heavenly Connection Martial Uniform Top",
+     "enhance": 6,
+     "power": 7284
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Countless Evil Martial Uniform Shoes",
+     "enhance": 7,
+     "power": 3649
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5651
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2122
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5869
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 8,
+     "power": 1650
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 7,
+     "power": 5752
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 6,
+     "power": 1271
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "level": 139,
+   "class": "Arbalist",
+   "main_class": "Arbalist",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "INVICTUS ツ",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "13",
+    "Power Score": "15",
+    "Codex": "9",
+    "Clan": "4",
+    "Collection Catalog": "5"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 17",
+     "Muscle STR M.": "Tier 11",
+     "Nine Yin M.": "Tier 12",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 8",
+     "Northern Profound Art": "Tier 5",
+     "Toad Stance": "Tier 7"
+    },
+    "solitude": "Tier 272(God Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 17",
+     "Forge": "Stage 17",
+     "Mine": "Stage 17",
+     "Millennial Tree": "Stage 17",
+     "Training Sanctum": "Stage 17",
+     "Tower of Quintessence": "Stage 17",
+     "Tower of Victory": "Stage 17",
+     "Holy Shrine": "Stage 13",
+     "Portal": "Stage 12",
+     "Sanctuary of Hydra": "Stage 6"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 2",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "184",
+     "secondary": "180",
+     "pvp": "172"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 3",
+     "Heavenly Worship": "Tier 3",
+     "One Earth": "Tier 3",
+     "United Protection": "Tier 3"
+    },
+    "divine_chart": {
+     "Hwayang": "32",
+     "Haryeon": "32",
+     "Yuwoon": "17",
+     "Gangrim": "22"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(21 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 17,
+     "Muscle STR M.": 11,
+     "Nine Yin M.": 12,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 8,
+     "Northern Profound Art": 5,
+     "Toad Stance": 7
+    },
+    "solitude": {
+     "tier": 272,
+     "realm": "God Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 17,
+     "Forge": 17,
+     "Mine": 17,
+     "Millennial Tree": 17,
+     "Training Sanctum": 17,
+     "Tower of Quintessence": 17,
+     "Tower of Victory": 17,
+     "Holy Shrine": 13,
+     "Portal": 12,
+     "Sanctuary of Hydra": 6
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 2,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 184,
+     "secondary": 180,
+     "pvp": 172
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 3,
+     "Heavenly Worship": 3,
+     "One Earth": 3,
+     "United Protection": 3
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 21
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 32,
+     "Haryeon": 32,
+     "Yuwoon": 17,
+     "Gangrim": 22
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.02,
+     "Spirit": 0.69,
+     "Magical Soul Orb": 0.08,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 4.51
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": true,
+    "reasons": [
+     "power jumped +12.6% (351,745 -> 395,988) since 2026-12-25T09:02:32-08:00"
+    ]
+   },
+   "is_me": false,
+   "best_power": 395988,
+   "best_power_at": "2026-12-26T10:15:42-08:00",
+   "last_seen_rank": 15,
+   "last_seen_rank_date": "2026-12-26",
+   "page_power": {
+    "armor": 27933,
+    "accessories": 22315
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 4
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-26 10:15",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-26_1005",
+   "scanned_at": "2026-12-26T10:21:12-08:00",
+   "read_at": "2026-12-26T10:15:42-08:00",
+   "list_power": 354047,
+   "profile_power": 395988,
+   "power": 395988,
    "items": [
     {
      "slot": "weapon",
@@ -1981,7 +2257,7 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 252,
+      "bright": 250,
       "settled": true,
       "reread": false,
       "waited_s": 0.17
@@ -1991,25 +2267,25 @@
     {
      "slot": "bottoms",
      "name": "Countless Evil Martial Uniform Bottom",
-     "enhance": 7,
+     "enhance": 8,
      "grade": "Epic",
      "bound": true,
      "tier": null,
-     "power": 5315,
+     "power": 5731,
      "power_base": 2774,
-     "power_bonus": 2541,
+     "power_bonus": 2957,
      "item_type": "Arbalist Bottoms",
      "base_stats": {
-      "PHYS DEF": "270",
-      "PvP DMG Reduction": "18.7%",
-      "EVA": "239",
-      "HP": "12,648"
+      "PHYS DEF": "291",
+      "PvP DMG Reduction": "20.2%",
+      "EVA": "258",
+      "HP": "13,647"
      },
      "base_stats_num": {
-      "PHYS DEF": 270,
-      "PvP DMG Reduction": 18.7,
-      "EVA": 239,
-      "HP": 12648
+      "PHYS DEF": 291,
+      "PvP DMG Reduction": 20.2,
+      "EVA": 258,
+      "HP": 13647
      },
      "additional": {
       "Skill ATK DMG Boost": "0.5%",
@@ -2037,7 +2313,7 @@
       "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.15
      },
      "crop": "items/lakoko_item_armor_top-right.png"
     },
@@ -2046,8 +2322,8 @@
      "name": "Two Moons Quiver",
      "enhance": 7,
      "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
+     "bound": null,
+     "tier": null,
      "power": 2143,
      "power_base": 1046,
      "power_bonus": 1097,
@@ -2138,10 +2414,10 @@
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 254,
+      "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/lakoko_item_armor_mid-right.png"
     },
@@ -2196,10 +2472,10 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 245,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.17
      },
      "crop": "items/lakoko_item_armor_bottom-left.png"
     },
@@ -2252,7 +2528,7 @@
       "bright": 250,
       "settled": true,
       "reread": false,
-      "waited_s": 0.15
+      "waited_s": 0.16
      },
      "crop": "items/lakoko_item_armor_bottom-right.png"
     },
@@ -2307,7 +2583,7 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 252,
+      "bright": 253,
       "settled": true,
       "reread": false,
       "waited_s": 0.17
@@ -2366,7 +2642,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.17
      },
      "crop": "items/lakoko_item_accessories_top-right.png"
     },
@@ -2473,7 +2749,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.18
+      "waited_s": 0.16
      },
      "crop": "items/lakoko_item_accessories_mid-right.png"
     },
@@ -2525,7 +2801,7 @@
      "page_name": "accessories",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 246,
+      "bright": 247,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -2601,8 +2877,8 @@
      "set": "armor",
      "slot": "Bottoms",
      "name": "Countless Evil Martial Uniform Bottom",
-     "enhance": 7,
-     "power": 5315
+     "enhance": 8,
+     "power": 5731
     },
     {
      "set": "armor",
@@ -3321,6 +3597,90 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-25_0902",
+   "to_scan": "2026-12-26_1005",
+   "scanned_at": "2026-12-26T10:21:12-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 16,
+     "to": 15,
+     "delta": -1,
+     "better": true
+    },
+    {
+     "stat": "Best power",
+     "from": 355862,
+     "to": 395988,
+     "delta": 40126,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 137,
+     "to": 139,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 351745,
+     "to": 354047,
+     "delta": 2302,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 351745,
+     "to": 395988,
+     "delta": 44243,
+     "better": true
+    },
+    {
+     "stat": "Gear Bottoms enhance (Countless Evil Martial Uniform Bottom)",
+     "from": 7,
+     "to": 8,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Gear Bottoms power (Countless Evil Martial Uniform Bottom)",
+     "from": 5315,
+     "to": 5731,
+     "delta": 416,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Gangrim",
+     "from": 21,
+     "to": 22,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Yuwoon",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 179,
+     "to": 180,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Nine Yin M.",
+     "from": 11,
+     "to": 12,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -3415,6 +3775,20 @@
     "solitude: realm_stage 3 -> 4 (+1)",
     "solitude: tier 264 -> 272 (+8)",
     "training: Constitution 16 -> 17 (+1)",
+    "Equip changed: Spirit"
+   ]
+  },
+  {
+   "scan": "2026-12-26",
+   "scanned_at": "2026-12-26T10:05:07-08:00",
+   "changes": [
+    "Rank 16 -> 15",
+    "Level 137 -> 139 (+2)",
+    "Power 351,745 -> 395,988 (+44,243)",
+    "divine_chart: Gangrim 21 -> 22 (+1)",
+    "divine_chart: Yuwoon 16 -> 17 (+1)",
+    "potential: secondary 179 -> 180 (+1)",
+    "training: Nine Yin M. 11 -> 12 (+1)",
     "Equip changed: Spirit"
    ]
   }

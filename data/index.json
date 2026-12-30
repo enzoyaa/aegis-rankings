@@ -78,7 +78,14 @@
    "players": 27,
    "has_me": true,
    "file": "data/scans/2026-12-26_1005.json"
+  },
+  {
+   "id": "2026-12-30_0841",
+   "scanned_at": "2026-12-30T08:53:45-08:00",
+   "players": 30,
+   "has_me": true,
+   "file": "data/scans/2026-12-30_0841.json"
   }
  ],
- "latest": "2026-12-26_1005"
+ "latest": "2026-12-30_0841"
 }

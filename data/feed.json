@@ -1,9 +1,9 @@
 {
  "server": "AEGIS",
- "generated_at": "2026-12-26T10:21:12-08:00",
- "players_tracked": 33,
- "snapshots": 228,
- "scan_id": "2026-12-26_1005",
+ "generated_at": "2026-12-30T08:53:45-08:00",
+ "players_tracked": 36,
+ "snapshots": 248,
+ "scan_id": "2026-12-30_0841",
  "scans": [
   {
    "id": "2026-12-11_2307",
@@ -100,9 +100,1764 @@
    "at": "2026-12-26T10:21:12-08:00",
    "source": "scan",
    "players": 19
+  },
+  {
+   "id": "2026-12-30_0841",
+   "at": "2026-12-30T08:53:45-08:00",
+   "source": "scan",
+   "players": 20
   }
  ],
  "events": [
+  {
+   "id": "42c476d56376",
+   "player": "Huera",
+   "slug": "huera",
+   "ts": "2026-12-30T08:54:23-08:00",
+   "prev_ts": "2026-12-16T07:16:05-08:00",
+   "type": "power",
+   "confidence": "low",
+   "old": 299977,
+   "new": 377568,
+   "delta": 77591,
+   "pct": 25.87,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "3c0422b96439",
+   "player": "Huera",
+   "slug": "huera",
+   "ts": "2026-12-30T08:54:23-08:00",
+   "prev_ts": "2026-12-16T07:16:05-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "item": "Tathagata's Fly-Whisk",
+   "old": 7,
+   "new": 8,
+   "crops": {
+    "old": "img/_feed/3c0422b96439_old.webp",
+    "new": "img/_feed/3c0422b96439_new.webp"
+   }
+  },
+  {
+   "id": "78ab9f667f55",
+   "player": "Huera",
+   "slug": "huera",
+   "ts": "2026-12-30T08:54:23-08:00",
+   "prev_ts": "2026-12-16T07:16:05-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "top",
+   "old": "Heavenly Horse Robe",
+   "new": "Transcender's Outfit",
+   "old_power": 4877,
+   "new_power": 6869,
+   "crops": {
+    "old": "img/_feed/78ab9f667f55_old.webp",
+    "new": "img/_feed/78ab9f667f55_new.webp"
+   }
+  },
+  {
+   "id": "fc2cf8d5b5f5",
+   "player": "Huera",
+   "slug": "huera",
+   "ts": "2026-12-30T08:54:23-08:00",
+   "prev_ts": "2026-12-16T07:16:05-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "boots",
+   "item": "Transcender's Boots",
+   "old": 5,
+   "new": 7,
+   "crops": {
+    "old": "img/_feed/fc2cf8d5b5f5_old.webp",
+    "new": "img/_feed/fc2cf8d5b5f5_new.webp"
+   }
+  },
+  {
+   "id": "843815bd1d10",
+   "player": "Huera",
+   "slug": "huera",
+   "ts": "2026-12-30T08:54:23-08:00",
+   "prev_ts": "2026-12-16T07:16:05-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "earrings",
+   "old": "Spacetime Earrings",
+   "new": "Chakravarti Earrings",
+   "old_power": 2187,
+   "new_power": 1929,
+   "crops": {
+    "old": "img/_feed/843815bd1d10_old.webp",
+    "new": "img/_feed/843815bd1d10_new.webp"
+   }
+  },
+  {
+   "id": "4371136c1a4d",
+   "player": "Huera",
+   "slug": "huera",
+   "ts": "2026-12-30T08:54:23-08:00",
+   "prev_ts": "2026-12-16T07:16:05-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "medallion",
+   "old": "Yin-Yang Medallion",
+   "new": "Flying Tiger Medallion",
+   "old_power": 706,
+   "new_power": 1341,
+   "crops": {
+    "old": "img/_feed/4371136c1a4d_old.webp",
+    "new": "img/_feed/4371136c1a4d_new.webp"
+   }
+  },
+  {
+   "id": "c723151bfe37",
+   "player": "Huera",
+   "slug": "huera",
+   "ts": "2026-12-30T08:54:23-08:00",
+   "prev_ts": "2026-12-16T07:16:05-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "ring",
+   "old": "Chakravarti Ring",
+   "new": "Heavenly Connection Ring",
+   "old_power": 4692,
+   "new_power": 5277,
+   "crops": {
+    "old": "img/_feed/c723151bfe37_old.webp",
+    "new": "img/_feed/c723151bfe37_new.webp"
+   }
+  },
+  {
+   "id": "4268bc921fe3",
+   "player": "NoxSky",
+   "slug": "noxsky",
+   "ts": "2026-12-30T08:52:23-08:00",
+   "prev_ts": "2026-12-26T10:18:36-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 138,
+   "new": 140,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "e20764bde28b",
+   "player": "NoxSky",
+   "slug": "noxsky",
+   "ts": "2026-12-30T08:52:23-08:00",
+   "prev_ts": "2026-12-26T10:18:36-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 342945,
+   "new": 360798,
+   "delta": 17853,
+   "pct": 5.21,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "a9197f62b5dd",
+   "player": "NoxSky",
+   "slug": "noxsky",
+   "ts": "2026-12-30T08:52:23-08:00",
+   "prev_ts": "2026-12-26T10:18:36-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "weapon",
+   "item": "Mirage Butterfly Staff",
+   "old": {
+    "CRIT ATK DMG Boost": "3.6%",
+    "Bash ATK DMG Boost": "1.6%",
+    "Monster DMG Reduction": "0.7%",
+    "Monster ATK DMG Boost": "0.7%"
+   },
+   "new": {
+    "Bash ATK DMG Boost": "2.4%",
+    "PvP ATK DMG Boost": "0.6%",
+    "PvP DMG Reduction": "0.6%",
+    "Debilitation Success Boost": "10.4%",
+    "Basic ATK DMG Boost": "0.4%"
+   },
+   "crops": {
+    "old": "img/_feed/a9197f62b5dd_old.webp",
+    "new": "img/_feed/a9197f62b5dd_new.webp"
+   }
+  },
+  {
+   "id": "03f6dc2441b3",
+   "player": "NoxSky",
+   "slug": "noxsky",
+   "ts": "2026-12-30T08:52:23-08:00",
+   "prev_ts": "2026-12-26T10:18:36-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "gloves",
+   "item": "Divine Soul Gloves",
+   "old": {
+    "CRIT ATK DMG Boost": "3.6%",
+    "PvP ATK DMG Boost": "0.6%",
+    "All DMG Reduction": "0.3%",
+    "Knockdown Success Boost": "2.2%"
+   },
+   "new": {
+    "Bash DMG Reduction": "1.6%",
+    "Boss DMG Reduction": "1.8%",
+    "Stun Success Boost": "2.2%",
+    "All ATK DMG Boost": "2.1%"
+   },
+   "crops": {
+    "old": "img/_feed/03f6dc2441b3_old.webp",
+    "new": "img/_feed/03f6dc2441b3_new.webp"
+   }
+  },
+  {
+   "id": "2783d4720c37",
+   "player": "NoxSky",
+   "slug": "noxsky",
+   "ts": "2026-12-30T08:52:23-08:00",
+   "prev_ts": "2026-12-26T10:18:36-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "top",
+   "item": "Awakened Azure Spirit Top",
+   "old": {
+    "PvP ATK DMG Boost": "2.8%",
+    "Boss DMG Reduction": "0.6%",
+    "Knockdown Success Boost": "1.5%",
+    "Stun RES Boost": "2.2%"
+   },
+   "new": {
+    "Bash ATK DMG Boost": "14.4%",
+    "Boss DMG Reduction": "0.6%",
+    "Stun Success Boost": "1.5%",
+    "Knockdown Success Boost": "1.5%",
+    "CRIT ATK DMG Boost": "1.2%"
+   },
+   "crops": {
+    "old": "img/_feed/2783d4720c37_old.webp",
+    "new": "img/_feed/2783d4720c37_new.webp"
+   }
+  },
+  {
+   "id": "200a7a7c0e6a",
+   "player": "NoxSky",
+   "slug": "noxsky",
+   "ts": "2026-12-30T08:52:23-08:00",
+   "prev_ts": "2026-12-26T10:18:36-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "boots",
+   "item": "Divine Soul Boots",
+   "old": 7,
+   "new": 8,
+   "crops": {
+    "old": "img/_feed/200a7a7c0e6a_old.webp",
+    "new": "img/_feed/200a7a7c0e6a_new.webp"
+   }
+  },
+  {
+   "id": "8f92bfb15fb1",
+   "player": "NoxSky",
+   "slug": "noxsky",
+   "ts": "2026-12-30T08:52:23-08:00",
+   "prev_ts": "2026-12-26T10:18:36-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "medallion",
+   "item": "Flying Tiger Medallion",
+   "old": 6,
+   "new": 7,
+   "crops": {
+    "old": "img/_feed/8f92bfb15fb1_old.webp",
+    "new": "img/_feed/8f92bfb15fb1_new.webp"
+   }
+  },
+  {
+   "id": "d5bdddbc59e2",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 134,
+   "new": 136,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "58f0be7117e3",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 305518,
+   "new": 314838,
+   "delta": 9320,
+   "pct": 3.05,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "de4c347eebf6",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "class",
+   "confidence": "high",
+   "old": "Darkist",
+   "new": "Taoist",
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "6d944fe68e43",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "weapon",
+   "old": "Divine Blood Spectral Spirit Torch",
+   "new": "Harmony Dragon Sword",
+   "old_power": 6151,
+   "new_power": 10131,
+   "crops": {
+    "old": "img/_feed/6d944fe68e43_old.webp",
+    "new": "img/_feed/6d944fe68e43_new.webp"
+   }
+  },
+  {
+   "id": "a9aad255b2bb",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Soulscatter Spirit Outfit Bottoms",
+   "new": "Benevolence Robe",
+   "old_power": 5319,
+   "new_power": 5359,
+   "crops": {
+    "old": "img/_feed/a9aad255b2bb_old.webp",
+    "new": "img/_feed/a9aad255b2bb_new.webp"
+   }
+  },
+  {
+   "id": "07b65e44e6e2",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "old": "Dragonslay Forbidden Tome",
+   "new": "Tathagata's Fly-Whisk",
+   "old_power": 1947,
+   "new_power": 3341,
+   "crops": {
+    "old": "img/_feed/07b65e44e6e2_old.webp",
+    "new": "img/_feed/07b65e44e6e2_new.webp"
+   }
+  },
+  {
+   "id": "8b2a14cae83d",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "gloves",
+   "old": "Soulscatter Spirit Outfit Gloves",
+   "new": "Benevolence Gloves",
+   "old_power": 3601,
+   "new_power": 3601,
+   "crops": {
+    "old": "img/_feed/8b2a14cae83d_old.webp",
+    "new": "img/_feed/8b2a14cae83d_new.webp"
+   }
+  },
+  {
+   "id": "d392aed38fd2",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "top",
+   "old": "Skyearth Sage Outfit TOP",
+   "new": "Transcender's Outfit",
+   "old_power": 6238,
+   "new_power": 6238,
+   "crops": {
+    "old": "img/_feed/d392aed38fd2_old.webp",
+    "new": "img/_feed/d392aed38fd2_new.webp"
+   }
+  },
+  {
+   "id": "232591628c07",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "boots",
+   "old": "Skyearth Sage Outfit Boots",
+   "new": "Transcender's Boots",
+   "old_power": 4882,
+   "new_power": 4882,
+   "crops": {
+    "old": "img/_feed/232591628c07_old.webp",
+    "new": "img/_feed/232591628c07_new.webp"
+   }
+  },
+  {
+   "id": "39bf2cc497cf",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "necklace",
+   "item": "Heavenly Connection Necklace",
+   "old": {
+    "Bash ATK DMG Boost": "4.8%",
+    "All DMG Reduction": "0.4%",
+    "Drop Chance Boost": "0.5%",
+    "Basic ATK DMG Boost": "0.3%"
+   },
+   "new": {
+    "PvP ATK DMG Boost": "0.6%",
+    "PvP DMG Reduction": "0.4%",
+    "Monster DMG Reduction": "0.7%",
+    "Silence RES Boost": "4.5%",
+    "Basic ATK DMG Boost": "0.3%"
+   },
+   "crops": {
+    "old": "img/_feed/39bf2cc497cf_old.webp",
+    "new": "img/_feed/39bf2cc497cf_new.webp"
+   }
+  },
+  {
+   "id": "0892acb944c5",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "earrings",
+   "item": "Spacetime Earrings",
+   "old": {
+    "CRIT DMG Reduction": "1.2%",
+    "PvP ATK DMG Boost": "2.8%",
+    "Boss DMG Reduction": "0.9%",
+    "All ATK DMG Boost": "0.4%",
+    "All DMG Reduction": "0.3%"
+   },
+   "new": {
+    "Stun Success Boost": "1.5%",
+    "Stun RES Boost": "13.5%",
+    "Silence RES Boost": "1.5%",
+    "Hunting EXP Boost": "1.5%",
+    "Basic ATK DMG Boost": "0.4%"
+   },
+   "crops": {
+    "old": "img/_feed/0892acb944c5_old.webp",
+    "new": "img/_feed/0892acb944c5_new.webp"
+   }
+  },
+  {
+   "id": "4fec2496495b",
+   "player": "NightKingBDL",
+   "slug": "nightkingbdl",
+   "ts": "2026-12-30T08:51:16-08:00",
+   "prev_ts": "2026-12-21T23:36:12-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "charm",
+   "item": "Primal Charm",
+   "old": {
+    "BOSS ATK DMG Boost": "0.9%",
+    "Stun Success Boost": "1.5%",
+    "Stun RES Boost": "1.5%",
+    "Debilitation Success Boost": "4.5%",
+    "Debilitation RES Boost": "2.2%"
+   },
+   "new": {
+    "Bash ATK DMG Boost": "2.4%",
+    "Bash DMG Reduction": "2.4%",
+    "Stun RES Boost": "10.4%",
+    "Silence Success Boost": "2.2%",
+    "Debilitation Success Boost": "2.2%"
+   },
+   "crops": {
+    "old": "img/_feed/4fec2496495b_old.webp",
+    "new": "img/_feed/4fec2496495b_new.webp"
+   }
+  },
+  {
+   "id": "d96f36f38704",
+   "player": "Eragon",
+   "slug": "eragon",
+   "ts": "2026-12-30T08:50:14-08:00",
+   "prev_ts": "2026-12-26T10:16:18-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 133,
+   "new": 135,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "39d5eab7c6fc",
+   "player": "Eragon",
+   "slug": "eragon",
+   "ts": "2026-12-30T08:50:14-08:00",
+   "prev_ts": "2026-12-26T10:16:18-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 351349,
+   "new": 379210,
+   "delta": 27861,
+   "pct": 7.93,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "7d388513e00d",
+   "player": "Eragon",
+   "slug": "eragon",
+   "ts": "2026-12-30T08:50:14-08:00",
+   "prev_ts": "2026-12-26T10:16:18-08:00",
+   "type": "item_new",
+   "confidence": "high",
+   "slot": "medallion",
+   "old": null,
+   "new": "Heavenly Fragrance Medallion",
+   "new_power": 148,
+   "crops": {
+    "new": "img/_feed/7d388513e00d_new.webp",
+    "old": null
+   }
+  },
+  {
+   "id": "bfc0d97645fa",
+   "player": "Eragon",
+   "slug": "eragon",
+   "ts": "2026-12-30T08:50:14-08:00",
+   "prev_ts": "2026-12-26T10:16:18-08:00",
+   "type": "item_new",
+   "confidence": "high",
+   "slot": "charm",
+   "old": null,
+   "new": "Heavenly Thunder Charm",
+   "new_power": 2898,
+   "crops": {
+    "new": "img/_feed/bfc0d97645fa_new.webp",
+    "old": null
+   }
+  },
+  {
+   "id": "b8f4f34723c1",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-30T08:49:13-08:00",
+   "prev_ts": "2026-12-26T10:12:31-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 139,
+   "new": 140,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "f7b2932d4d84",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-30T08:49:13-08:00",
+   "prev_ts": "2026-12-26T10:12:31-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 349053,
+   "new": 382197,
+   "delta": 33144,
+   "pct": 9.5,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "53b6cf111b66",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-30T08:49:13-08:00",
+   "prev_ts": "2026-12-26T10:12:31-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "item": "Fatal Tearer Knuckles",
+   "old": {
+    "CRIT ATK DMG Boost": "1.8%",
+    "CRIT DMG Reduction": "1.8%",
+    "Bash ATK DMG Boost": "1.6%",
+    "Stun RES Boost": "4.5%"
+   },
+   "new": {
+    "CRIT": "28",
+    "CRIT DMG Reduction": "1.8%",
+    "Bash ATK DMG Boost": "2.4%",
+    "Debilitation Success Boost": "1.5%",
+    "Debilitation RES Boost": "10.4%"
+   },
+   "crops": {
+    "old": "img/_feed/53b6cf111b66_old.webp",
+    "new": "img/_feed/53b6cf111b66_new.webp"
+   }
+  },
+  {
+   "id": "b10cd7b2e417",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-30T08:49:13-08:00",
+   "prev_ts": "2026-12-26T10:12:31-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "gloves",
+   "item": "Thousand Souls Armor Gloves",
+   "old": {
+    "PvP DMG Reduction": "0.6%",
+    "Monster ATK DMG Boost": "0.7%",
+    "Boss ATK DMG Boost": "0.6%",
+    "Debilitation RES Boost": "1.5%"
+   },
+   "new": {
+    "Skill ATK DMG Boost": "0.7%",
+    "All ATK DMG Boost": "0.4%",
+    "All DMG Reduction": "0.9%",
+    "Basic ATK DMG Boost": "0.4%",
+    "Knockdown RES Boost": "2.2%"
+   },
+   "crops": {
+    "old": "img/_feed/b10cd7b2e417_old.webp",
+    "new": "img/_feed/b10cd7b2e417_new.webp"
+   }
+  },
+  {
+   "id": "959d15708db3",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-30T08:49:13-08:00",
+   "prev_ts": "2026-12-26T10:12:31-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "top",
+   "old": "Thousand Souls Armor Top",
+   "new": "Flashy Lighting Armor Top",
+   "old_power": 5233,
+   "new_power": 7280,
+   "crops": {
+    "old": "img/_feed/959d15708db3_old.webp",
+    "new": "img/_feed/959d15708db3_new.webp"
+   }
+  },
+  {
+   "id": "0eec5962e25f",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-30T08:49:13-08:00",
+   "prev_ts": "2026-12-26T10:12:31-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "earrings",
+   "item": "Spacetime Earrings",
+   "old": {
+    "Bash ATK DMG Boost": "2.4%",
+    "Silence RES Boost": "1.5%",
+    "Knockdown Success Boost": "1.5%"
+   },
+   "new": {
+    "Bash ATK DMG Boost": "4.8%",
+    "Debilitation RES Boost": "1.5%",
+    "Lucky Drop Chance Boost": "0.75%",
+    "All DMG Reduction": "0.4%"
+   },
+   "crops": {
+    "old": "img/_feed/0eec5962e25f_old.webp",
+    "new": "img/_feed/0eec5962e25f_new.webp"
+   }
+  },
+  {
+   "id": "6a77ef73c11e",
+   "player": "ToqueFatalヅ",
+   "slug": "toquefatal-",
+   "ts": "2026-12-30T08:49:13-08:00",
+   "prev_ts": "2026-12-26T10:12:31-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "bracelet",
+   "item": "Spacetime Bracelet",
+   "old": {
+    "CRIT ATK DMG Boost": "1.2%",
+    "PvP ATK DMG Boost": "0.6%",
+    "Monster DMG Reduction": "0.5%"
+   },
+   "new": {
+    "BOSS ATK DMG Boost": "0.9%",
+    "Debilitation Success Boost": "1.5%",
+    "Hunting EXP Boost": "1.5%",
+    "Debilitation RES Boost": "4.5%"
+   },
+   "crops": {
+    "old": "img/_feed/6a77ef73c11e_old.webp",
+    "new": "img/_feed/6a77ef73c11e_new.webp"
+   }
+  },
+  {
+   "id": "62261e53b4f4",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-30T08:48:42-08:00",
+   "prev_ts": "2026-12-26T10:17:56-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 140,
+   "new": 143,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "93952085586c",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-30T08:48:42-08:00",
+   "prev_ts": "2026-12-26T10:17:56-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 409979,
+   "new": 394932,
+   "delta": -15047,
+   "pct": -3.67,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "348f9de2d55b",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-30T08:48:42-08:00",
+   "prev_ts": "2026-12-26T10:17:56-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "gloves",
+   "old": "True Demon Combat Gloves",
+   "new": "All Creation Combat Gloves",
+   "old_power": 3654,
+   "new_power": 4252,
+   "crops": {
+    "old": "img/_feed/348f9de2d55b_old.webp",
+    "new": "img/_feed/348f9de2d55b_new.webp"
+   }
+  },
+  {
+   "id": "fccd4b11f2c5",
+   "player": "enzoya",
+   "slug": "enzoya",
+   "ts": "2026-12-30T08:48:42-08:00",
+   "prev_ts": "2026-12-26T10:17:56-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "necklace",
+   "item": "Heavenly Connection Necklace",
+   "old": 5,
+   "new": 6,
+   "crops": {
+    "old": "img/_feed/fccd4b11f2c5_old.webp",
+    "new": "img/_feed/fccd4b11f2c5_new.webp"
+   }
+  },
+  {
+   "id": "63f1965dd8c9",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-30T08:48:08-08:00",
+   "prev_ts": "2026-12-26T10:15:42-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 139,
+   "new": 141,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "1e54cdb71bd5",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-30T08:48:08-08:00",
+   "prev_ts": "2026-12-26T10:15:42-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 395988,
+   "new": 372885,
+   "delta": -23103,
+   "pct": -5.83,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "2f499ae64a4e",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-30T08:48:08-08:00",
+   "prev_ts": "2026-12-26T10:15:42-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Countless Evil Martial Uniform Bottom",
+   "new": "Heavenly Connection Martial Uniform Bottom",
+   "old_power": 5731,
+   "new_power": 6601,
+   "crops": {
+    "old": "img/_feed/2f499ae64a4e_old.webp",
+    "new": "img/_feed/2f499ae64a4e_new.webp"
+   }
+  },
+  {
+   "id": "0c0f386d10d2",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-30T08:48:08-08:00",
+   "prev_ts": "2026-12-26T10:15:42-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "gloves",
+   "old": "Countless Evil Martial Uniform Gloves",
+   "new": "Spirit Suppression Martial Uniform Gloves",
+   "old_power": 3363,
+   "new_power": 3349,
+   "crops": {
+    "old": "img/_feed/0c0f386d10d2_old.webp",
+    "new": "img/_feed/0c0f386d10d2_new.webp"
+   }
+  },
+  {
+   "id": "783e26af9488",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-30T08:48:08-08:00",
+   "prev_ts": "2026-12-26T10:15:42-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "boots",
+   "old": "Countless Evil Martial Uniform Shoes",
+   "new": "Heavenly Connection Martial Uniform Shoes",
+   "old_power": 3649,
+   "new_power": 5363,
+   "crops": {
+    "old": "img/_feed/783e26af9488_old.webp",
+    "new": "img/_feed/783e26af9488_new.webp"
+   }
+  },
+  {
+   "id": "ae4f55c240b7",
+   "player": "Lakoko",
+   "slug": "lakoko",
+   "ts": "2026-12-30T08:48:08-08:00",
+   "prev_ts": "2026-12-26T10:15:42-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "earrings",
+   "old": "Spacetime Earrings",
+   "new": "Chakravarti Earrings",
+   "old_power": 2122,
+   "new_power": 1925,
+   "crops": {
+    "old": "img/_feed/ae4f55c240b7_old.webp",
+    "new": "img/_feed/ae4f55c240b7_new.webp"
+   }
+  },
+  {
+   "id": "f6e8e899dac4",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-30T08:47:34-08:00",
+   "prev_ts": "2026-12-26T10:10:54-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 136,
+   "new": 137,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "bb29a44f01fa",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-30T08:47:34-08:00",
+   "prev_ts": "2026-12-26T10:10:54-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 402155,
+   "new": 421081,
+   "delta": 18926,
+   "pct": 4.71,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "0d7c98f719cf",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-30T08:47:34-08:00",
+   "prev_ts": "2026-12-26T10:10:54-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "True Demon Combat Uniform",
+   "new": "All Creation Combat Uniform",
+   "old_power": 5772,
+   "new_power": 6430,
+   "crops": {
+    "old": "img/_feed/0d7c98f719cf_old.webp",
+    "new": "img/_feed/0d7c98f719cf_new.webp"
+   }
+  },
+  {
+   "id": "ad12a2d037e6",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-30T08:47:34-08:00",
+   "prev_ts": "2026-12-26T10:10:54-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "item": "Heavenly Thunder Hand Polearm",
+   "old": 7,
+   "new": 8,
+   "crops": {
+    "old": "img/_feed/ad12a2d037e6_old.webp",
+    "new": "img/_feed/ad12a2d037e6_new.webp"
+   }
+  },
+  {
+   "id": "9f756193da45",
+   "player": "LEPRECHAUN",
+   "slug": "leprechaun",
+   "ts": "2026-12-30T08:47:34-08:00",
+   "prev_ts": "2026-12-26T10:10:54-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "boots",
+   "old": "True Demon Combat Boots",
+   "new": "All Creation Combat Boots",
+   "old_power": 3606,
+   "new_power": 5095,
+   "crops": {
+    "old": "img/_feed/9f756193da45_old.webp",
+    "new": "img/_feed/9f756193da45_new.webp"
+   }
+  },
+  {
+   "id": "088af534ef3c",
+   "player": "BDL CREEPY",
+   "slug": "meukuzinho",
+   "ts": "2026-12-30T08:47:00-08:00",
+   "prev_ts": "2026-12-26T10:09:48-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 141,
+   "new": 142,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "ebf587814d54",
+   "player": "BDL CREEPY",
+   "slug": "meukuzinho",
+   "ts": "2026-12-30T08:47:00-08:00",
+   "prev_ts": "2026-12-26T10:09:48-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 404657,
+   "new": 421840,
+   "delta": 17183,
+   "pct": 4.25,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "27b63323d840",
+   "player": "BDL CREEPY",
+   "slug": "meukuzinho",
+   "ts": "2026-12-30T08:47:00-08:00",
+   "prev_ts": "2026-12-26T10:09:48-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Spirit Suppression Martial Uniform Bottom",
+   "new": "Heavenly Connection Martial Uniform Bottom",
+   "old_power": 5355,
+   "new_power": 6481,
+   "crops": {
+    "old": "img/_feed/27b63323d840_old.webp",
+    "new": "img/_feed/27b63323d840_new.webp"
+   }
+  },
+  {
+   "id": "3d0bc12a75ee",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-30T08:46:31-08:00",
+   "prev_ts": "2026-12-26T10:10:20-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 137,
+   "new": 140,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "e3b9d0d38449",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-30T08:46:31-08:00",
+   "prev_ts": "2026-12-26T10:10:20-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 391228,
+   "new": 422955,
+   "delta": 31727,
+   "pct": 8.11,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "767080b1bca3",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-30T08:46:31-08:00",
+   "prev_ts": "2026-12-26T10:10:20-08:00",
+   "type": "class",
+   "confidence": "high",
+   "old": "Arbalist",
+   "new": "Lancer",
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "ac173f156671",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-30T08:46:31-08:00",
+   "prev_ts": "2026-12-26T10:10:20-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "weapon",
+   "old": "Beyond Spacetime Bow",
+   "new": "Dragon Frenzy Halberd",
+   "old_power": 4195,
+   "new_power": 9023,
+   "crops": {
+    "old": "img/_feed/ac173f156671_old.webp",
+    "new": "img/_feed/ac173f156671_new.webp"
+   }
+  },
+  {
+   "id": "187ef8aa6006",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-30T08:46:31-08:00",
+   "prev_ts": "2026-12-26T10:10:20-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Spirit Suppression Martial Uniform Bottom",
+   "new": "Skytiger Combat Uniform",
+   "old_power": 5269,
+   "new_power": 5807,
+   "crops": {
+    "old": "img/_feed/187ef8aa6006_old.webp",
+    "new": "img/_feed/187ef8aa6006_new.webp"
+   }
+  },
+  {
+   "id": "c600a6d22b71",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-30T08:46:31-08:00",
+   "prev_ts": "2026-12-26T10:10:20-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "old": "Ascending Dragon Quiver",
+   "new": "Skytear Short Polearm",
+   "old_power": 1881,
+   "new_power": 3608,
+   "crops": {
+    "old": "img/_feed/c600a6d22b71_old.webp",
+    "new": "img/_feed/c600a6d22b71_new.webp"
+   }
+  },
+  {
+   "id": "fcc3c0e39820",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-30T08:46:31-08:00",
+   "prev_ts": "2026-12-26T10:10:20-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "gloves",
+   "old": "Spirit Suppression Martial Uniform Gloves",
+   "new": "Skytiger Combat Gloves",
+   "old_power": 3259,
+   "new_power": 3610,
+   "crops": {
+    "old": "img/_feed/fcc3c0e39820_old.webp",
+    "new": "img/_feed/fcc3c0e39820_new.webp"
+   }
+  },
+  {
+   "id": "0de13b9d190a",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-30T08:46:31-08:00",
+   "prev_ts": "2026-12-26T10:10:20-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "top",
+   "old": "Murder Martial Uniform Top",
+   "new": "All Creation Combat Uniform",
+   "old_power": 3762,
+   "new_power": 6822,
+   "crops": {
+    "old": "img/_feed/0de13b9d190a_old.webp",
+    "new": "img/_feed/0de13b9d190a_new.webp"
+   }
+  },
+  {
+   "id": "326fd020dade",
+   "player": "GlaiveRiftz",
+   "slug": "glaiveriftz",
+   "ts": "2026-12-30T08:46:31-08:00",
+   "prev_ts": "2026-12-26T10:10:20-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "boots",
+   "old": "Spirit Suppression Martial Uniform Shoes",
+   "new": "All Creation Combat Boots",
+   "old_power": 3526,
+   "new_power": 4548,
+   "crops": {
+    "old": "img/_feed/326fd020dade_old.webp",
+    "new": "img/_feed/326fd020dade_new.webp"
+   }
+  },
+  {
+   "id": "c0e4187239e3",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 143,
+   "new": 146,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "6b2110c46775",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 375223,
+   "new": 414633,
+   "delta": 39410,
+   "pct": 10.5,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "693ad836bf58",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "class",
+   "confidence": "high",
+   "old": "Arbalist",
+   "new": "Lancer",
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "f175a542a5ed",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "weapon",
+   "old": "Beyond Spacetime Bow",
+   "new": "Dragon Frenzy Halberd",
+   "old_power": 4241,
+   "new_power": 9058,
+   "crops": {
+    "old": "img/_feed/f175a542a5ed_old.webp",
+    "new": "img/_feed/f175a542a5ed_new.webp"
+   }
+  },
+  {
+   "id": "87918625d9fd",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Spirit Suppression Martial Uniform Bottom",
+   "new": "True Demon Combat Uniform",
+   "old_power": 5343,
+   "new_power": 5829,
+   "crops": {
+    "old": "img/_feed/87918625d9fd_old.webp",
+    "new": "img/_feed/87918625d9fd_new.webp"
+   }
+  },
+  {
+   "id": "7fea96c9b867",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "old": "Ascending Dragon Quiver",
+   "new": "Dragon Fang Short Polearm",
+   "old_power": 1904,
+   "new_power": 4435,
+   "crops": {
+    "old": "img/_feed/7fea96c9b867_old.webp",
+    "new": "img/_feed/7fea96c9b867_new.webp"
+   }
+  },
+  {
+   "id": "60c2b504fff9",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "gloves",
+   "old": "Spirit Suppression Martial Uniform Gloves",
+   "new": "All Creation Combat Gloves",
+   "old_power": 3303,
+   "new_power": 4147,
+   "crops": {
+    "old": "img/_feed/60c2b504fff9_old.webp",
+    "new": "img/_feed/60c2b504fff9_new.webp"
+   }
+  },
+  {
+   "id": "cf5b6e2bfaf2",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "top",
+   "old": "Spirit Suppression Martial Uniform Top",
+   "new": "All Creation Combat Uniform",
+   "old_power": 4854,
+   "new_power": 6747,
+   "crops": {
+    "old": "img/_feed/cf5b6e2bfaf2_old.webp",
+    "new": "img/_feed/cf5b6e2bfaf2_new.webp"
+   }
+  },
+  {
+   "id": "c90bd7819ecd",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "boots",
+   "old": "Spirit Suppression Martial Uniform Shoes",
+   "new": "All Creation Combat Boots",
+   "old_power": 3560,
+   "new_power": 4585,
+   "crops": {
+    "old": "img/_feed/c90bd7819ecd_old.webp",
+    "new": "img/_feed/c90bd7819ecd_new.webp"
+   }
+  },
+  {
+   "id": "ef0d66ba1a88",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "bracelet",
+   "item": "Spacetime Bracelet",
+   "old": 7,
+   "new": 8,
+   "crops": {
+    "old": "img/_feed/ef0d66ba1a88_old.webp",
+    "new": "img/_feed/ef0d66ba1a88_new.webp"
+   }
+  },
+  {
+   "id": "e2030786f4ff",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "stats",
+   "confidence": "high",
+   "slot": "ring",
+   "item": "Heavenly Connection Ring",
+   "old": {
+    "Bash DMG Reduction": "4.8%",
+    "Skill DMG Reduction": "0.7%",
+    "Debilitation Success Boost": "1.5%",
+    "Knockdown Success Boost": "4.5%"
+   },
+   "new": {
+    "CRIT DMG Reduction": "1.2%",
+    "Bash ATK DMG Boost": "2.4%",
+    "Boss ATK DMG Boost": "0.6%"
+   },
+   "crops": {
+    "old": "img/_feed/e2030786f4ff_old.webp",
+    "new": "img/_feed/e2030786f4ff_new.webp"
+   }
+  },
+  {
+   "id": "5ac0390fcce8",
+   "player": "BDL RATBU",
+   "slug": "kuys",
+   "ts": "2026-12-30T08:46:00-08:00",
+   "prev_ts": "2026-12-25T09:10:41-08:00",
+   "type": "enhance",
+   "confidence": "high",
+   "slot": "charm",
+   "item": "Heavenly Thunder Charm",
+   "old": 6,
+   "new": 7,
+   "crops": {
+    "old": "img/_feed/5ac0390fcce8_old.webp",
+    "new": "img/_feed/5ac0390fcce8_new.webp"
+   }
+  },
+  {
+   "id": "811fe2b5d780",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-30T08:45:28-08:00",
+   "prev_ts": "2026-12-26T10:08:44-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 141,
+   "new": 144,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "cf02a78094a6",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-30T08:45:28-08:00",
+   "prev_ts": "2026-12-26T10:08:44-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 415020,
+   "new": 373934,
+   "delta": -41086,
+   "pct": -9.9,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "7a9911fda509",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-30T08:45:28-08:00",
+   "prev_ts": "2026-12-26T10:08:44-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Spirit Suppression Martial Uniform Bottom",
+   "new": "Heavenly Connection Martial Uniform Bottom",
+   "old_power": 5728,
+   "new_power": 6362,
+   "crops": {
+    "old": "img/_feed/7a9911fda509_old.webp",
+    "new": "img/_feed/7a9911fda509_new.webp"
+   }
+  },
+  {
+   "id": "0b8faf0da063",
+   "player": "Disord3r",
+   "slug": "disord3r",
+   "ts": "2026-12-30T08:45:28-08:00",
+   "prev_ts": "2026-12-26T10:08:44-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "gloves",
+   "old": "Spirit Suppression Martial Uniform Gloves",
+   "new": "Heavenly Connection Martial Uniform Gloves",
+   "old_power": 3584,
+   "new_power": 4109,
+   "crops": {
+    "old": "img/_feed/0b8faf0da063_old.webp",
+    "new": "img/_feed/0b8faf0da063_new.webp"
+   }
+  },
+  {
+   "id": "062617530890",
+   "player": "Slush",
+   "slug": "slush",
+   "ts": "2026-12-30T08:44:57-08:00",
+   "prev_ts": "2026-12-26T10:09:16-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 143,
+   "new": 145,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "0c04dd78ca84",
+   "player": "Slush",
+   "slug": "slush",
+   "ts": "2026-12-30T08:44:57-08:00",
+   "prev_ts": "2026-12-26T10:09:16-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 401203,
+   "new": 411080,
+   "delta": 9877,
+   "pct": 2.46,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "6e212396348e",
+   "player": "Slush",
+   "slug": "slush",
+   "ts": "2026-12-30T08:44:57-08:00",
+   "prev_ts": "2026-12-26T10:09:16-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "necklace",
+   "old": "Spacetime Necklace",
+   "new": "Heavenly Connection Necklace",
+   "old_power": 4857,
+   "new_power": 5651,
+   "crops": {
+    "old": "img/_feed/6e212396348e_old.webp",
+    "new": "img/_feed/6e212396348e_new.webp"
+   }
+  },
+  {
+   "id": "99d51366a312",
+   "player": "白莲教总会长",
+   "slug": "28383283",
+   "ts": "2026-12-30T08:44:29-08:00",
+   "prev_ts": "2026-12-26T10:07:04-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 146,
+   "new": 148,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "e84df922f235",
+   "player": "白莲教总会长",
+   "slug": "28383283",
+   "ts": "2026-12-30T08:44:29-08:00",
+   "prev_ts": "2026-12-26T10:07:04-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 484778,
+   "new": 449258,
+   "delta": -35520,
+   "pct": -7.33,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "a2080b31cb7c",
+   "player": "Lord Gera",
+   "slug": "lord-gera",
+   "ts": "2026-12-30T08:43:25-08:00",
+   "prev_ts": "2026-12-26T10:08:11-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 144,
+   "new": 147,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "4d19ba54286e",
+   "player": "Lord Gera",
+   "slug": "lord-gera",
+   "ts": "2026-12-30T08:43:25-08:00",
+   "prev_ts": "2026-12-26T10:08:11-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 439191,
+   "new": 456692,
+   "delta": 17501,
+   "pct": 3.98,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "59ed752b4676",
+   "player": "Lord Gera",
+   "slug": "lord-gera",
+   "ts": "2026-12-30T08:43:25-08:00",
+   "prev_ts": "2026-12-26T10:08:11-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "gloves",
+   "old": "Spirit Suppression Martial Uniform Gloves",
+   "new": "Heavenly Connection Martial Uniform Gloves",
+   "old_power": 3586,
+   "new_power": 4037,
+   "crops": {
+    "old": "img/_feed/59ed752b4676_old.webp",
+    "new": "img/_feed/59ed752b4676_new.webp"
+   }
+  },
+  {
+   "id": "9be05bd0cd9d",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-30T08:42:53-08:00",
+   "prev_ts": "2026-12-26T10:06:33-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 146,
+   "new": 150,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "d8657d4b7bca",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-30T08:42:53-08:00",
+   "prev_ts": "2026-12-26T10:06:33-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 480052,
+   "new": 511979,
+   "delta": 31927,
+   "pct": 6.65,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "abc75998cf0b",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-30T08:42:53-08:00",
+   "prev_ts": "2026-12-26T10:06:33-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "bottoms",
+   "old": "Advancing Desire Uniform",
+   "new": "All Creation Outfit",
+   "old_power": 5307,
+   "new_power": 6365,
+   "crops": {
+    "old": "img/_feed/abc75998cf0b_old.webp",
+    "new": "img/_feed/abc75998cf0b_new.webp"
+   }
+  },
+  {
+   "id": "d494914ebd01",
+   "player": "Anom",
+   "slug": "anom",
+   "ts": "2026-12-30T08:42:53-08:00",
+   "prev_ts": "2026-12-26T10:06:33-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "secondary_weapon",
+   "old": "Taiji Dragon Wing Fan",
+   "new": "Heavenly Wood Dragon Fan",
+   "old_power": 1949,
+   "new_power": 2705,
+   "crops": {
+    "old": "img/_feed/d494914ebd01_old.webp",
+    "new": "img/_feed/d494914ebd01_new.webp"
+   }
+  },
+  {
+   "id": "1a25e2ece4e4",
+   "player": "SHEIKZADATV",
+   "slug": "sheikzadatv",
+   "ts": "2026-12-30T08:42:23-08:00",
+   "prev_ts": "2026-12-26T10:06:01-08:00",
+   "type": "level",
+   "confidence": "high",
+   "old": 147,
+   "new": 150,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "4f69eb600bad",
+   "player": "SHEIKZADATV",
+   "slug": "sheikzadatv",
+   "ts": "2026-12-30T08:42:23-08:00",
+   "prev_ts": "2026-12-26T10:06:01-08:00",
+   "type": "power",
+   "confidence": "high",
+   "old": 473952,
+   "new": 510367,
+   "delta": 36415,
+   "pct": 7.68,
+   "crops": {
+    "old": null,
+    "new": null
+   }
+  },
+  {
+   "id": "4487372549d1",
+   "player": "SHEIKZADATV",
+   "slug": "sheikzadatv",
+   "ts": "2026-12-30T08:42:23-08:00",
+   "prev_ts": "2026-12-26T10:06:01-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "top",
+   "old": "Divine Soul Top",
+   "new": "Awakened Azure Spirit Top",
+   "old_power": 5231,
+   "new_power": 6745,
+   "crops": {
+    "old": "img/_feed/4487372549d1_old.webp",
+    "new": "img/_feed/4487372549d1_new.webp"
+   }
+  },
+  {
+   "id": "c8f66009c916",
+   "player": "SHEIKZADATV",
+   "slug": "sheikzadatv",
+   "ts": "2026-12-30T08:42:23-08:00",
+   "prev_ts": "2026-12-26T10:06:01-08:00",
+   "type": "item_swap",
+   "confidence": "high",
+   "slot": "ring",
+   "old": "Chakravarti Ring",
+   "new": "Heavenly Connection Ring",
+   "old_power": 4597,
+   "new_power": 5669,
+   "crops": {
+    "old": "img/_feed/c8f66009c916_old.webp",
+    "new": "img/_feed/c8f66009c916_new.webp"
+   }
+  },
   {
    "id": "0bd35c222ad4",
    "player": "NoxSky",

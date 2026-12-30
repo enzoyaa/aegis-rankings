@@ -5,10 +5,17 @@
   "NightKingBDL"
  ],
  "is_me": false,
- "best_power": 305518,
- "best_power_at": "2026-12-21T23:36:12-08:00",
+ "best_power": 314838,
+ "best_power_at": "2026-12-30T08:51:16-08:00",
  "main_class": "Darkist",
- "class_switch": null,
+ "class_switch": [
+  {
+   "scan": "2026-12-30",
+   "scanned_at": "2026-12-30T08:41:43-08:00",
+   "from": "Darkist",
+   "to": "Taoist"
+  }
+ ],
  "possible_leveling_alt": false,
  "gear_anomaly": {
   "flag": false,
@@ -18,81 +25,85 @@
   {
    "class": "Darkist",
    "scan_id": "2026-12-12"
+  },
+  {
+   "class": "Taoist",
+   "scan_id": "2026-12-30_0841"
   }
  ],
  "images": {
   "character": {
    "path": "img/nightkingbdl/character.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/nightkingbdl/equip.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/nightkingbdl/equip_set2.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/nightkingbdl/train.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/nightkingbdl/items/armor_top-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_top-right": {
     "path": "img/nightkingbdl/items/armor_top-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_mid-left": {
     "path": "img/nightkingbdl/items/armor_mid-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_mid-right": {
     "path": "img/nightkingbdl/items/armor_mid-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_bottom-left": {
     "path": "img/nightkingbdl/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_bottom-right": {
     "path": "img/nightkingbdl/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_top-left": {
     "path": "img/nightkingbdl/items/accessories_top-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_top-right": {
     "path": "img/nightkingbdl/items/accessories_top-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_mid-left": {
     "path": "img/nightkingbdl/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_mid-right": {
     "path": "img/nightkingbdl/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_bottom-left": {
     "path": "img/nightkingbdl/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_bottom-right": {
     "path": "img/nightkingbdl/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    }
   }
  },
@@ -3030,706 +3041,6 @@
    "list_power": 337039,
    "profile_power": 305518,
    "power": 305518,
-   "items": [
-    {
-     "slot": "weapon",
-     "name": "Divine Blood Spectral Spirit Torch",
-     "enhance": 7,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 6151,
-     "power_base": 3085,
-     "power_bonus": 3066,
-     "item_type": "Darkist Weapon",
-     "base_stats": {
-      "Spell ATK": "1,301",
-      "Accuracy": "302",
-      "Skill ATK DMG Boost": "67.2%",
-      "Skill DMG Reduction": "67.2%"
-     },
-     "base_stats_num": {
-      "Spell ATK": 1301,
-      "Accuracy": 302,
-      "Skill ATK DMG Boost": 67.2,
-      "Skill DMG Reduction": 67.2
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "1.6%",
-      "PvP DMG Reduction": "0.6%",
-      "All ATK DMG Boost": "0.9%",
-      "Skill ATK DMG Boost": "0.5%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 1.6,
-      "PvP DMG Reduction": 0.6,
-      "All ATK DMG Boost": 0.9,
-      "Skill ATK DMG Boost": 0.5
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "C",
-      "PvP DMG Reduction": "B",
-      "All ATK DMG Boost": "A",
-      "Skill ATK DMG Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 250,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/nightkingbdl_item_armor_top-left.png"
-    },
-    {
-     "slot": "bottoms",
-     "name": "Soulscatter Spirit Outfit Bottoms",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 5319,
-     "power_base": 2774,
-     "power_bonus": 2545,
-     "item_type": "Darkist Bottoms",
-     "base_stats": {
-      "PHYS DEF": "270",
-      "PvP ATK DMG Boost": "18.7%",
-      "EVA": "239",
-      "HP": "12,648"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 270,
-      "PvP ATK DMG Boost": 18.7,
-      "EVA": 239,
-      "HP": 12648
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "1.6%",
-      "Boss DMG Reduction": "0.6%",
-      "Debilitation RES Boost": "2.2%",
-      "Hunting EXP Boost": "3.45%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 1.6,
-      "Boss DMG Reduction": 0.6,
-      "Debilitation RES Boost": 2.2,
-      "Hunting EXP Boost": 3.45
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "C",
-      "Boss DMG Reduction": "C",
-      "Debilitation RES Boost": "B",
-      "Hunting EXP Boost": "S"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 2,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 254,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.17
-     },
-     "crop": "items/nightkingbdl_item_armor_top-right.png"
-    },
-    {
-     "slot": "secondary_weapon",
-     "name": "Dragonslay Forbidden Tome",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 1947,
-     "power_base": 986,
-     "power_bonus": 961,
-     "item_type": "Darkist Secondary Weapon",
-     "base_stats": {
-      "Spell ATK": "427",
-      "Basic ATK DMG Boost": "34.6%",
-      "Accuracy": "127"
-     },
-     "base_stats_num": {
-      "Spell ATK": 427,
-      "Basic ATK DMG Boost": 34.6,
-      "Accuracy": 127
-     },
-     "additional": {
-      "Boss ATK DMG Boost": "0.6%",
-      "Debilitation Success Boost": "1.5%",
-      "Knockdown Success Boost": "1.5%"
-     },
-     "additional_num": {
-      "Boss ATK DMG Boost": 0.6,
-      "Debilitation Success Boost": 1.5,
-      "Knockdown Success Boost": 1.5
-     },
-     "additional_rarity": {
-      "Boss ATK DMG Boost": "C",
-      "Debilitation Success Boost": "C",
-      "Knockdown Success Boost": "C"
-     },
-     "primal_force_header": true,
-     "more_below": false,
-     "power_conf": 0.82,
-     "idx": 3,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/nightkingbdl_item_armor_mid-left.png"
-    },
-    {
-     "slot": "gloves",
-     "name": "Soulscatter Spirit Outfit Gloves",
-     "enhance": 8,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 3601,
-     "power_base": 1715,
-     "power_bonus": 1886,
-     "item_type": "Darkist Gloves",
-     "base_stats": {
-      "Accuracy": "258",
-      "Monster ATK DMG Boost": "75.3%",
-      "PvP ATK DMG Boost": "20.2%",
-      "HP": "6,820"
-     },
-     "base_stats_num": {
-      "Accuracy": 258,
-      "Monster ATK DMG Boost": 75.3,
-      "PvP ATK DMG Boost": 20.2,
-      "HP": 6820
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "4.8%",
-      "BOSS ATK DMG Boost": "0.9%",
-      "Skill DMG Reduction": "0.5%",
-      "Lucky Drop Chance Boost": "0.75%",
-      "Stun Success Boost": "2.2%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 4.8,
-      "BOSS ATK DMG Boost": 0.9,
-      "Skill DMG Reduction": 0.5,
-      "Lucky Drop Chance Boost": 0.75,
-      "Stun Success Boost": 2.2
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "A",
-      "BOSS ATK DMG Boost": "B",
-      "Skill DMG Reduction": "C",
-      "Lucky Drop Chance Boost": "B",
-      "Stun Success Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.84,
-     "idx": 4,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/nightkingbdl_item_armor_mid-right.png"
-    },
-    {
-     "slot": "top",
-     "name": "Skyearth Sage Outfit TOP",
-     "enhance": 5,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 6238,
-     "power_base": 3794,
-     "power_bonus": 2444,
-     "item_type": "Darkist Top",
-     "base_stats": {
-      "PHYS DEF": "576",
-      "Spell DEF": "576",
-      "Monster DMG Reduction": "74.8%",
-      "CRIT ATK DMG Boost": "92.5%",
-      "CRIT DMG Reduction": "92.5%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 576,
-      "Spell DEF": 576,
-      "Monster DMG Reduction": 74.8,
-      "CRIT ATK DMG Boost": 92.5,
-      "CRIT DMG Reduction": 92.5
-     },
-     "additional": {
-      "CRIT EVA": "28",
-      "Boss ATK DMG Boost": "0.6%",
-      "Debilitation Success Boost": "10.4%",
-      "Silence RES Boost": "2.2%",
-      "Bash ATK DMG Boost": "2.4%"
-     },
-     "additional_num": {
-      "CRIT EVA": 28,
-      "Boss ATK DMG Boost": 0.6,
-      "Debilitation Success Boost": 10.4,
-      "Silence RES Boost": 2.2,
-      "Bash ATK DMG Boost": 2.4
-     },
-     "additional_rarity": {
-      "CRIT EVA": "S",
-      "Boss ATK DMG Boost": "C",
-      "Debilitation Success Boost": "S",
-      "Silence RES Boost": "B",
-      "Bash ATK DMG Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 246,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/nightkingbdl_item_armor_bottom-left.png"
-    },
-    {
-     "slot": "boots",
-     "name": "Skyearth Sage Outfit Boots",
-     "enhance": 7,
-     "grade": "Legendary",
-     "bound": null,
-     "tier": null,
-     "power": 4882,
-     "power_base": 2535,
-     "power_bonus": 2347,
-     "item_type": "Darkist Boots",
-     "base_stats": {
-      "PHYS DEF": "347",
-      "EVA": "302",
-      "All ATK DMG Boost": "20.5%",
-      "All DMG Reduction": "20.5%",
-      "HP": "7,867"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 347,
-      "EVA": 302,
-      "All ATK DMG Boost": 20.5,
-      "All DMG Reduction": 20.5,
-      "HP": 7867
-     },
-     "additional": {
-      "CRIT": "12",
-      "Boss ATK DMG Boost": "0.6%",
-      "Skill DMG Reduction": "3.5%",
-      "Basic ATK DMG Boost": "0.4%",
-      "Drop Chance Boost": "0.5%"
-     },
-     "additional_num": {
-      "CRIT": 12,
-      "Boss ATK DMG Boost": 0.6,
-      "Skill DMG Reduction": 3.5,
-      "Basic ATK DMG Boost": 0.4,
-      "Drop Chance Boost": 0.5
-     },
-     "additional_rarity": {
-      "CRIT": "A",
-      "Boss ATK DMG Boost": "C",
-      "Skill DMG Reduction": "S",
-      "Basic ATK DMG Boost": "B",
-      "Drop Chance Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 6,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 249,
-      "settled": true,
-      "reread": true,
-      "waited_s": 0.16
-     },
-     "crop": "items/nightkingbdl_item_armor_bottom-right.png"
-    },
-    {
-     "slot": "necklace",
-     "name": "Heavenly Connection Necklace",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 5814,
-     "power_base": 3196,
-     "power_bonus": 2618,
-     "item_type": "Common Necklace",
-     "base_stats": {
-      "PHYS ATK": "599",
-      "CRIT": "515",
-      "Boss DMG Reduction": "81.8%",
-      "CRIT EVA": "515",
-      "MP": "2,149"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 599,
-      "CRIT": 515,
-      "Boss DMG Reduction": 81.8,
-      "CRIT EVA": 515,
-      "MP": 2149
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "4.8%",
-      "All DMG Reduction": "0.4%",
-      "Drop Chance Boost": "0.5%",
-      "Basic ATK DMG Boost": "0.3%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 4.8,
-      "All DMG Reduction": 0.4,
-      "Drop Chance Boost": 0.5,
-      "Basic ATK DMG Boost": 0.3
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "A",
-      "All DMG Reduction": "B",
-      "Drop Chance Boost": "C",
-      "Basic ATK DMG Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 246,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/nightkingbdl_item_accessories_top-left.png"
-    },
-    {
-     "slot": "earrings",
-     "name": "Spacetime Earrings",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": "IV",
-     "power": 2096,
-     "power_base": 1058,
-     "power_bonus": 1038,
-     "item_type": "Common Earrings",
-     "base_stats": {
-      "PHYS DEF": "220",
-      "Spell DEF": "220",
-      "Basic DMG Reduction": "34.6%",
-      "Monster DMG Reduction": "36.7%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 220,
-      "Spell DEF": 220,
-      "Basic DMG Reduction": 34.6,
-      "Monster DMG Reduction": 36.7
-     },
-     "additional": {
-      "CRIT DMG Reduction": "1.2%",
-      "PvP ATK DMG Boost": "2.8%",
-      "Boss DMG Reduction": "0.9%",
-      "All ATK DMG Boost": "0.4%",
-      "All DMG Reduction": "0.3%"
-     },
-     "additional_num": {
-      "CRIT DMG Reduction": 1.2,
-      "PvP ATK DMG Boost": 2.8,
-      "Boss DMG Reduction": 0.9,
-      "All ATK DMG Boost": 0.4,
-      "All DMG Reduction": 0.3
-     },
-     "additional_rarity": {
-      "CRIT DMG Reduction": "C",
-      "PvP ATK DMG Boost": "S",
-      "Boss DMG Reduction": "B",
-      "All ATK DMG Boost": "B",
-      "All DMG Reduction": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 2,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/nightkingbdl_item_accessories_top-right.png"
-    },
-    {
-     "slot": "bracelet",
-     "name": "Spacetime Bracelet",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 5828,
-     "power_base": 3026,
-     "power_bonus": 2802,
-     "item_type": "Common Bracelet",
-     "base_stats": {
-      "Spell ATK": "536",
-      "Spell DEF": "542",
-      "Bash ATK DMG Boost": "86.1%",
-      "MP": "1,840"
-     },
-     "base_stats_num": {
-      "Spell ATK": 536,
-      "Spell DEF": 542,
-      "Bash ATK DMG Boost": 86.1,
-      "MP": 1840
-     },
-     "additional": {
-      "CRIT DMG Reduction": "1.2%",
-      "Skill DMG Reduction": "3.5%",
-      "All DMG Reduction": "0.3%",
-      "Silence RES Boost": "1.5%",
-      "Basic ATK DMG Boost": "0.9%"
-     },
-     "additional_num": {
-      "CRIT DMG Reduction": 1.2,
-      "Skill DMG Reduction": 3.5,
-      "All DMG Reduction": 0.3,
-      "Silence RES Boost": 1.5,
-      "Basic ATK DMG Boost": 0.9
-     },
-     "additional_rarity": {
-      "CRIT DMG Reduction": "C",
-      "Skill DMG Reduction": "S",
-      "All DMG Reduction": "C",
-      "Silence RES Boost": "C",
-      "Basic ATK DMG Boost": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "grade_source": "title_color",
-     "idx": 3,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.17
-     },
-     "crop": "items/nightkingbdl_item_accessories_mid-left.png"
-    },
-    {
-     "slot": "medallion",
-     "name": "Flying Tiger Medallion",
-     "enhance": 6,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 1445,
-     "power_base": 700,
-     "power_bonus": 745,
-     "item_type": "Common Medallion",
-     "base_stats": {
-      "Monster ATK DMG Boost": "37.5%",
-      "CRIT EVA": "245",
-      "Monster Accuracy Boost": "74",
-      "CRIT ATK DMG Boost": "45.6%"
-     },
-     "base_stats_num": {
-      "Monster ATK DMG Boost": 37.5,
-      "CRIT EVA": 245,
-      "Monster Accuracy Boost": 74,
-      "CRIT ATK DMG Boost": 45.6
-     },
-     "additional": {
-      "Boss DMG Reduction": "0.9%",
-      "Skill DMG Reduction": "1.5%",
-      "Stun RES Boost": "2.2%",
-      "Silence RES Boost": "1.5%",
-      "Skill ATK DMG Boost": "0.5%"
-     },
-     "additional_num": {
-      "Boss DMG Reduction": 0.9,
-      "Skill DMG Reduction": 1.5,
-      "Stun RES Boost": 2.2,
-      "Silence RES Boost": 1.5,
-      "Skill ATK DMG Boost": 0.5
-     },
-     "additional_rarity": {
-      "Boss DMG Reduction": "B",
-      "Skill DMG Reduction": "A",
-      "Stun RES Boost": "B",
-      "Silence RES Boost": "C",
-      "Skill ATK DMG Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.72,
-     "idx": 4,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": true,
-      "waited_s": 0.16
-     },
-     "crop": "items/nightkingbdl_item_accessories_mid-right.png"
-    },
-    {
-     "slot": "ring",
-     "name": "Heavenly Connection Ring",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 5280,
-     "power_base": 2958,
-     "power_bonus": 2322,
-     "item_type": "Common Ring",
-     "base_stats": {
-      "PHYS ATK": "599",
-      "Spell ATK": "599",
-      "Boss ATK DMG Boost": "81.8%",
-      "All ATK DMG Boost": "18.9%",
-      "All DMG Reduction": "18.9%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 599,
-      "Spell ATK": 599,
-      "Boss ATK DMG Boost": 81.8,
-      "All ATK DMG Boost": 18.9,
-      "All DMG Reduction": 18.9
-     },
-     "additional": {
-      "CRIT EVA": "12",
-      "Boss DMG Reduction": "0.9%",
-      "All ATK DMG Boost": "2.1%",
-      "All DMG Reduction": "0.4%",
-      "Lucky Drop Chance Boost": "0.75%"
-     },
-     "additional_num": {
-      "CRIT EVA": 12,
-      "Boss DMG Reduction": 0.9,
-      "All ATK DMG Boost": 2.1,
-      "All DMG Reduction": 0.4,
-      "Lucky Drop Chance Boost": 0.75
-     },
-     "additional_rarity": {
-      "CRIT EVA": "A",
-      "Boss DMG Reduction": "B",
-      "All ATK DMG Boost": "S",
-      "All DMG Reduction": "B",
-      "Lucky Drop Chance Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 246,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.17
-     },
-     "crop": "items/nightkingbdl_item_accessories_bottom-left.png"
-    },
-    {
-     "slot": "charm",
-     "name": "Primal Charm",
-     "enhance": 7,
-     "grade": "Primal",
-     "bound": null,
-     "tier": null,
-     "power": 1434,
-     "power_base": 700,
-     "power_bonus": 734,
-     "item_type": "Common Charm",
-     "base_stats": {
-      "Monster DMG Reduction": "40.7%",
-      "CRIT": "266",
-      "Bash ATK DMG Boost": "49.5%"
-     },
-     "base_stats_num": {
-      "Monster DMG Reduction": 40.7,
-      "CRIT": 266,
-      "Bash ATK DMG Boost": 49.5
-     },
-     "additional": {
-      "BOSS ATK DMG Boost": "0.9%",
-      "Stun Success Boost": "1.5%",
-      "Stun RES Boost": "1.5%",
-      "Debilitation Success Boost": "4.5%",
-      "Debilitation RES Boost": "2.2%"
-     },
-     "additional_num": {
-      "BOSS ATK DMG Boost": 0.9,
-      "Stun Success Boost": 1.5,
-      "Stun RES Boost": 1.5,
-      "Debilitation Success Boost": 4.5,
-      "Debilitation RES Boost": 2.2
-     },
-     "additional_rarity": {
-      "BOSS ATK DMG Boost": "B",
-      "Stun Success Boost": "C",
-      "Stun RES Boost": "C",
-      "Debilitation Success Boost": "A",
-      "Debilitation RES Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 6,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/nightkingbdl_item_accessories_bottom-right.png"
-    }
-   ],
    "items_deduped": 0,
    "gear": [
     {
@@ -3815,6 +3126,1000 @@
      "name": "Primal Charm",
      "enhance": 7,
      "power": 1434
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "level": 136,
+   "class": "Taoist",
+   "main_class": "Darkist",
+   "class_switch": [
+    {
+     "scan": "2026-12-30",
+     "scanned_at": "2026-12-30T08:41:43-08:00",
+     "from": "Darkist",
+     "to": "Taoist"
+    }
+   ],
+   "possible_leveling_alt": false,
+   "clan": "BADALHOKAS",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "24",
+    "Power Score": "18",
+    "Codex": "24",
+    "Clan": "2",
+    "Collection Catalog": "27"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 17",
+     "Muscle STR M.": "Tier 12",
+     "Nine Yin M.": "Tier 14",
+     "Nine Yang M.": "Tier 11",
+     "Violet Mist Art": "Tier 5",
+     "Northern Profound Art": "Tier 5",
+     "Toad Stance": "Tier 8"
+    },
+    "solitude": "Tier 272(God Realm Stage 4)",
+    "conquests": {
+     "Tower of Conquest": "Stage 18",
+     "Forge": "Stage 17",
+     "Mine": "Stage 18",
+     "Millennial Tree": "Stage 18",
+     "Training Sanctum": "Stage 18",
+     "Tower of Quintessence": "Stage 18",
+     "Tower of Victory": "Stage 17",
+     "Holy Shrine": "Stage 17",
+     "Portal": "Stage 17",
+     "Sanctuary of Hydra": "Stage 5"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 1"
+    },
+    "potential": {
+     "hunt": "139",
+     "secondary": "117",
+     "pvp": "128"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 3",
+     "Heavenly Worship": "Tier 3",
+     "One Earth": "Tier 3",
+     "United Protection": "Tier 3"
+    },
+    "divine_chart": {
+     "Hwayang": "34",
+     "Haryeon": "32",
+     "Yuwoon": "32",
+     "Gangrim": "32"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(26 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 17,
+     "Muscle STR M.": 12,
+     "Nine Yin M.": 14,
+     "Nine Yang M.": 11,
+     "Violet Mist Art": 5,
+     "Northern Profound Art": 5,
+     "Toad Stance": 8
+    },
+    "solitude": {
+     "tier": 272,
+     "realm": "God Realm",
+     "realm_stage": 4
+    },
+    "conquests": {
+     "Tower of Conquest": 18,
+     "Forge": 17,
+     "Mine": 18,
+     "Millennial Tree": 18,
+     "Training Sanctum": 18,
+     "Tower of Quintessence": 18,
+     "Tower of Victory": 17,
+     "Holy Shrine": 17,
+     "Portal": 17,
+     "Sanctuary of Hydra": 5
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 1
+    },
+    "potential": {
+     "hunt": 139,
+     "secondary": 117,
+     "pvp": 128
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 3,
+     "Heavenly Worship": 3,
+     "One Earth": 3,
+     "United Protection": 3
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 26
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 34,
+     "Haryeon": 32,
+     "Yuwoon": 32,
+     "Gangrim": 32
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.05,
+     "Spirit": 0.13,
+     "Mystical Piece": 0.58,
+     "Magical Soul Orb": 0.14,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 3.95
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 314838,
+   "best_power_at": "2026-12-30T08:51:16-08:00",
+   "last_seen_rank": 18,
+   "last_seen_rank_date": "2026-12-30",
+   "page_power": {
+    "armor": 33552,
+    "accessories": 22189
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-30 08:51",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-30_0841",
+   "scanned_at": "2026-12-30T08:53:45-08:00",
+   "read_at": "2026-12-30T08:51:16-08:00",
+   "list_power": 366022,
+   "profile_power": 314838,
+   "power": 314838,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Harmony Dragon Sword",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 10131,
+     "power_base": 5140,
+     "power_bonus": 4991,
+     "item_type": "Taoist Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,301",
+      "Spell ATK": "1,301",
+      "Accuracy": "302",
+      "Skill ATK DMG Boost": "67.2%",
+      "Skill DMG Reduction": "67.2%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1301,
+      "Spell ATK": 1301,
+      "Accuracy": 302,
+      "Skill ATK DMG Boost": 67.2,
+      "Skill DMG Reduction": 67.2
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "2.4%",
+      "Bash DMG Reduction": "2.4%",
+      "All ATK DMG Boost": "0.9%",
+      "Debilitation RES Boost": "4.5%",
+      "Stun RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 2.4,
+      "Bash DMG Reduction": 2.4,
+      "All ATK DMG Boost": 0.9,
+      "Debilitation RES Boost": 4.5,
+      "Stun RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "B",
+      "Bash DMG Reduction": "B",
+      "All ATK DMG Boost": "A",
+      "Debilitation RES Boost": "A",
+      "Stun RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/nightkingbdl_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "Benevolence Robe",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5359,
+     "power_base": 2774,
+     "power_bonus": 2585,
+     "item_type": "Taoist Bottoms",
+     "base_stats": {
+      "PHYS DEF": "270",
+      "PvP ATK DMG Boost": "18.7%",
+      "EVA": "239",
+      "HP": "12,648"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 270,
+      "PvP ATK DMG Boost": 18.7,
+      "EVA": 239,
+      "HP": 12648
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "2.4%",
+      "PvP DMG Reduction": "0.6%",
+      "Stun RES Boost": "2.2%",
+      "Basic ATK DMG Boost": "0.3%",
+      "Skill DMG Reduction": "3.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 2.4,
+      "PvP DMG Reduction": 0.6,
+      "Stun RES Boost": 2.2,
+      "Basic ATK DMG Boost": 0.3,
+      "Skill DMG Reduction": 3.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "B",
+      "PvP DMG Reduction": "B",
+      "Stun RES Boost": "B",
+      "Basic ATK DMG Boost": "C",
+      "Skill DMG Reduction": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/nightkingbdl_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Tathagata's Fly-Whisk",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 3341,
+     "power_base": 1718,
+     "power_bonus": 1623,
+     "item_type": "Taoist Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "427",
+      "Spell ATK": "427",
+      "Basic ATK DMG Boost": "34.6%",
+      "Monster ATK DMG Boost": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 427,
+      "Spell ATK": 427,
+      "Basic ATK DMG Boost": 34.6,
+      "Monster ATK DMG Boost": 36.7
+     },
+     "additional": {
+      "Boss ATK DMG Boost": "0.6%",
+      "Debilitation Success Boost": "1.5%",
+      "Knockdown Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "Boss ATK DMG Boost": 0.6,
+      "Debilitation Success Boost": 1.5,
+      "Knockdown Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "Boss ATK DMG Boost": "C",
+      "Debilitation Success Boost": "C",
+      "Knockdown Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "grade_source": "title_color",
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/nightkingbdl_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "Benevolence Gloves",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 3601,
+     "power_base": 1715,
+     "power_bonus": 1886,
+     "item_type": "Taoist Gloves",
+     "base_stats": {
+      "Accuracy": "258",
+      "Monster ATK DMG Boost": "75.3%",
+      "PvP ATK DMG Boost": "20.2%",
+      "HP": "6,820"
+     },
+     "base_stats_num": {
+      "Accuracy": 258,
+      "Monster ATK DMG Boost": 75.3,
+      "PvP ATK DMG Boost": 20.2,
+      "HP": 6820
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "4.8%",
+      "BOSS ATK DMG Boost": "0.9%",
+      "Skill DMG Reduction": "0.5%",
+      "Lucky Drop Chance Boost": "0.75%",
+      "Stun Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 4.8,
+      "BOSS ATK DMG Boost": 0.9,
+      "Skill DMG Reduction": 0.5,
+      "Lucky Drop Chance Boost": 0.75,
+      "Stun Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "A",
+      "BOSS ATK DMG Boost": "B",
+      "Skill DMG Reduction": "C",
+      "Lucky Drop Chance Boost": "B",
+      "Stun Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.84,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.17
+     },
+     "crop": "items/nightkingbdl_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "Transcender's Outfit",
+     "enhance": 5,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 6238,
+     "power_base": 3794,
+     "power_bonus": 2444,
+     "item_type": "Taoist Top",
+     "base_stats": {
+      "PHYS DEF": "576",
+      "Spell DEF": "576",
+      "Monster DMG Reduction": "74.8%",
+      "CRIT ATK DMG Boost": "92.5%",
+      "CRIT DMG Reduction": "92.5%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 576,
+      "Spell DEF": 576,
+      "Monster DMG Reduction": 74.8,
+      "CRIT ATK DMG Boost": 92.5,
+      "CRIT DMG Reduction": 92.5
+     },
+     "additional": {
+      "CRIT EVA": "28",
+      "Boss ATK DMG Boost": "0.6%",
+      "Debilitation Success Boost": "10.4%",
+      "Silence RES Boost": "2.2%",
+      "Bash ATK DMG Boost": "2.4%"
+     },
+     "additional_num": {
+      "CRIT EVA": 28,
+      "Boss ATK DMG Boost": 0.6,
+      "Debilitation Success Boost": 10.4,
+      "Silence RES Boost": 2.2,
+      "Bash ATK DMG Boost": 2.4
+     },
+     "additional_rarity": {
+      "CRIT EVA": "S",
+      "Boss ATK DMG Boost": "C",
+      "Debilitation Success Boost": "S",
+      "Silence RES Boost": "B",
+      "Bash ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 245,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/nightkingbdl_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "Transcender's Boots",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4882,
+     "power_base": 2535,
+     "power_bonus": 2347,
+     "item_type": "Taoist Boots",
+     "base_stats": {
+      "PHYS DEF": "347",
+      "EVA": "302",
+      "All ATK DMG Boost": "20.5%",
+      "All DMG Reduction": "20.5%",
+      "HP": "7,867"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 347,
+      "EVA": 302,
+      "All ATK DMG Boost": 20.5,
+      "All DMG Reduction": 20.5,
+      "HP": 7867
+     },
+     "additional": {
+      "CRIT": "12",
+      "Boss ATK DMG Boost": "0.6%",
+      "Skill DMG Reduction": "3.5%",
+      "Basic ATK DMG Boost": "0.4%",
+      "Drop Chance Boost": "0.5%"
+     },
+     "additional_num": {
+      "CRIT": 12,
+      "Boss ATK DMG Boost": 0.6,
+      "Skill DMG Reduction": 3.5,
+      "Basic ATK DMG Boost": 0.4,
+      "Drop Chance Boost": 0.5
+     },
+     "additional_rarity": {
+      "CRIT": "A",
+      "Boss ATK DMG Boost": "C",
+      "Skill DMG Reduction": "S",
+      "Basic ATK DMG Boost": "B",
+      "Drop Chance Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 241,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/nightkingbdl_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5814,
+     "power_base": 3196,
+     "power_bonus": 2618,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "CRIT": "515",
+      "Boss DMG Reduction": "81.8%",
+      "CRIT EVA": "515",
+      "MP": "2,149"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "CRIT": 515,
+      "Boss DMG Reduction": 81.8,
+      "CRIT EVA": 515,
+      "MP": 2149
+     },
+     "additional": {
+      "PvP ATK DMG Boost": "0.6%",
+      "PvP DMG Reduction": "0.4%",
+      "Monster DMG Reduction": "0.7%",
+      "Silence RES Boost": "4.5%",
+      "Basic ATK DMG Boost": "0.3%"
+     },
+     "additional_num": {
+      "PvP ATK DMG Boost": 0.6,
+      "PvP DMG Reduction": 0.4,
+      "Monster DMG Reduction": 0.7,
+      "Silence RES Boost": 4.5,
+      "Basic ATK DMG Boost": 0.3
+     },
+     "additional_rarity": {
+      "PvP ATK DMG Boost": "B",
+      "PvP DMG Reduction": "C",
+      "Monster DMG Reduction": "B",
+      "Silence RES Boost": "A",
+      "Basic ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/nightkingbdl_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 2202,
+     "power_base": 1058,
+     "power_bonus": 1144,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "Stun Success Boost": "1.5%",
+      "Stun RES Boost": "13.5%",
+      "Silence RES Boost": "1.5%",
+      "Hunting EXP Boost": "1.5%",
+      "Basic ATK DMG Boost": "0.4%"
+     },
+     "additional_num": {
+      "Stun Success Boost": 1.5,
+      "Stun RES Boost": 13.5,
+      "Silence RES Boost": 1.5,
+      "Hunting EXP Boost": 1.5,
+      "Basic ATK DMG Boost": 0.4
+     },
+     "additional_rarity": {
+      "Stun Success Boost": "C",
+      "Stun RES Boost": "S",
+      "Silence RES Boost": "C",
+      "Hunting EXP Boost": "A",
+      "Basic ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/nightkingbdl_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 5828,
+     "power_base": 3026,
+     "power_bonus": 2802,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "536",
+      "Spell DEF": "542",
+      "Bash ATK DMG Boost": "86.1%",
+      "MP": "1,840"
+     },
+     "base_stats_num": {
+      "Spell ATK": 536,
+      "Spell DEF": 542,
+      "Bash ATK DMG Boost": 86.1,
+      "MP": 1840
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Skill DMG Reduction": "3.5%",
+      "All DMG Reduction": "0.3%",
+      "Silence RES Boost": "1.5%",
+      "Basic ATK DMG Boost": "0.9%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Skill DMG Reduction": 3.5,
+      "All DMG Reduction": 0.3,
+      "Silence RES Boost": 1.5,
+      "Basic ATK DMG Boost": 0.9
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Skill DMG Reduction": "S",
+      "All DMG Reduction": "C",
+      "Silence RES Boost": "C",
+      "Basic ATK DMG Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/nightkingbdl_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 6,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1445,
+     "power_base": 700,
+     "power_bonus": 745,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "37.5%",
+      "CRIT EVA": "245",
+      "Monster Accuracy Boost": "74",
+      "CRIT ATK DMG Boost": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 37.5,
+      "CRIT EVA": 245,
+      "Monster Accuracy Boost": 74,
+      "CRIT ATK DMG Boost": 45.6
+     },
+     "additional": {
+      "Boss DMG Reduction": "0.9%",
+      "Skill ATK DMG Boost": "0.5%",
+      "Skill DMG Reduction": "1.5%",
+      "Stun RES Boost": "2.2%",
+      "Silence RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "Boss DMG Reduction": 0.9,
+      "Skill ATK DMG Boost": 0.5,
+      "Skill DMG Reduction": 1.5,
+      "Stun RES Boost": 2.2,
+      "Silence RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "Boss DMG Reduction": "B",
+      "Skill ATK DMG Boost": "C",
+      "Skill DMG Reduction": "A",
+      "Stun RES Boost": "B",
+      "Silence RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.72,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.16
+     },
+     "crop": "items/nightkingbdl_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5376,
+     "power_base": 2958,
+     "power_bonus": 2418,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "Spell ATK": "599",
+      "Boss ATK DMG Boost": "81.8%",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "Spell ATK": 599,
+      "Boss ATK DMG Boost": 81.8,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9
+     },
+     "additional": {
+      "CRIT EVA": "12",
+      "All ATK DMG Boost": "2.1%",
+      "All DMG Reduction": "0.4%",
+      "Lucky Drop Chance Boost": "0.75%",
+      "Boss DMG Reduction": "0.9%"
+     },
+     "additional_num": {
+      "CRIT EVA": 12,
+      "All ATK DMG Boost": 2.1,
+      "All DMG Reduction": 0.4,
+      "Lucky Drop Chance Boost": 0.75,
+      "Boss DMG Reduction": 0.9
+     },
+     "additional_rarity": {
+      "CRIT EVA": "A",
+      "All ATK DMG Boost": "S",
+      "All DMG Reduction": "B",
+      "Lucky Drop Chance Boost": "B",
+      "Boss DMG Reduction": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 249,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/nightkingbdl_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Primal Charm",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 1524,
+     "power_base": 700,
+     "power_bonus": 824,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "40.7%",
+      "CRIT": "266",
+      "Bash ATK DMG Boost": "49.5%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 40.7,
+      "CRIT": 266,
+      "Bash ATK DMG Boost": 49.5
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "2.4%",
+      "Bash DMG Reduction": "2.4%",
+      "Stun RES Boost": "10.4%",
+      "Silence Success Boost": "2.2%",
+      "Debilitation Success Boost": "2.2%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 2.4,
+      "Bash DMG Reduction": 2.4,
+      "Stun RES Boost": 10.4,
+      "Silence Success Boost": 2.2,
+      "Debilitation Success Boost": 2.2
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "B",
+      "Bash DMG Reduction": "B",
+      "Stun RES Boost": "S",
+      "Silence Success Boost": "B",
+      "Debilitation Success Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/nightkingbdl_item_accessories_bottom-right.png"
+    }
+   ],
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Harmony Dragon Sword",
+     "enhance": 7,
+     "power": 10131
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Benevolence Robe",
+     "enhance": 7,
+     "power": 5359
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Tathagata's Fly-Whisk",
+     "enhance": 7,
+     "power": 3341
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Benevolence Gloves",
+     "enhance": 8,
+     "power": 3601
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Transcender's Outfit",
+     "enhance": 5,
+     "power": 6238
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Transcender's Boots",
+     "enhance": 7,
+     "power": 4882
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5814
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2202
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5828
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 6,
+     "power": 1445
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5376
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 7,
+     "power": 1524
     }
    ]
   }
@@ -4400,6 +4705,272 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-26_1005",
+   "to_scan": "2026-12-30_0841",
+   "scanned_at": "2026-12-30T08:53:45-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 16,
+     "to": 18,
+     "delta": 2,
+     "better": false
+    },
+    {
+     "stat": "Best power",
+     "from": 305518,
+     "to": 314838,
+     "delta": 9320,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 134,
+     "to": 136,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 337039,
+     "to": 366022,
+     "delta": 28983,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 305518,
+     "to": 314838,
+     "delta": 9320,
+     "better": true
+    },
+    {
+     "stat": "Class",
+     "from": "Darkist",
+     "to": "Taoist",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Clan Position",
+     "from": "Elder",
+     "to": "Clan Member",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Weapon",
+     "from": "Divine Blood Spectral Spirit Torch",
+     "to": "Harmony Dragon Sword",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Bottoms",
+     "from": "Soulscatter Spirit Outfit Bottoms",
+     "to": "Benevolence Robe",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Secondary Weapon",
+     "from": "Dragonslay Forbidden Tome",
+     "to": "Tathagata's Fly-Whisk",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Gloves",
+     "from": "Soulscatter Spirit Outfit Gloves",
+     "to": "Benevolence Gloves",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Top",
+     "from": "Skyearth Sage Outfit TOP",
+     "to": "Transcender's Outfit",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Boots",
+     "from": "Skyearth Sage Outfit Boots",
+     "to": "Transcender's Boots",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Earrings power (Spacetime Earrings)",
+     "from": 2096,
+     "to": 2202,
+     "delta": 106,
+     "better": true
+    },
+    {
+     "stat": "Gear Ring power (Heavenly Connection Ring)",
+     "from": 5280,
+     "to": 5376,
+     "delta": 96,
+     "better": true
+    },
+    {
+     "stat": "Gear Charm power (Primal Charm)",
+     "from": 1434,
+     "to": 1524,
+     "delta": 90,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Forge",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Holy Shrine",
+     "from": 11,
+     "to": 17,
+     "delta": 6,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Millennial Tree",
+     "from": 16,
+     "to": 18,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Mine",
+     "from": 16,
+     "to": 18,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Portal",
+     "from": 12,
+     "to": 17,
+     "delta": 5,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Sanctuary of Hydra",
+     "from": 4,
+     "to": 5,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Conquest",
+     "from": 17,
+     "to": 18,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Quintessence",
+     "from": 17,
+     "to": 18,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Tower of Victory",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Training Sanctum",
+     "from": 16,
+     "to": 18,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 23,
+     "to": 32,
+     "delta": 9,
+     "better": true
+    },
+    {
+     "stat": "Potential: hunt",
+     "from": 123,
+     "to": 139,
+     "delta": 16,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 118,
+     "to": 128,
+     "delta": 10,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 89,
+     "to": 117,
+     "delta": 28,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 3,
+     "to": 4,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 264,
+     "to": 272,
+     "delta": 8,
+     "better": true
+    },
+    {
+     "stat": "Training: Constitution",
+     "from": 16,
+     "to": 17,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Nine Yin M.",
+     "from": 12,
+     "to": 14,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Training: Northern Profound Art",
+     "from": 4,
+     "to": 5,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Toad Stance",
+     "from": 7,
+     "to": 8,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Violet Mist Art",
+     "from": 4,
+     "to": 5,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -4456,6 +5027,40 @@
     "training: Northern Profound Art 2 -> 4 (+2)",
     "training: Toad Stance 6 -> 7 (+1)",
     "training: Violet Mist Art 2 -> 4 (+2)",
+    "Equip changed: Spirit"
+   ]
+  },
+  {
+   "scan": "2026-12-30",
+   "scanned_at": "2026-12-30T08:41:43-08:00",
+   "changes": [
+    "Rank 16 -> 18",
+    "Level 134 -> 136 (+2)",
+    "Power 305,518 -> 314,838 (+9,320)",
+    "Class Darkist -> Taoist",
+    "conquests: Forge 16 -> 17 (+1)",
+    "conquests: Holy Shrine 11 -> 17 (+6)",
+    "conquests: Millennial Tree 16 -> 18 (+2)",
+    "conquests: Mine 16 -> 18 (+2)",
+    "conquests: Portal 12 -> 17 (+5)",
+    "conquests: Sanctuary of Hydra 4 -> 5 (+1)",
+    "conquests: Tower of Conquest 17 -> 18 (+1)",
+    "conquests: Tower of Quintessence 17 -> 18 (+1)",
+    "conquests: Tower of Victory 16 -> 17 (+1)",
+    "conquests: Training Sanctum 16 -> 18 (+2)",
+    "divine_chart: Haryeon 23 -> 32 (+9)",
+    "potential: hunt 123 -> 139 (+16)",
+    "potential: pvp 118 -> 128 (+10)",
+    "potential: secondary 89 -> 117 (+28)",
+    "solitude: realm_stage 3 -> 4 (+1)",
+    "solitude: tier 264 -> 272 (+8)",
+    "training: Constitution 16 -> 17 (+1)",
+    "training: Nine Yin M. 12 -> 14 (+2)",
+    "training: Northern Profound Art 4 -> 5 (+1)",
+    "training: Toad Stance 7 -> 8 (+1)",
+    "training: Violet Mist Art 4 -> 5 (+1)",
+    "Equip changed: Ancient Treasure",
+    "Equip changed: Mystical Piece",
     "Equip changed: Spirit"
    ]
   }

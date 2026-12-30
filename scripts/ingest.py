@@ -466,6 +466,12 @@ def rebuild():
                 # (players read in the later 4:48 PM run carry that run's start, 16:48:39, which is our read_at)
                 if he.get('scanned_at') and any(he.get('scanned_at') in (x.get('scanned_at'), x.get('read_at')) for x in rec['hist'].values()):
                     continue
+                # Dec 30: the scanner history omitted read_at but kept the scan's start time.
+                # Match that start time to the full export entry so the same scan is not added twice.
+                if '_' not in hsid and he.get('scanned_at') and any(
+                        x['scan_id'] in rec['hist'] and hsid == x['scan_id'][:10]
+                        and he.get('scanned_at') == x.get('started_at') for x in scans):
+                    continue
                 # a resumed scan (Dec 15: started 8:20, resumed 8:59) has scanned_at = resume time on the site,
                 # while the scanner history keeps the original start; the profile read_at is the same read
                 if he.get('read_at') and any(he.get('read_at') == x.get('read_at') for x in rec['hist'].values()):

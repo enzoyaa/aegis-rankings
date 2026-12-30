@@ -6,14 +6,23 @@
   "BDL RATBU"
  ],
  "is_me": false,
- "best_power": 375223,
- "best_power_at": "2026-12-25T09:10:41-08:00",
- "main_class": null,
- "class_switch": null,
- "possible_leveling_alt": null,
+ "best_power": 414633,
+ "best_power_at": "2026-12-30T08:46:00-08:00",
+ "main_class": "Lancer",
+ "class_switch": [
+  {
+   "scan": "2026-12-30",
+   "scanned_at": "2026-12-30T08:41:43-08:00",
+   "from": "Arbalist",
+   "to": "Lancer"
+  }
+ ],
+ "possible_leveling_alt": false,
  "gear_anomaly": {
-  "flag": false,
-  "reasons": []
+  "flag": true,
+  "reasons": [
+   "power jumped +10.5% (375,223 -> 414,633) since 2026-12-25T09:02:32-08:00"
+  ]
  },
  "class_history": [
   {
@@ -27,81 +36,85 @@
   {
    "class": "Arbalist",
    "scan_id": "2026-12-12_2220"
+  },
+  {
+   "class": "Lancer",
+   "scan_id": "2026-12-30_0841"
   }
  ],
  "images": {
   "character": {
    "path": "img/kuys/character.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/kuys/equip.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/kuys/equip_set2.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/kuys/train.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/kuys/items/armor_top-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_top-right": {
     "path": "img/kuys/items/armor_top-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_mid-left": {
     "path": "img/kuys/items/armor_mid-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_mid-right": {
     "path": "img/kuys/items/armor_mid-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_bottom-left": {
     "path": "img/kuys/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_bottom-right": {
     "path": "img/kuys/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_top-left": {
     "path": "img/kuys/items/accessories_top-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_top-right": {
     "path": "img/kuys/items/accessories_top-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_mid-left": {
     "path": "img/kuys/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_mid-right": {
     "path": "img/kuys/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_bottom-left": {
     "path": "img/kuys/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_bottom-right": {
     "path": "img/kuys/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    }
   }
  },
@@ -3037,702 +3050,6 @@
    "list_power": 375223,
    "profile_power": 375223,
    "power": 375223,
-   "items": [
-    {
-     "slot": "weapon",
-     "name": "Beyond Spacetime Bow",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 4241,
-     "power_base": 2213,
-     "power_bonus": 2028,
-     "item_type": "Arbalist Weapon",
-     "base_stats": {
-      "PHYS ATK": "1,063",
-      "Accuracy": "239",
-      "Skill ATK DMG Boost": "52.8%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 1063,
-      "Accuracy": 239,
-      "Skill ATK DMG Boost": 52.8
-     },
-     "additional": {
-      "Bash DMG Reduction": "1.6%",
-      "PvP ATK DMG Boost": "0.4%",
-      "Stun Success Boost": "2.2%",
-      "Hunting EXP Boost": "0.75%",
-      "Basic ATK DMG Boost": "0.4%"
-     },
-     "additional_num": {
-      "Bash DMG Reduction": 1.6,
-      "PvP ATK DMG Boost": 0.4,
-      "Stun Success Boost": 2.2,
-      "Hunting EXP Boost": 0.75,
-      "Basic ATK DMG Boost": 0.4
-     },
-     "additional_rarity": {
-      "Bash DMG Reduction": "C",
-      "PvP ATK DMG Boost": "C",
-      "Stun Success Boost": "B",
-      "Hunting EXP Boost": "B",
-      "Basic ATK DMG Boost": "B"
-     },
-     "primal_force_header": true,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-ratbu_item_armor_top-left.png"
-    },
-    {
-     "slot": "bottoms",
-     "name": "Spirit Suppression Martial Uniform Bottom",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 5343,
-     "power_base": 2774,
-     "power_bonus": 2569,
-     "item_type": "Arbalist Bottoms",
-     "base_stats": {
-      "PHYS DEF": "270",
-      "PvP ATK DMG Boost": "18.7%",
-      "EVA": "239",
-      "HP": "12,648"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 270,
-      "PvP ATK DMG Boost": 18.7,
-      "EVA": 239,
-      "HP": 12648
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "2.4%",
-      "Bash DMG Reduction": "1.6%",
-      "PvP ATK DMG Boost": "0.4%",
-      "Skill DMG Reduction": "1.5%",
-      "Debilitation RES Boost": "1.5%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 2.4,
-      "Bash DMG Reduction": 1.6,
-      "PvP ATK DMG Boost": 0.4,
-      "Skill DMG Reduction": 1.5,
-      "Debilitation RES Boost": 1.5
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "B",
-      "Bash DMG Reduction": "C",
-      "PvP ATK DMG Boost": "C",
-      "Skill DMG Reduction": "A",
-      "Debilitation RES Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 2,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 245,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-ratbu_item_armor_top-right.png"
-    },
-    {
-     "slot": "secondary_weapon",
-     "name": "Ascending Dragon Quiver",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 1904,
-     "power_base": 986,
-     "power_bonus": 918,
-     "item_type": "Arbalist Secondary Weapon",
-     "base_stats": {
-      "PHYS ATK": "427",
-      "Basic ATK DMG Boost": "34.6%",
-      "Accuracy": "127"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 427,
-      "Basic ATK DMG Boost": 34.6,
-      "Accuracy": 127
-     },
-     "additional": {
-      "PvP ATK DMG Boost": "0.4%",
-      "Boss ATK DMG Boost": "0.6%",
-      "Hunting EXP Boost": "3.45%",
-      "Basic ATK DMG Boost": "0.9%"
-     },
-     "additional_num": {
-      "PvP ATK DMG Boost": 0.4,
-      "Boss ATK DMG Boost": 0.6,
-      "Hunting EXP Boost": 3.45,
-      "Basic ATK DMG Boost": 0.9
-     },
-     "additional_rarity": {
-      "PvP ATK DMG Boost": "C",
-      "Boss ATK DMG Boost": "C",
-      "Hunting EXP Boost": "S",
-      "Basic ATK DMG Boost": "A"
-     },
-     "primal_force_header": true,
-     "more_below": false,
-     "power_conf": 0.82,
-     "idx": 3,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-ratbu_item_armor_mid-left.png"
-    },
-    {
-     "slot": "gloves",
-     "name": "Spirit Suppression Martial Uniform Gloves",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 3303,
-     "power_base": 1715,
-     "power_bonus": 1588,
-     "item_type": "Arbalist Gloves",
-     "base_stats": {
-      "Accuracy": "239",
-      "Monster ATK DMG Boost": "69.8%",
-      "PvP ATK DMG Boost": "18.7%",
-      "HP": "6,321"
-     },
-     "base_stats_num": {
-      "Accuracy": 239,
-      "Monster ATK DMG Boost": 69.8,
-      "PvP ATK DMG Boost": 18.7,
-      "HP": 6321
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.8%",
-      "CRIT DMG Reduction": "1.8%",
-      "All DMG Reduction": "0.4%",
-      "Hunting EXP Boost": "1.5%",
-      "Drop Chance Boost": "0.5%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.8,
-      "CRIT DMG Reduction": 1.8,
-      "All DMG Reduction": 0.4,
-      "Hunting EXP Boost": 1.5,
-      "Drop Chance Boost": 0.5
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "B",
-      "CRIT DMG Reduction": "B",
-      "All DMG Reduction": "B",
-      "Hunting EXP Boost": "A",
-      "Drop Chance Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.89,
-     "idx": 4,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 246,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-ratbu_item_armor_mid-right.png"
-    },
-    {
-     "slot": "top",
-     "name": "Spirit Suppression Martial Uniform Top",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 4854,
-     "power_base": 2539,
-     "power_bonus": 2315,
-     "item_type": "Arbalist Top",
-     "base_stats": {
-      "PHYS DEF": "542",
-      "Spell DEF": "542",
-      "Monster DMG Reduction": "69.8%",
-      "CRIT ATK DMG Boost": "86.1%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 542,
-      "Spell DEF": 542,
-      "Monster DMG Reduction": 69.8,
-      "CRIT ATK DMG Boost": 86.1
-     },
-     "additional": {
-      "Bash DMG Reduction": "1.6%",
-      "All DMG Reduction": "0.3%",
-      "Debilitation RES Boost": "1.5%",
-      "Hunting EXP Boost": "1.5%"
-     },
-     "additional_num": {
-      "Bash DMG Reduction": 1.6,
-      "All DMG Reduction": 0.3,
-      "Debilitation RES Boost": 1.5,
-      "Hunting EXP Boost": 1.5
-     },
-     "additional_rarity": {
-      "Bash DMG Reduction": "C",
-      "All DMG Reduction": "C",
-      "Debilitation RES Boost": "C",
-      "Hunting EXP Boost": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 250,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-ratbu_item_armor_bottom-left.png"
-    },
-    {
-     "slot": "boots",
-     "name": "Spirit Suppression Martial Uniform Shoes",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 3560,
-     "power_base": 1855,
-     "power_bonus": 1705,
-     "item_type": "Arbalist Boots",
-     "base_stats": {
-      "PHYS DEF": "270",
-      "EVA": "239",
-      "All ATK DMG Boost": "17.1%",
-      "HP": "6,321"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 270,
-      "EVA": 239,
-      "All ATK DMG Boost": 17.1,
-      "HP": 6321
-     },
-     "additional": {
-      "Monster ATK DMG Boost": "0.7%",
-      "Skill ATK DMG Boost": "1.5%",
-      "All DMG Reduction": "0.4%",
-      "Hunting EXP Boost": "1.5%"
-     },
-     "additional_num": {
-      "Monster ATK DMG Boost": 0.7,
-      "Skill ATK DMG Boost": 1.5,
-      "All DMG Reduction": 0.4,
-      "Hunting EXP Boost": 1.5
-     },
-     "additional_rarity": {
-      "Monster ATK DMG Boost": "B",
-      "Skill ATK DMG Boost": "A",
-      "All DMG Reduction": "B",
-      "Hunting EXP Boost": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 6,
-     "page": 1,
-     "page_name": "armor",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 246,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-ratbu_item_armor_bottom-right.png"
-    },
-    {
-     "slot": "necklace",
-     "name": "Heavenly Connection Necklace",
-     "enhance": 7,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 6116,
-     "power_base": 3196,
-     "power_bonus": 2920,
-     "item_type": "Common Necklace",
-     "base_stats": {
-      "PHYS ATK": "650",
-      "CRIT": "559",
-      "Boss DMG Reduction": "88.8%",
-      "CRIT EVA": "559",
-      "MP": "2,333"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 650,
-      "CRIT": 559,
-      "Boss DMG Reduction": 88.8,
-      "CRIT EVA": 559,
-      "MP": 2333
-     },
-     "additional": {
-      "CRIT": "28",
-      "Monster ATK DMG Boost": "0.7%",
-      "Monster DMG Reduction": "0.5%",
-      "All ATK DMG Boost": "0.3%",
-      "Debilitation RES Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT": 28,
-      "Monster ATK DMG Boost": 0.7,
-      "Monster DMG Reduction": 0.5,
-      "All ATK DMG Boost": 0.3,
-      "Debilitation RES Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT": "S",
-      "Monster ATK DMG Boost": "B",
-      "Monster DMG Reduction": "C",
-      "All ATK DMG Boost": "C",
-      "Debilitation RES Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 1,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-left",
-     "read_quality": {
-      "bright": 251,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-ratbu_item_accessories_top-left.png"
-    },
-    {
-     "slot": "earrings",
-     "name": "Spacetime Earrings",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 2261,
-     "power_base": 1058,
-     "power_bonus": 1203,
-     "item_type": "Common Earrings",
-     "base_stats": {
-      "PHYS DEF": "220",
-      "Spell DEF": "220",
-      "Basic DMG Reduction": "34.6%",
-      "Monster DMG Reduction": "36.7%"
-     },
-     "base_stats_num": {
-      "PHYS DEF": 220,
-      "Spell DEF": 220,
-      "Basic DMG Reduction": 34.6,
-      "Monster DMG Reduction": 36.7
-     },
-     "additional": {
-      "Bash ATK DMG Boost": "4.8%",
-      "Bash DMG Reduction": "2.4%",
-      "Monster ATK DMG Boost": "1.5%",
-      "Boss ATK DMG Boost": "0.6%",
-      "Debilitation Success Boost": "13.5%"
-     },
-     "additional_num": {
-      "Bash ATK DMG Boost": 4.8,
-      "Bash DMG Reduction": 2.4,
-      "Monster ATK DMG Boost": 1.5,
-      "Boss ATK DMG Boost": 0.6,
-      "Debilitation Success Boost": 13.5
-     },
-     "additional_rarity": {
-      "Bash ATK DMG Boost": "A",
-      "Bash DMG Reduction": "B",
-      "Monster ATK DMG Boost": "A",
-      "Boss ATK DMG Boost": "C",
-      "Debilitation Success Boost": "S"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "idx": 2,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "top-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-ratbu_item_accessories_top-right.png"
-    },
-    {
-     "slot": "bracelet",
-     "name": "Spacetime Bracelet",
-     "enhance": 7,
-     "grade": "Epic",
-     "bound": null,
-     "tier": null,
-     "power": 6002,
-     "power_base": 3026,
-     "power_bonus": 2976,
-     "item_type": "Common Bracelet",
-     "base_stats": {
-      "Spell ATK": "536",
-      "Spell DEF": "542",
-      "Bash ATK DMG Boost": "86.1%",
-      "MP": "1,840"
-     },
-     "base_stats_num": {
-      "Spell ATK": 536,
-      "Spell DEF": 542,
-      "Bash ATK DMG Boost": 86.1,
-      "MP": 1840
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "8.3%",
-      "CRIT DMG Reduction": "1.2%",
-      "All DMG Reduction": "0.3%",
-      "Stun Success Boost": "13.5%",
-      "Knockdown Success Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 8.3,
-      "CRIT DMG Reduction": 1.2,
-      "All DMG Reduction": 0.3,
-      "Stun Success Boost": 13.5,
-      "Knockdown Success Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "S",
-      "CRIT DMG Reduction": "C",
-      "All DMG Reduction": "C",
-      "Stun Success Boost": "S",
-      "Knockdown Success Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 3,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-left",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.16
-     },
-     "crop": "items/bdl-ratbu_item_accessories_mid-left.png"
-    },
-    {
-     "slot": "medallion",
-     "name": "Flying Tiger Medallion",
-     "enhance": 6,
-     "grade": "Epic",
-     "bound": true,
-     "tier": null,
-     "power": 1308,
-     "power_base": 700,
-     "power_bonus": 608,
-     "item_type": "Common Medallion",
-     "base_stats": {
-      "Monster ATK DMG Boost": "37.5%",
-      "CRIT EVA": "245",
-      "Monster Accuracy Boost": "74",
-      "CRIT ATK DMG Boost": "45.6%"
-     },
-     "base_stats_num": {
-      "Monster ATK DMG Boost": 37.5,
-      "CRIT EVA": 245,
-      "Monster Accuracy Boost": 74,
-      "CRIT ATK DMG Boost": 45.6
-     },
-     "additional": {
-      "CRIT EVA": "12",
-      "All DMG Reduction": "0.3%",
-      "Silence Success Boost": "4.5%",
-      "Silence RES Boost": "1.5%"
-     },
-     "additional_num": {
-      "CRIT EVA": 12,
-      "All DMG Reduction": 0.3,
-      "Silence Success Boost": 4.5,
-      "Silence RES Boost": 1.5
-     },
-     "additional_rarity": {
-      "CRIT EVA": "A",
-      "All DMG Reduction": "C",
-      "Silence Success Boost": "A",
-      "Silence RES Boost": "C"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 4,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "mid-right",
-     "read_quality": {
-      "bright": 255,
-      "settled": true,
-      "reread": true,
-      "waited_s": 0.17
-     },
-     "crop": "items/bdl-ratbu_item_accessories_mid-right.png"
-    },
-    {
-     "slot": "ring",
-     "name": "Heavenly Connection Ring",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 5283,
-     "power_base": 2958,
-     "power_bonus": 2325,
-     "item_type": "Common Ring",
-     "base_stats": {
-      "PHYS ATK": "599",
-      "Spell ATK": "599",
-      "Boss ATK DMG Boost": "81.8%",
-      "All ATK DMG Boost": "18.9%",
-      "All DMG Reduction": "18.9%"
-     },
-     "base_stats_num": {
-      "PHYS ATK": 599,
-      "Spell ATK": 599,
-      "Boss ATK DMG Boost": 81.8,
-      "All ATK DMG Boost": 18.9,
-      "All DMG Reduction": 18.9
-     },
-     "additional": {
-      "Bash DMG Reduction": "4.8%",
-      "Skill DMG Reduction": "0.7%",
-      "Debilitation Success Boost": "1.5%",
-      "Knockdown Success Boost": "4.5%"
-     },
-     "additional_num": {
-      "Bash DMG Reduction": 4.8,
-      "Skill DMG Reduction": 0.7,
-      "Debilitation Success Boost": 1.5,
-      "Knockdown Success Boost": 4.5
-     },
-     "additional_rarity": {
-      "Bash DMG Reduction": "A",
-      "Skill DMG Reduction": "B",
-      "Debilitation Success Boost": "C",
-      "Knockdown Success Boost": "A"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.8,
-     "idx": 5,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-left",
-     "read_quality": {
-      "bright": 246,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.17
-     },
-     "crop": "items/bdl-ratbu_item_accessories_bottom-left.png"
-    },
-    {
-     "slot": "charm",
-     "name": "Heavenly Thunder Charm",
-     "enhance": 6,
-     "grade": "Legendary",
-     "bound": true,
-     "tier": null,
-     "power": 2896,
-     "power_base": 1578,
-     "power_bonus": 1318,
-     "item_type": "Common Charm",
-     "base_stats": {
-      "Monster DMG Reduction": "61.4%",
-      "CRIT": "394",
-      "Monster EVA Boost": "117",
-      "Bash ATK DMG Boost": "75.9%",
-      "Bash DMG Reduction": "75.9%"
-     },
-     "base_stats_num": {
-      "Monster DMG Reduction": 61.4,
-      "CRIT": 394,
-      "Monster EVA Boost": 117,
-      "Bash ATK DMG Boost": 75.9,
-      "Bash DMG Reduction": 75.9
-     },
-     "additional": {
-      "CRIT ATK DMG Boost": "1.8%",
-      "CRIT DMG Reduction": "8.3%",
-      "Skill ATK DMG Boost": "0.7%",
-      "All ATK DMG Boost": "0.3%",
-      "Stun RES Boost": "2.2%"
-     },
-     "additional_num": {
-      "CRIT ATK DMG Boost": 1.8,
-      "CRIT DMG Reduction": 8.3,
-      "Skill ATK DMG Boost": 0.7,
-      "All ATK DMG Boost": 0.3,
-      "Stun RES Boost": 2.2
-     },
-     "additional_rarity": {
-      "CRIT ATK DMG Boost": "B",
-      "CRIT DMG Reduction": "S",
-      "Skill ATK DMG Boost": "B",
-      "All ATK DMG Boost": "C",
-      "Stun RES Boost": "B"
-     },
-     "primal_force_header": false,
-     "more_below": false,
-     "power_conf": 0.83,
-     "idx": 6,
-     "page": 2,
-     "page_name": "accessories",
-     "pos": "bottom-right",
-     "read_quality": {
-      "bright": 250,
-      "settled": true,
-      "reread": false,
-      "waited_s": 0.15
-     },
-     "crop": "items/bdl-ratbu_item_accessories_bottom-right.png"
-    }
-   ],
    "items_deduped": 0,
    "gear": [
     {
@@ -3818,6 +3135,990 @@
      "name": "Heavenly Thunder Charm",
      "enhance": 6,
      "power": 2896
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "level": 146,
+   "class": "Lancer",
+   "main_class": "Lancer",
+   "class_switch": [
+    {
+     "scan": "2026-12-30",
+     "scanned_at": "2026-12-30T08:41:43-08:00",
+     "from": "Arbalist",
+     "to": "Lancer"
+    }
+   ],
+   "possible_leveling_alt": false,
+   "clan": "Vikings",
+   "clan_position": "Clan Member",
+   "alias": "Clan Member",
+   "rankings": {
+    "Level": "6",
+    "Power Score": "8",
+    "Codex": "5",
+    "Clan": "1",
+    "Collection Catalog": "28"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 18",
+     "Muscle STR M.": "Tier 14",
+     "Nine Yin M.": "Tier 14",
+     "Nine Yang M.": "Tier 13",
+     "Violet Mist Art": "Tier 6",
+     "Northern Profound Art": "Tier 6",
+     "Toad Stance": "Tier 10"
+    },
+    "solitude": "Tier 307(God Realm Stage 8)",
+    "conquests": {
+     "Tower of Conquest": "Stage 19",
+     "Forge": "Stage 18",
+     "Mine": "Stage 18",
+     "Millennial Tree": "Stage 18",
+     "Training Sanctum": "Stage 19",
+     "Tower of Quintessence": "Stage 19",
+     "Tower of Victory": "Stage 18",
+     "Holy Shrine": "Stage 17",
+     "Portal": "Stage 17",
+     "Sanctuary of Hydra": "Stage 3"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 1",
+     "Vermilion Bird Mystique": "Stage 1",
+     "Black Tortoise Mystique": "Stage 1",
+     "White Tiger Mystique": "Stage 1",
+     "Blue Dragon Mystique": "Stage 2"
+    },
+    "potential": {
+     "hunt": "197",
+     "secondary": "179",
+     "pvp": "206"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 3",
+     "Heavenly Worship": "Tier 3",
+     "One Earth": "Tier 3",
+     "United Protection": "Tier 3"
+    },
+    "divine_chart": {
+     "Hwayang": "31",
+     "Haryeon": "26",
+     "Yuwoon": "23",
+     "Gangrim": "20"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(28 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 18,
+     "Muscle STR M.": 14,
+     "Nine Yin M.": 14,
+     "Nine Yang M.": 13,
+     "Violet Mist Art": 6,
+     "Northern Profound Art": 6,
+     "Toad Stance": 10
+    },
+    "solitude": {
+     "tier": 307,
+     "realm": "God Realm",
+     "realm_stage": 8
+    },
+    "conquests": {
+     "Tower of Conquest": 19,
+     "Forge": 18,
+     "Mine": 18,
+     "Millennial Tree": 18,
+     "Training Sanctum": 19,
+     "Tower of Quintessence": 19,
+     "Tower of Victory": 18,
+     "Holy Shrine": 17,
+     "Portal": 17,
+     "Sanctuary of Hydra": 3
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 1,
+     "Vermilion Bird Mystique": 1,
+     "Black Tortoise Mystique": 1,
+     "White Tiger Mystique": 1,
+     "Blue Dragon Mystique": 2
+    },
+    "potential": {
+     "hunt": 197,
+     "secondary": 179,
+     "pvp": 206
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 3,
+     "Heavenly Worship": 3,
+     "One Earth": 3,
+     "United Protection": 3
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 28
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 31,
+     "Haryeon": 26,
+     "Yuwoon": 23,
+     "Gangrim": 20
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.08,
+     "Spirit": 0.54,
+     "Magical Soul Orb": 0.2,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 7.83
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": true,
+    "reasons": [
+     "power jumped +10.5% (375,223 -> 414,633) since 2026-12-25T09:02:32-08:00"
+    ]
+   },
+   "is_me": false,
+   "best_power": 414633,
+   "best_power_at": "2026-12-30T08:46:00-08:00",
+   "last_seen_rank": 8,
+   "last_seen_rank_date": "2026-12-30",
+   "page_power": {
+    "armor": 34801,
+    "accessories": 24555
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 6
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-30 08:46",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-30_0841",
+   "scanned_at": "2026-12-30T08:53:45-08:00",
+   "read_at": "2026-12-30T08:46:00-08:00",
+   "list_power": 426135,
+   "profile_power": 414633,
+   "power": 414633,
+   "items": [
+    {
+     "slot": "weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 9058,
+     "power_base": 5140,
+     "power_bonus": 3918,
+     "item_type": "Lancer Weapon",
+     "base_stats": {
+      "PHYS ATK": "1,198",
+      "Spell ATK": "1,198",
+      "Accuracy": "278",
+      "Skill ATK DMG Boost": "61.9%",
+      "Skill DMG Reduction": "61.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 1198,
+      "Spell ATK": 1198,
+      "Accuracy": 278,
+      "Skill ATK DMG Boost": 61.9,
+      "Skill DMG Reduction": 61.9
+     },
+     "additional": {
+      "CRIT": "24",
+      "Stun Success Boost": "1.5%",
+      "Debilitation RES Boost": "1.5%",
+      "Silence RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT": 24,
+      "Stun Success Boost": 1.5,
+      "Debilitation RES Boost": 1.5,
+      "Silence RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT": "S",
+      "Stun Success Boost": "C",
+      "Debilitation RES Boost": "C",
+      "Silence RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.82,
+     "idx": 1,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-ratbu_item_armor_top-left.png"
+    },
+    {
+     "slot": "bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 5829,
+     "power_base": 2774,
+     "power_bonus": 3055,
+     "item_type": "Lancer Bottoms",
+     "base_stats": {
+      "PHYS DEF": "291",
+      "PvP ATK DMG Boost": "20.2%",
+      "EVA": "258",
+      "HP": "13,647"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 291,
+      "PvP ATK DMG Boost": 20.2,
+      "EVA": 258,
+      "HP": 13647
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.2%",
+      "PvP DMG Reduction": "0.6%",
+      "Monster ATK DMG Boost": "0.7%",
+      "Debilitation Success Boost": "10.4%",
+      "Silence Success Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.2,
+      "PvP DMG Reduction": 0.6,
+      "Monster ATK DMG Boost": 0.7,
+      "Debilitation Success Boost": 10.4,
+      "Silence Success Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "C",
+      "PvP DMG Reduction": "B",
+      "Monster ATK DMG Boost": "B",
+      "Debilitation Success Boost": "S",
+      "Silence Success Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 2,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 247,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-ratbu_item_armor_top-right.png"
+    },
+    {
+     "slot": "secondary_weapon",
+     "name": "Dragon Fang Short Polearm",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4435,
+     "power_base": 2275,
+     "power_bonus": 2160,
+     "item_type": "Lancer Secondary Weapon",
+     "base_stats": {
+      "PHYS ATK": "521",
+      "Spell ATK": "521",
+      "Basic ATK DMG Boost": "41.7%",
+      "Monster ATK DMG Boost": "46.1%",
+      "Accuracy": "159"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 521,
+      "Spell ATK": 521,
+      "Basic ATK DMG Boost": 41.7,
+      "Monster ATK DMG Boost": 46.1,
+      "Accuracy": 159
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Stun RES Boost": "4.5%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Boss ATK DMG Boost": 0.6,
+      "Stun RES Boost": 4.5
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Boss ATK DMG Boost": "C",
+      "Stun RES Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 254,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-ratbu_item_armor_mid-left.png"
+    },
+    {
+     "slot": "gloves",
+     "name": "All Creation Combat Gloves",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4147,
+     "power_base": 2272,
+     "power_bonus": 1875,
+     "item_type": "Lancer Gloves",
+     "base_stats": {
+      "Accuracy": "278",
+      "Monster ATK DMG Boost": "81.8%",
+      "PvP ATK DMG Boost": "21.6%",
+      "PvP DMG Reduction": "21.6%",
+      "HP": "7,246"
+     },
+     "base_stats_num": {
+      "Accuracy": 278,
+      "Monster ATK DMG Boost": 81.8,
+      "PvP ATK DMG Boost": 21.6,
+      "PvP DMG Reduction": 21.6,
+      "HP": 7246
+     },
+     "additional": {
+      "Monster ATK DMG Boost": "0.7%",
+      "All DMG Reduction": "0.4%",
+      "Stun Success Boost": "13.5%",
+      "Silence RES Boost": "1.5%",
+      "Basic ATK DMG Boost": "0.3%"
+     },
+     "additional_num": {
+      "Monster ATK DMG Boost": 0.7,
+      "All DMG Reduction": 0.4,
+      "Stun Success Boost": 13.5,
+      "Silence RES Boost": 1.5,
+      "Basic ATK DMG Boost": 0.3
+     },
+     "additional_rarity": {
+      "Monster ATK DMG Boost": "B",
+      "All DMG Reduction": "B",
+      "Stun Success Boost": "S",
+      "Silence RES Boost": "C",
+      "Basic ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.89,
+     "idx": 4,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-ratbu_item_armor_mid-right.png"
+    },
+    {
+     "slot": "top",
+     "name": "All Creation Combat Uniform",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 6747,
+     "power_base": 3794,
+     "power_bonus": 2953,
+     "item_type": "Lancer Top",
+     "base_stats": {
+      "PHYS DEF": "630",
+      "Spell DEF": "630",
+      "Monster DMG Reduction": "81.8%",
+      "CRIT ATK DMG Boost": "101.1%",
+      "CRIT DMG Reduction": "101.1%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 630,
+      "Spell DEF": 630,
+      "Monster DMG Reduction": 81.8,
+      "CRIT ATK DMG Boost": 101.1,
+      "CRIT DMG Reduction": 101.1
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "2.4%",
+      "BOSS ATK DMG Boost": "0.9%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 2.4,
+      "BOSS ATK DMG Boost": 0.9
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "B",
+      "BOSS ATK DMG Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "unread_rows": [
+      {
+       "part": "additional",
+       "value": "4"
+      }
+     ],
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 241,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-ratbu_item_armor_bottom-left.png"
+    },
+    {
+     "slot": "boots",
+     "name": "All Creation Combat Boots",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 4585,
+     "power_base": 2535,
+     "power_bonus": 2050,
+     "item_type": "Lancer Boots",
+     "base_stats": {
+      "PHYS DEF": "319",
+      "EVA": "278",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%",
+      "HP": "7,246"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 319,
+      "EVA": 278,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9,
+      "HP": 7246
+     },
+     "additional": {
+      "GJ CRIT DMG Reduction": "1.8%",
+      "Bash DMG Reduction": "9.6%",
+      "Skill DMG Reduction": "0.7%",
+      "Silence RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "GJ CRIT DMG Reduction": 1.8,
+      "Bash DMG Reduction": 9.6,
+      "Skill DMG Reduction": 0.7,
+      "Silence RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "GJ CRIT DMG Reduction": "B",
+      "Bash DMG Reduction": "S",
+      "Skill DMG Reduction": "B",
+      "Silence RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 6,
+     "page": 1,
+     "page_name": "armor",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 246,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-ratbu_item_armor_bottom-right.png"
+    },
+    {
+     "slot": "necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 6116,
+     "power_base": 3196,
+     "power_bonus": 2920,
+     "item_type": "Common Necklace",
+     "base_stats": {
+      "PHYS ATK": "650",
+      "CRIT": "559",
+      "Boss DMG Reduction": "88.8%",
+      "CRIT EVA": "559",
+      "MP": "2,333"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 650,
+      "CRIT": 559,
+      "Boss DMG Reduction": 88.8,
+      "CRIT EVA": 559,
+      "MP": 2333
+     },
+     "additional": {
+      "CRIT": "28",
+      "Monster ATK DMG Boost": "0.7%",
+      "Monster DMG Reduction": "0.5%",
+      "All ATK DMG Boost": "0.3%",
+      "Debilitation RES Boost": "1.5%"
+     },
+     "additional_num": {
+      "CRIT": 28,
+      "Monster ATK DMG Boost": 0.7,
+      "Monster DMG Reduction": 0.5,
+      "All ATK DMG Boost": 0.3,
+      "Debilitation RES Boost": 1.5
+     },
+     "additional_rarity": {
+      "CRIT": "S",
+      "Monster ATK DMG Boost": "B",
+      "Monster DMG Reduction": "C",
+      "All ATK DMG Boost": "C",
+      "Debilitation RES Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 1,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-left",
+     "read_quality": {
+      "bright": 253,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.17
+     },
+     "crop": "items/bdl-ratbu_item_accessories_top-left.png"
+    },
+    {
+     "slot": "earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 2261,
+     "power_base": 1058,
+     "power_bonus": 1203,
+     "item_type": "Common Earrings",
+     "base_stats": {
+      "PHYS DEF": "220",
+      "Spell DEF": "220",
+      "Basic DMG Reduction": "34.6%",
+      "Monster DMG Reduction": "36.7%"
+     },
+     "base_stats_num": {
+      "PHYS DEF": 220,
+      "Spell DEF": 220,
+      "Basic DMG Reduction": 34.6,
+      "Monster DMG Reduction": 36.7
+     },
+     "additional": {
+      "Bash ATK DMG Boost": "4.8%",
+      "Bash DMG Reduction": "2.4%",
+      "Monster ATK DMG Boost": "1.5%",
+      "Boss ATK DMG Boost": "0.6%",
+      "Debilitation Success Boost": "13.5%"
+     },
+     "additional_num": {
+      "Bash ATK DMG Boost": 4.8,
+      "Bash DMG Reduction": 2.4,
+      "Monster ATK DMG Boost": 1.5,
+      "Boss ATK DMG Boost": 0.6,
+      "Debilitation Success Boost": 13.5
+     },
+     "additional_rarity": {
+      "Bash ATK DMG Boost": "A",
+      "Bash DMG Reduction": "B",
+      "Monster ATK DMG Boost": "A",
+      "Boss ATK DMG Boost": "C",
+      "Debilitation Success Boost": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "idx": 2,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "top-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-ratbu_item_accessories_top-right.png"
+    },
+    {
+     "slot": "bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "grade": "Epic",
+     "bound": null,
+     "tier": null,
+     "power": 6458,
+     "power_base": 3026,
+     "power_bonus": 3432,
+     "item_type": "Common Bracelet",
+     "base_stats": {
+      "Spell ATK": "579",
+      "Spell DEF": "585",
+      "Bash ATK DMG Boost": "92.9%",
+      "MP": "1,985"
+     },
+     "base_stats_num": {
+      "Spell ATK": 579,
+      "Spell DEF": 585,
+      "Bash ATK DMG Boost": 92.9,
+      "MP": 1985
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "8.3%",
+      "CRIT DMG Reduction": "1.2%",
+      "All DMG Reduction": "0.3%",
+      "Knockdown Success Boost": "1.5%",
+      "Stun Success Boost": "13.5%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 8.3,
+      "CRIT DMG Reduction": 1.2,
+      "All DMG Reduction": 0.3,
+      "Knockdown Success Boost": 1.5,
+      "Stun Success Boost": 13.5
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "S",
+      "CRIT DMG Reduction": "C",
+      "All DMG Reduction": "C",
+      "Knockdown Success Boost": "C",
+      "Stun Success Boost": "S"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 3,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-left",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-ratbu_item_accessories_mid-left.png"
+    },
+    {
+     "slot": "medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 6,
+     "grade": "Epic",
+     "bound": true,
+     "tier": null,
+     "power": 1347,
+     "power_base": 700,
+     "power_bonus": 647,
+     "item_type": "Common Medallion",
+     "base_stats": {
+      "Monster ATK DMG Boost": "37.5%",
+      "CRIT EVA": "245",
+      "Monster Accuracy Boost": "74",
+      "CRIT ATK DMG Boost": "45.6%"
+     },
+     "base_stats_num": {
+      "Monster ATK DMG Boost": 37.5,
+      "CRIT EVA": 245,
+      "Monster Accuracy Boost": 74,
+      "CRIT ATK DMG Boost": 45.6
+     },
+     "additional": {
+      "CRIT EVA": "12",
+      "All DMG Reduction": "0.3%",
+      "Silence RES Boost": "1.5%",
+      "Silence Success Boost": "4.5%"
+     },
+     "additional_num": {
+      "CRIT EVA": 12,
+      "All DMG Reduction": 0.3,
+      "Silence RES Boost": 1.5,
+      "Silence Success Boost": 4.5
+     },
+     "additional_rarity": {
+      "CRIT EVA": "A",
+      "All DMG Reduction": "C",
+      "Silence RES Boost": "C",
+      "Silence Success Boost": "A"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 4,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "mid-right",
+     "read_quality": {
+      "bright": 255,
+      "settled": true,
+      "reread": true,
+      "waited_s": 0.16
+     },
+     "crop": "items/bdl-ratbu_item_accessories_mid-right.png"
+    },
+    {
+     "slot": "ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 5240,
+     "power_base": 2958,
+     "power_bonus": 2282,
+     "item_type": "Common Ring",
+     "base_stats": {
+      "PHYS ATK": "599",
+      "Spell ATK": "599",
+      "Boss ATK DMG Boost": "81.8%",
+      "All ATK DMG Boost": "18.9%",
+      "All DMG Reduction": "18.9%"
+     },
+     "base_stats_num": {
+      "PHYS ATK": 599,
+      "Spell ATK": 599,
+      "Boss ATK DMG Boost": 81.8,
+      "All ATK DMG Boost": 18.9,
+      "All DMG Reduction": 18.9
+     },
+     "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Bash ATK DMG Boost": "2.4%",
+      "Boss ATK DMG Boost": "0.6%"
+     },
+     "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Bash ATK DMG Boost": 2.4,
+      "Boss ATK DMG Boost": 0.6
+     },
+     "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Bash ATK DMG Boost": "B",
+      "Boss ATK DMG Boost": "C"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.8,
+     "idx": 5,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-left",
+     "read_quality": {
+      "bright": 247,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/bdl-ratbu_item_accessories_bottom-left.png"
+    },
+    {
+     "slot": "charm",
+     "name": "Heavenly Thunder Charm",
+     "enhance": 7,
+     "grade": "Legendary",
+     "bound": true,
+     "tier": null,
+     "power": 3133,
+     "power_base": 1578,
+     "power_bonus": 1555,
+     "item_type": "Common Charm",
+     "base_stats": {
+      "Monster DMG Reduction": "66.7%",
+      "CRIT": "428",
+      "Monster EVA Boost": "127",
+      "Bash ATK DMG Boost": "82.4%",
+      "Bash DMG Reduction": "82.4%"
+     },
+     "base_stats_num": {
+      "Monster DMG Reduction": 66.7,
+      "CRIT": 428,
+      "Monster EVA Boost": 127,
+      "Bash ATK DMG Boost": 82.4,
+      "Bash DMG Reduction": 82.4
+     },
+     "additional": {
+      "CRIT ATK DMG Boost": "1.8%",
+      "CRIT DMG Reduction": "8.3%",
+      "Skill ATK DMG Boost": "0.7%",
+      "All ATK DMG Boost": "0.3%",
+      "Stun RES Boost": "2.2%"
+     },
+     "additional_num": {
+      "CRIT ATK DMG Boost": 1.8,
+      "CRIT DMG Reduction": 8.3,
+      "Skill ATK DMG Boost": 0.7,
+      "All ATK DMG Boost": 0.3,
+      "Stun RES Boost": 2.2
+     },
+     "additional_rarity": {
+      "CRIT ATK DMG Boost": "B",
+      "CRIT DMG Reduction": "S",
+      "Skill ATK DMG Boost": "B",
+      "All ATK DMG Boost": "C",
+      "Stun RES Boost": "B"
+     },
+     "primal_force_header": false,
+     "more_below": false,
+     "power_conf": 0.89,
+     "idx": 6,
+     "page": 2,
+     "page_name": "accessories",
+     "pos": "bottom-right",
+     "read_quality": {
+      "bright": 250,
+      "settled": true,
+      "reread": false,
+      "waited_s": 0.15
+     },
+     "crop": "items/bdl-ratbu_item_accessories_bottom-right.png"
+    }
+   ],
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Dragon Frenzy Halberd",
+     "enhance": 6,
+     "power": 9058
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "True Demon Combat Uniform",
+     "enhance": 8,
+     "power": 5829
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Dragon Fang Short Polearm",
+     "enhance": 7,
+     "power": 4435
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "All Creation Combat Gloves",
+     "enhance": 6,
+     "power": 4147
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "All Creation Combat Uniform",
+     "enhance": 6,
+     "power": 6747
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "All Creation Combat Boots",
+     "enhance": 6,
+     "power": 4585
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 7,
+     "power": 6116
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2261
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 8,
+     "power": 6458
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 6,
+     "power": 1347
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5240
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Heavenly Thunder Charm",
+     "enhance": 7,
+     "power": 3133
     }
    ]
   }
@@ -4693,6 +4994,272 @@
      "stat": "Training: Violet Mist Art",
      "from": 4,
      "to": 5,
+     "delta": 1,
+     "better": true
+    }
+   ]
+  },
+  {
+   "from_scan": "2026-12-26_1005",
+   "to_scan": "2026-12-30_0841",
+   "scanned_at": "2026-12-30T08:53:45-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 12,
+     "to": 8,
+     "delta": -4,
+     "better": true
+    },
+    {
+     "stat": "Best power",
+     "from": 375223,
+     "to": 414633,
+     "delta": 39410,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 143,
+     "to": 146,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 375223,
+     "to": 426135,
+     "delta": 50912,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 375223,
+     "to": 414633,
+     "delta": 39410,
+     "better": true
+    },
+    {
+     "stat": "Class",
+     "from": "Arbalist",
+     "to": "Lancer",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Clan Position",
+     "from": "New Clan Member",
+     "to": "Clan Member",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Weapon",
+     "from": "Beyond Spacetime Bow",
+     "to": "Dragon Frenzy Halberd",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Bottoms",
+     "from": "Spirit Suppression Martial Uniform Bottom",
+     "to": "True Demon Combat Uniform",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Secondary Weapon",
+     "from": "Ascending Dragon Quiver",
+     "to": "Dragon Fang Short Polearm",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Gloves",
+     "from": "Spirit Suppression Martial Uniform Gloves",
+     "to": "All Creation Combat Gloves",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Top",
+     "from": "Spirit Suppression Martial Uniform Top",
+     "to": "All Creation Combat Uniform",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Boots",
+     "from": "Spirit Suppression Martial Uniform Shoes",
+     "to": "All Creation Combat Boots",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Gear Bracelet enhance (Spacetime Bracelet)",
+     "from": 7,
+     "to": 8,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Gear Bracelet power (Spacetime Bracelet)",
+     "from": 6002,
+     "to": 6458,
+     "delta": 456,
+     "better": true
+    },
+    {
+     "stat": "Gear Medallion power (Flying Tiger Medallion)",
+     "from": 1308,
+     "to": 1347,
+     "delta": 39,
+     "better": true
+    },
+    {
+     "stat": "Gear Ring power (Heavenly Connection Ring)",
+     "from": 5283,
+     "to": 5240,
+     "delta": -43,
+     "better": false
+    },
+    {
+     "stat": "Gear Charm enhance (Heavenly Thunder Charm)",
+     "from": 6,
+     "to": 7,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Gear Charm power (Heavenly Thunder Charm)",
+     "from": 2896,
+     "to": 3133,
+     "delta": 237,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Training Sanctum",
+     "from": 18,
+     "to": 19,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: Heaven and Earth",
+     "from": 2,
+     "to": 3,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: Heavenly Worship",
+     "from": 2,
+     "to": 3,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: United Protection",
+     "from": 2,
+     "to": 3,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 25,
+     "to": 26,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Hwayang",
+     "from": 30,
+     "to": 31,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Yuwoon",
+     "from": 22,
+     "to": 23,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: hunt",
+     "from": 193,
+     "to": 197,
+     "delta": 4,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 203,
+     "to": 206,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 177,
+     "to": 179,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Solitude: realm_stage",
+     "from": 7,
+     "to": 8,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 296,
+     "to": 307,
+     "delta": 11,
+     "better": true
+    },
+    {
+     "stat": "Training: Constitution",
+     "from": 17,
+     "to": 18,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Nine Yang M.",
+     "from": 12,
+     "to": 13,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Nine Yin M.",
+     "from": 12,
+     "to": 14,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Training: Northern Profound Art",
+     "from": 5,
+     "to": 6,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Toad Stance",
+     "from": 9,
+     "to": 10,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Training: Violet Mist Art",
+     "from": 5,
+     "to": 6,
      "delta": 1,
      "better": true
     }

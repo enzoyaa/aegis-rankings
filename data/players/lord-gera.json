@@ -5,8 +5,8 @@
   "Lord Gera"
  ],
  "is_me": false,
- "best_power": 439191,
- "best_power_at": "2026-12-26T10:08:11-08:00",
+ "best_power": 456692,
+ "best_power_at": "2026-12-30T08:43:25-08:00",
  "main_class": "Arbalist",
  "class_switch": null,
  "possible_leveling_alt": false,
@@ -23,76 +23,76 @@
  "images": {
   "character": {
    "path": "img/lord-gera/character.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "equip": {
    "path": "img/lord-gera/equip.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "equip_set2": {
    "path": "img/lord-gera/equip_set2.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "train": {
    "path": "img/lord-gera/train.webp",
-   "scan_id": "2026-12-26_1005",
+   "scan_id": "2026-12-30_0841",
    "w": 625,
    "h": 1000
   },
   "items": {
    "armor_top-left": {
     "path": "img/lord-gera/items/armor_top-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_top-right": {
     "path": "img/lord-gera/items/armor_top-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_mid-left": {
     "path": "img/lord-gera/items/armor_mid-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_mid-right": {
     "path": "img/lord-gera/items/armor_mid-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_bottom-left": {
     "path": "img/lord-gera/items/armor_bottom-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "armor_bottom-right": {
     "path": "img/lord-gera/items/armor_bottom-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_top-left": {
     "path": "img/lord-gera/items/accessories_top-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_top-right": {
     "path": "img/lord-gera/items/accessories_top-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_mid-left": {
     "path": "img/lord-gera/items/accessories_mid-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_mid-right": {
     "path": "img/lord-gera/items/accessories_mid-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_bottom-left": {
     "path": "img/lord-gera/items/accessories_bottom-left.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    },
    "accessories_bottom-right": {
     "path": "img/lord-gera/items/accessories_bottom-right.webp",
-    "scan_id": "2026-12-26_1005"
+    "scan_id": "2026-12-30_0841"
    }
   }
  },
@@ -3028,6 +3028,281 @@
    "list_power": 455649,
    "profile_power": 439191,
    "power": 439191,
+   "items_deduped": 0,
+   "gear": [
+    {
+     "set": "armor",
+     "slot": "Weapon",
+     "name": "Darksteel Mara Bow",
+     "enhance": 6,
+     "power": 6289
+    },
+    {
+     "set": "armor",
+     "slot": "Bottoms",
+     "name": "Heavenly Connection Martial Uniform Bottom",
+     "enhance": 6,
+     "power": 6916
+    },
+    {
+     "set": "armor",
+     "slot": "Secondary Weapon",
+     "name": "Ascending Dragon Quiver",
+     "enhance": 7,
+     "power": 1914
+    },
+    {
+     "set": "armor",
+     "slot": "Gloves",
+     "name": "Spirit Suppression Martial Uniform Gloves",
+     "enhance": 8,
+     "power": 3586
+    },
+    {
+     "set": "armor",
+     "slot": "Top",
+     "name": "Heavenly Connection Martial Uniform Top",
+     "enhance": 6,
+     "power": 7009
+    },
+    {
+     "set": "armor",
+     "slot": "Boots",
+     "name": "Heavenly Connection Martial Uniform Shoes",
+     "enhance": 7,
+     "power": 4907
+    },
+    {
+     "set": "accessories",
+     "slot": "Necklace",
+     "name": "Heavenly Connection Necklace",
+     "enhance": 6,
+     "power": 5877
+    },
+    {
+     "set": "accessories",
+     "slot": "Earrings",
+     "name": "Spacetime Earrings",
+     "enhance": 7,
+     "power": 2104
+    },
+    {
+     "set": "accessories",
+     "slot": "Bracelet",
+     "name": "Spacetime Bracelet",
+     "enhance": 7,
+     "power": 5862
+    },
+    {
+     "set": "accessories",
+     "slot": "Medallion",
+     "name": "Flying Tiger Medallion",
+     "enhance": 6,
+     "power": 1371
+    },
+    {
+     "set": "accessories",
+     "slot": "Ring",
+     "name": "Heavenly Connection Ring",
+     "enhance": 6,
+     "power": 5423
+    },
+    {
+     "set": "accessories",
+     "slot": "Charm",
+     "name": "Primal Charm",
+     "enhance": 7,
+     "power": 1417
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "level": 147,
+   "class": "Arbalist",
+   "main_class": "Arbalist",
+   "class_switch": null,
+   "possible_leveling_alt": false,
+   "clan": "Vikings",
+   "clan_position": "Elder",
+   "alias": "Elder",
+   "rankings": {
+    "Level": "4",
+    "Power Score": "3",
+    "Codex": "4",
+    "Clan": "1",
+    "Collection Catalog": "18"
+   },
+   "train": {
+    "training": {
+     "Constitution": "Tier 21",
+     "Muscle STR M.": "Tier 19",
+     "Nine Yin M.": "Tier 18",
+     "Nine Yang M.": "Tier 18",
+     "Violet Mist Art": "Tier 7",
+     "Northern Profound Art": "Tier 7",
+     "Toad Stance": "Tier 12"
+    },
+    "solitude": "Tier 327(God Realm Stage 10)",
+    "conquests": {
+     "Tower of Conquest": "Stage 19",
+     "Forge": "Stage 19",
+     "Mine": "Stage 19",
+     "Millennial Tree": "Stage 18",
+     "Training Sanctum": "Stage 19",
+     "Tower of Quintessence": "Stage 19",
+     "Tower of Victory": "Stage 18",
+     "Holy Shrine": "Stage 18",
+     "Portal": "Stage 18",
+     "Sanctuary of Hydra": "Stage 3"
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": "Stage 3",
+     "Vermilion Bird Mystique": "Stage 3",
+     "Black Tortoise Mystique": "Stage 3",
+     "White Tiger Mystique": "Stage 3",
+     "Blue Dragon Mystique": "Stage 3"
+    },
+    "potential": {
+     "hunt": "231",
+     "secondary": "213",
+     "pvp": "208"
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": "Tier 3",
+     "Heavenly Worship": "Tier 3",
+     "One Earth": "Tier 6",
+     "United Protection": "Tier 6"
+    },
+    "divine_chart": {
+     "Hwayang": "37",
+     "Haryeon": "34",
+     "Yuwoon": "32",
+     "Gangrim": "33"
+    },
+    "divine_dragon_descent": {
+     "Pressure Points": "6 unlocked(35 stat(s))"
+    }
+   },
+   "train_numeric": {
+    "training": {
+     "Constitution": 21,
+     "Muscle STR M.": 19,
+     "Nine Yin M.": 18,
+     "Nine Yang M.": 18,
+     "Violet Mist Art": 7,
+     "Northern Profound Art": 7,
+     "Toad Stance": 12
+    },
+    "solitude": {
+     "tier": 327,
+     "realm": "God Realm",
+     "realm_stage": 10
+    },
+    "conquests": {
+     "Tower of Conquest": 19,
+     "Forge": 19,
+     "Mine": 19,
+     "Millennial Tree": 18,
+     "Training Sanctum": 19,
+     "Tower of Quintessence": 19,
+     "Tower of Victory": 18,
+     "Holy Shrine": 18,
+     "Portal": 18,
+     "Sanctuary of Hydra": 3
+    },
+    "mystique": {
+     "Unicorn Lion Mystique": 3,
+     "Vermilion Bird Mystique": 3,
+     "Black Tortoise Mystique": 3,
+     "White Tiger Mystique": 3,
+     "Blue Dragon Mystique": 3
+    },
+    "potential": {
+     "hunt": 231,
+     "secondary": 213,
+     "pvp": 208
+    },
+    "cosmic_harmony": {
+     "Heaven and Earth": 3,
+     "Heavenly Worship": 3,
+     "One Earth": 6,
+     "United Protection": 6
+    },
+    "divine_dragon_descent": {
+     "pressure_points": {
+      "unlocked": 6,
+      "stats": 35
+     }
+    },
+    "divine_chart": {
+     "Hwayang": 37,
+     "Haryeon": 34,
+     "Yuwoon": 32,
+     "Gangrim": 33
+    }
+   },
+   "equip_sets": {
+    "active": 1,
+    "differs": false,
+    "diff_regions": [],
+    "power_by_set": null,
+    "note": "the two toggles under the power score switch the ring page (1 armor, 2 accessories), not a gear set; the profile power is the same on both, see page_power for the per-page item power",
+    "diff_scores": {
+     "Magic Stone": 0.0,
+     "Spirit": 0.19,
+     "Mystical Piece": 0.67,
+     "Magical Soul Orb": 0.01,
+     "Ancient Treasure": 0.0,
+     "gear ring (info only)": 4.26
+    }
+   },
+   "temp_items": null,
+   "suspect_temp_gear": false,
+   "gear_anomaly": {
+    "flag": false,
+    "reasons": []
+   },
+   "is_me": false,
+   "best_power": 456692,
+   "best_power_at": "2026-12-30T08:43:25-08:00",
+   "last_seen_rank": 3,
+   "last_seen_rank_date": "2026-12-30",
+   "page_power": {
+    "armor": 31072,
+    "accessories": 22054
+   },
+   "ring_pages": {
+    "armor": {
+     "toggle": 1,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "circles_changed_after_toggle": 6,
+    "accessory": {
+     "toggle": 2,
+     "slots": 6,
+     "read": 6,
+     "empty": 0,
+     "unread": [],
+     "circles_detected": 5
+    },
+    "pages_read": [
+     1,
+     2
+    ]
+   },
+   "items_source": "2026-12-30 08:43",
+   "items_partial_scan": null,
+   "scan_id": "2026-12-30_0841",
+   "scanned_at": "2026-12-30T08:53:45-08:00",
+   "read_at": "2026-12-30T08:43:25-08:00",
+   "list_power": 473461,
+   "profile_power": 456692,
+   "power": 456692,
    "items": [
     {
      "slot": "weapon",
@@ -3081,7 +3356,7 @@
      "page_name": "armor",
      "pos": "top-left",
      "read_quality": {
-      "bright": 249,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -3136,7 +3411,7 @@
      "page_name": "armor",
      "pos": "top-right",
      "read_quality": {
-      "bright": 245,
+      "bright": 239,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -3196,51 +3471,56 @@
     },
     {
      "slot": "gloves",
-     "name": "Spirit Suppression Martial Uniform Gloves",
-     "enhance": 8,
-     "grade": "Epic",
+     "name": "Heavenly Connection Martial Uniform Gloves",
+     "enhance": 6,
+     "grade": "Legendary",
      "bound": true,
      "tier": null,
-     "power": 3586,
-     "power_base": 1715,
-     "power_bonus": 1871,
+     "power": 4037,
+     "power_base": 2272,
+     "power_bonus": 1765,
      "item_type": "Arbalist Gloves",
      "base_stats": {
-      "Accuracy": "258",
-      "Monster ATK DMG Boost": "75.3%",
-      "PvP ATK DMG Boost": "20.2%",
-      "HP": "6,820"
+      "Accuracy": "278",
+      "Monster ATK DMG Boost": "81.8%",
+      "PvP ATK DMG Boost": "21.6%",
+      "PvP DMG Reduction": "21.6%",
+      "HP": "7,246"
      },
      "base_stats_num": {
-      "Accuracy": 258,
-      "Monster ATK DMG Boost": 75.3,
-      "PvP ATK DMG Boost": 20.2,
-      "HP": 6820
+      "Accuracy": 278,
+      "Monster ATK DMG Boost": 81.8,
+      "PvP ATK DMG Boost": 21.6,
+      "PvP DMG Reduction": 21.6,
+      "HP": 7246
      },
      "additional": {
+      "CRIT DMG Reduction": "1.2%",
+      "Bash DMG Reduction": "1.6%",
       "PvP DMG Reduction": "1.2%",
-      "All ATK DMG Boost": "1.8%",
-      "Knockdown Success Boost": "1.5%"
+      "All ATK DMG Boost": "0.9%"
      },
      "additional_num": {
+      "CRIT DMG Reduction": 1.2,
+      "Bash DMG Reduction": 1.6,
       "PvP DMG Reduction": 1.2,
-      "All ATK DMG Boost": 1.8,
-      "Knockdown Success Boost": 1.5
+      "All ATK DMG Boost": 0.9
      },
      "additional_rarity": {
+      "CRIT DMG Reduction": "C",
+      "Bash DMG Reduction": "C",
       "PvP DMG Reduction": "A",
-      "All ATK DMG Boost": "S",
-      "Knockdown Success Boost": "C"
+      "All ATK DMG Boost": "A"
      },
      "primal_force_header": false,
      "more_below": false,
-     "power_conf": 0.89,
+     "power_conf": 0.84,
      "idx": 4,
      "page": 1,
      "page_name": "armor",
      "pos": "mid-right",
      "read_quality": {
-      "bright": 250,
+      "bright": 249,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -3292,10 +3572,10 @@
      "page_name": "armor",
      "pos": "bottom-left",
      "read_quality": {
-      "bright": 245,
+      "bright": 246,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
      "crop": "items/lord-gera_item_armor_bottom-left.png"
     },
@@ -3350,7 +3630,7 @@
      "page_name": "armor",
      "pos": "bottom-right",
      "read_quality": {
-      "bright": 242,
+      "bright": 240,
       "settled": true,
       "reread": false,
       "waited_s": 0.16
@@ -3405,7 +3685,7 @@
      "page_name": "accessories",
      "pos": "top-left",
      "read_quality": {
-      "bright": 252,
+      "bright": 246,
       "settled": true,
       "reread": false,
       "waited_s": 0.15
@@ -3464,7 +3744,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
      "crop": "items/lord-gera_item_accessories_top-right.png"
     },
@@ -3517,7 +3797,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.16
+      "waited_s": 0.15
      },
      "crop": "items/lord-gera_item_accessories_mid-left.png"
     },
@@ -3572,7 +3852,7 @@
       "bright": 255,
       "settled": true,
       "reread": true,
-      "waited_s": 0.15
+      "waited_s": 0.17
      },
      "crop": "items/lord-gera_item_accessories_mid-right.png"
     },
@@ -3638,7 +3918,7 @@
      "slot": "charm",
      "name": "Primal Charm",
      "enhance": 7,
-     "grade": "Primal",
+     "grade": "Epic",
      "bound": null,
      "tier": null,
      "power": 1417,
@@ -3684,7 +3964,7 @@
       "bright": 255,
       "settled": true,
       "reread": false,
-      "waited_s": 0.17
+      "waited_s": 0.16
      },
      "crop": "items/lord-gera_item_accessories_bottom-right.png"
     }
@@ -3715,9 +3995,9 @@
     {
      "set": "armor",
      "slot": "Gloves",
-     "name": "Spirit Suppression Martial Uniform Gloves",
-     "enhance": 8,
-     "power": 3586
+     "name": "Heavenly Connection Martial Uniform Gloves",
+     "enhance": 6,
+     "power": 4037
     },
     {
      "set": "armor",
@@ -4702,6 +4982,160 @@
      "better": true
     }
    ]
+  },
+  {
+   "from_scan": "2026-12-26_1005",
+   "to_scan": "2026-12-30_0841",
+   "scanned_at": "2026-12-30T08:53:45-08:00",
+   "changes": [
+    {
+     "stat": "In-game rank",
+     "from": 5,
+     "to": 3,
+     "delta": -2,
+     "better": true
+    },
+    {
+     "stat": "Best power",
+     "from": 439191,
+     "to": 456692,
+     "delta": 17501,
+     "better": true
+    },
+    {
+     "stat": "Level",
+     "from": 144,
+     "to": 147,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Power (list)",
+     "from": 455649,
+     "to": 473461,
+     "delta": 17812,
+     "better": true
+    },
+    {
+     "stat": "Power (profile)",
+     "from": 439191,
+     "to": 456692,
+     "delta": 17501,
+     "better": true
+    },
+    {
+     "stat": "Gear Gloves",
+     "from": "Spirit Suppression Martial Uniform Gloves",
+     "to": "Heavenly Connection Martial Uniform Gloves",
+     "delta": null,
+     "better": null
+    },
+    {
+     "stat": "Conquests: Forge",
+     "from": 18,
+     "to": 19,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Conquests: Holy Shrine",
+     "from": 17,
+     "to": 18,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: One Earth",
+     "from": 4,
+     "to": 6,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Cosmic Harmony: United Protection",
+     "from": 3,
+     "to": 6,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Divine Chart: Haryeon",
+     "from": 32,
+     "to": 34,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Mystique: Black Tortoise Mystique",
+     "from": 2,
+     "to": 3,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Mystique: Blue Dragon Mystique",
+     "from": 2,
+     "to": 3,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Mystique: Unicorn Lion Mystique",
+     "from": 2,
+     "to": 3,
+     "delta": 1,
+     "better": true
+    },
+    {
+     "stat": "Potential: hunt",
+     "from": 228,
+     "to": 231,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Potential: pvp",
+     "from": 205,
+     "to": 208,
+     "delta": 3,
+     "better": true
+    },
+    {
+     "stat": "Potential: secondary",
+     "from": 209,
+     "to": 213,
+     "delta": 4,
+     "better": true
+    },
+    {
+     "stat": "Solitude: tier",
+     "from": 320,
+     "to": 327,
+     "delta": 7,
+     "better": true
+    },
+    {
+     "stat": "Training: Muscle STR M.",
+     "from": 17,
+     "to": 19,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Training: Nine Yang M.",
+     "from": 16,
+     "to": 18,
+     "delta": 2,
+     "better": true
+    },
+    {
+     "stat": "Training: Nine Yin M.",
+     "from": 17,
+     "to": 18,
+     "delta": 1,
+     "better": true
+    }
+   ]
   }
  ],
  "scanner_changes": [
@@ -4809,6 +5243,30 @@
     "Rank 3 -> 5",
     "Level 143 -> 144 (+1)",
     "Power 439,005 -> 439,191 (+186)"
+   ]
+  },
+  {
+   "scan": "2026-12-30",
+   "scanned_at": "2026-12-30T08:41:43-08:00",
+   "changes": [
+    "Rank 5 -> 3",
+    "Level 144 -> 147 (+3)",
+    "Power 439,191 -> 456,692 (+17,501)",
+    "conquests: Forge 18 -> 19 (+1)",
+    "conquests: Holy Shrine 17 -> 18 (+1)",
+    "cosmic_harmony: One Earth 4 -> 6 (+2)",
+    "cosmic_harmony: United Protection 3 -> 6 (+3)",
+    "divine_chart: Haryeon 32 -> 34 (+2)",
+    "mystique: Black Tortoise Mystique 2 -> 3 (+1)",
+    "mystique: Blue Dragon Mystique 2 -> 3 (+1)",
+    "mystique: Unicorn Lion Mystique 2 -> 3 (+1)",
+    "potential: hunt 228 -> 231 (+3)",
+    "potential: pvp 205 -> 208 (+3)",
+    "potential: secondary 209 -> 213 (+4)",
+    "solitude: tier 320 -> 327 (+7)",
+    "training: Muscle STR M. 17 -> 19 (+2)",
+    "training: Nine Yang M. 16 -> 18 (+2)",
+    "training: Nine Yin M. 17 -> 18 (+1)"
    ]
   }
  ]

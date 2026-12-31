@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AEGIS Player</title><meta name="theme-color" content="#090b10"><link rel="icon" type="image/png" href="img/enzoya-favicon.png">
-<link rel="stylesheet" href="style.css?v=11"><script src="common.js?v=14"></script></head>
+<link rel="stylesheet" href="style.css?v=12"><script src="common.js?v=15"></script></head>
 <body>
 <script>document.write(A.header(''))</script>
 <main class="wrap" id="out"><p class="sub">Loading...</p></main>
@@ -100,14 +100,14 @@ function regions(r) {
   out.innerHTML = '<div class="pcols"><div class="pcol">' +
     '<div class="card"><div class="hero"><div class="rkbig" title="Position on the board, by best power">#' + (A.isNum(h.rank) ? h.rank : '&ndash;') + '</div><div><div class="big">' + A.nm(d) + '</div>' +
       A.prevNamesHTML(d) +
-      '<div>' + A.classCell(cur) + ' ' + A.badges(cur) + '</div><div class="sub">Scan started ' + A.esc(A.fmtPT(h.scanned_at)) + '</div>' + (h.read_at ? '<div class="sub">Profile read ' + A.esc(A.fmtPT(h.read_at)) + '</div>' : '') + (A.carriedNote(h, h.scanned_at) ? '<div class="sub carried">' + A.esc(A.carriedNote(h, h.scanned_at)) + '</div>' : '') + (A.partialNote(h) ? '<div class="sub carried">' + A.esc(A.partialNote(h)) + '</div>' : '') + '</div></div></div>' +
+      '<div>' + A.classCell(cur) + ' ' + A.badges(cur) + (A.levelRanks(boardP)[d.slug] ? ' <span class="lvinfo lvhero">Lv ' + A.fmt(boardP.find(p => p.slug === d.slug).level) + ' &middot; <b>Lv rank #' + A.levelRanks(boardP)[d.slug] + '</b></span>' : '') + '</div><div class="sub">Scan started ' + A.esc(A.fmtPT(h.scanned_at)) + '</div>' + (h.read_at ? '<div class="sub">Profile read ' + A.esc(A.fmtPT(h.read_at)) + '</div>' : '') + (A.carriedNote(h, h.scanned_at) ? '<div class="sub carried">' + A.esc(A.carriedNote(h, h.scanned_at)) + '</div>' : '') + (A.partialNote(h) ? '<div class="sub carried">' + A.esc(A.partialNote(h)) + '</div>' : '') + '</div></div></div>' +
     '<p class="pacts">' + (A.isMine({slug: d.slug}) ? '<span class="badge b-me">ME</span> <a href="me.html">Open My Character</a>' : A.starBtn(d.slug, rivals.includes(d.slug), true).replace('class="star', 'class="star lbl') + ' <a href="me.html?vs=' + encodeURIComponent(d.slug) + '">Compare 1v1 with my character</a>') + '</p>' +
     '<div class="card"><h2>Power growth</h2>' + A.growthChart(H.map(x => ({x: A.fmtDay(x.scanned_at), y: A.isNum(x.profile_power) ? x.profile_power : x.power, lv: x.level})), {title: 'Power (profile) over time'}) + '</div>' +
     '<div class="card"><h2>Profile</h2><dl class="kv">' +
       '<dt>Best power</dt><dd><b>' + A.fmt(d.best_power) + '</b>' + (d.best_power_at ? '<br><span class="sub">' + A.esc(A.fmtPT(d.best_power_at)) + '</span>' : '') + '</dd>' +
       '<dt>Power (profile, now)</dt><dd>' + A.fmt(h.profile_power) + '</dd>' +
       '<dt>Last seen rank</dt><dd>' + (A.isNum(h.last_seen_rank) ? '#' + h.last_seen_rank + (h.last_seen_rank_date ? ' <span class="sub">(' + A.esc(h.last_seen_rank_date) + ')</span>' : '') : A.dash) + '</dd>' +
-      '<dt>Level</dt><dd>' + A.fmt(h.level) + '</dd><dt>Power (ranking list)</dt><dd>' + A.fmt(h.list_power) + '</dd>' +
+      '<dt>Level</dt><dd>' + A.fmt(h.level) + '</dd><dt>Level rank</dt><dd>' + (A.levelRanks(boardP)[d.slug] ? '<b class="lvrank">#' + A.levelRanks(boardP)[d.slug] + '</b> <span class="sub">of ' + Object.keys(A.levelRanks(boardP)).length + '</span>' : A.dash) + '</dd><dt>Power (ranking list)</dt><dd>' + A.fmt(h.list_power) + '</dd>' +
       '<dt>Class</dt><dd>' + A.show(h.class) + '</dd>' +
       '<dt>Main class</dt><dd>' + A.show(d.main_class) + '</dd><dt>Clan</dt><dd>' + A.show(h.clan) + '</dd>' +
       '<dt>Clan position</dt><dd>' + A.show(h.clan_position) + '</dd><dt>Clan alias</dt><dd>' + A.show(h.alias) + '</dd></dl>' +

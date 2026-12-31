@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>My Character | AEGIS</title><meta name="theme-color" content="#090b10"><link rel="icon" type="image/png" href="img/enzoya-favicon.png">
-<link rel="stylesheet" href="style.css?v=11"><script src="common.js?v=14"></script></head>
+<link rel="stylesheet" href="style.css?v=12"><script src="common.js?v=15"></script></head>
 <body>
 <script>document.write(A.header('me'))</script>
 <main class="wrap" id="out"><p class="sub">Loading...</p></main>
@@ -96,6 +96,16 @@ function gapCell(gap, best) {
     return '<tr><td>' + label + (sub ? '<div class="sub">' + sub + '</div>' : '') + '</td><td class="num' + ca + '">' + (A.isNum(a) ? A.fmt(a) : A.dash) + '</td><td class="num' + cb + '">' + (A.isNum(b) ? A.fmt(b) : A.dash) + '</td>' +
       '<td class="num">' + (both ? (d === 0 ? '<span class="dash">0</span>' : '<span class="' + (d > 0 ? 'up' : 'down') + '">' + sgn(d) + '</span>') : A.dash) + '</td></tr>';
   }
+  const lvRanks = A.levelRanks(board);
+  function levelRankRow(a, b) {
+    // Lower level rank is better. Shown for information; Level already counts toward the score.
+    const x = a ? lvRanks[a.slug] : null, y = b ? lvRanks[b.slug] : null;
+    const both = A.isNum(x) && A.isNum(y);
+    const ca = both && x < y ? ' win' : both && x > y ? ' lose' : '', cb = both && y < x ? ' win' : both && y > x ? ' lose' : '';
+    const diff = both ? y - x : null;
+    return '<tr><td>Level rank<div class="sub">Across the whole board</div></td><td class="num' + ca + '">' + (A.isNum(x) ? '#' + x : A.dash) + '</td><td class="num' + cb + '">' + (A.isNum(y) ? '#' + y : A.dash) + '</td>' +
+      '<td class="num">' + (both ? (diff === 0 ? '<span class="dash">0</span>' : '<span class="' + (diff > 0 ? 'up' : 'down') + '">' + sgn(diff) + '</span>') : A.dash) + '</td></tr>';
+  }
   const score = {w: 0, l: 0, t: 0};
   function compareHTML(vs) {
     score.w = score.l = score.t = 0;
@@ -111,7 +121,7 @@ function gapCell(gap, best) {
       return sec(title) + keys.map(k => cmpRow(A.esc(lab(k)), A.dig(me.train_numeric, [g, k]), A.dig(vs.train_numeric, [g, k]))).join('');
     };
     const body = sec('Overview') +
-      cmpRow('Best power', me.bestPower, vs.bestPower) + cmpRow('Power (profile)', me.profilePower, vs.profilePower) + cmpRow('Level', me.level, vs.level) +
+      cmpRow('Best power', me.bestPower, vs.bestPower) + cmpRow('Power (profile)', me.profilePower, vs.profilePower) + cmpRow('Level', me.level, vs.level) + levelRankRow(me, vs) +
       sec('Gear enhance by slot') +
       slots.map(k => cmpRow(A.esc(k), mi[k] ? mi[k].enhance : null, vi[k] ? vi[k].enhance : null, gearSub(mi[k], vi[k]))).join('') +
       grp('conquests', 'Conquests') + grp('divine_chart', 'Divine Chart') + grp('potential', 'Potential');

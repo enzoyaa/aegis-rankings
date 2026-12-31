@@ -52,6 +52,14 @@ const A = (() => {
     if (isNum(p.prev_power) && isNum(p.power)) return {d: p.power - p.prev_power, kind: 'export'};
     return null;
   }
+  // Level rank across the whole board: highest level first, best power breaks ties, then name.
+  function levelRanks(players) {
+    const list = (players || []).filter(p => isNum(p.level)).slice().sort((a, b) =>
+      (b.level - a.level) || ((b.bestPower ?? -1) - (a.bestPower ?? -1)) || String(a.name || '').localeCompare(String(b.name || '')));
+    const ranks = {};
+    list.forEach((p, i) => { ranks[p.slug] = i + 1; });
+    return ranks;
+  }
   const delta = (d, lowBetter) => {
     if (!isNum(d) || d === 0) return isNum(d) ? '<span class="dash">0</span>' : '';
     const good = lowBetter ? d < 0 : d > 0;
@@ -377,6 +385,6 @@ const A = (() => {
     if (/armor only/i.test(src)) return 'Some gear was not read this scan (armor page only; accessories kept from the earlier scan).';
     return '';
   }
-  return {getRivals, setRivals, loadRivals, isRival, toggleRival, starBtn, paintStars, wireStars, currentNames, growthChart, chooseMe, resolveSlug, getSavedMe, setSavedMe, isMine, myCharacter, carriedNote, carriedShort, partialNote, TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta,
+  return {getRivals, setRivals, loadRivals, isRival, toggleRival, starBtn, paintStars, wireStars, currentNames, growthChart, chooseMe, resolveSlug, getSavedMe, setSavedMe, isMine, myCharacter, carriedNote, carriedShort, partialNote, TYPES, eventHTML, loadFeed, esc, isNum, fmt, show, nc, dash, fmtPT, fmtDay, j, qs, norm, loadIndex, loadScan, prevScanId, powerChange, delta, levelRanks,
     names, nm, nmText, prevNames, prevNamesHTML, slotKey, dedupeItems, itemsOf, badges, classCell, tempGear, statDefs, leaders, chart, header, footer, lightbox, scanPicker, GLABEL, GROUPS, dig, rankNum};
 })();

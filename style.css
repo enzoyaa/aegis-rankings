@@ -295,3 +295,13 @@ footer{border-top-color:var(--line)}
 /* old names of a renamed player, shown under the profile name */
 .prevnames{margin:4px 0 2px;font-size:12px;color:var(--mut)}
 .badge.b-prev{font-weight:600;color:var(--mut);border-color:rgba(143,155,179,.45);background:rgba(143,155,179,.08)}
+
+/* Level ranking */
+.orderbar{align-items:center;margin:8px 0 4px}
+.orderbar>.sub{flex:0 0 auto;font-size:13px}
+.lvinfo{color:var(--tx);font-size:12px}
+.lvinfo b,.lvrank{color:var(--goldhi,var(--gold))}
+.lvhero{display:inline-block;margin-left:4px}
+#t.bylevel th[data-k="level"],#t.bylevel td.lvcell{background:rgba(245,178,43,.10);color:var(--goldhi,var(--gold))}
+#t.bylevel td.lvcell{font-size:16px;text-align:center;min-width:52px}
+#t.bylevel th[data-k="level"]{text-align:center;background:#302617}

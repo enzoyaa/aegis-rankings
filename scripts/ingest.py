@@ -48,7 +48,8 @@ def save(p, obj):
 SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada', 'teuboga': 'bdl-megabada',   # BDL MegaBada renamed to BDL MeuPeru (Dec 16) and TEUBOGA (Dec 19)
              'name-bab790de': '28383283',   # 28383283 renamed to 白莲教总会长 (Dec 25)
              'bdl-creepy': 'meukuzinho',    # MeuKuzinho renamed to BDL CREEPY (Dec 25)
-             'bdl-ratbu': 'kuys'}           # kuys renamed to BDL RATBU (Dec 25)
+             'bdl-ratbu': 'kuys',           # kuys renamed to BDL RATBU (Dec 25)
+             'name-0c9cb018': 'niel-cash'}  # Niel Cash renamed to 尼尔财神 (Dec 30)
 
 
 

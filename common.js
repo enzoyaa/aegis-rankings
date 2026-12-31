@@ -94,7 +94,7 @@ const A = (() => {
   function getSavedMe() { try { return localStorage.getItem(ME_KEY) || ''; } catch (e) { return ''; } }
   function setSavedMe(slug) { try { localStorage.setItem(ME_KEY, slug); } catch (e) {} }
   // Renamed players (same map as SLUG_ALIAS in scripts/ingest.py). Add new renames here too.
-  const SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada', 'teuboga': 'bdl-megabada', 'name-bab790de': '28383283', 'bdl-creepy': 'meukuzinho', 'bdl-ratbu': 'kuys'};
+  const SLUG_ALIAS = {'bdl-meuperu': 'bdl-megabada', 'teuboga': 'bdl-megabada', 'name-bab790de': '28383283', 'bdl-creepy': 'meukuzinho', 'bdl-ratbu': 'kuys', 'name-0c9cb018': 'niel-cash'};
   // Follow renames (e.g. teuboga -> bdl-megabada). Returns the slug on the board, or null. Never requests a missing file.
   async function resolveSlug(slug, players) {
     let s = lc(slug);
